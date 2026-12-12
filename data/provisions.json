@@ -1,0 +1,2016 @@
+{
+ "asOf": "2026-12-10",
+ "laws": [
+  {
+   "id": "ca-sb53",
+   "name": "Transparency in Frontier Artificial Intelligence Act (SB 53, Wiener)",
+   "citation": "Stats. 2025, ch. 138; Cal. Bus. & Prof. Code §§ 22757.10-22757.16; Cal. Lab. Code §§ 1107-1107.2; Gov. Code § 11546.8",
+   "status": "Enacted. Approved by Governor and chaptered 2025-09-29 (Chapter 138, Statutes of 2025). Codified sections show no later amendment as of 2026-12-10 (leginfo code display: \"Added by Stats. 2025, Ch. 138, Sec. 2. (SB 53) Effective January 1, 2026.\").",
+   "effective": "2026-01-01",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk",
+     "section": "B&P § 22757.11(c)(1)",
+     "quote": "“Catastrophic risk” means a foreseeable and material risk that a frontier developer’s development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident involving a frontier model doing any of the following: (A) Providing expert-level assistance in the creation or release of a chemical, biological, radiological, or nuclear weapon. (B) Engaging in conduct with no meaningful human oversight, intervention, or supervision that is either a cyberattack or, if the conduct had been committed by a human, would constitute the crime of murder, assault, extortion, or theft, including theft by false pretense. (C) Evading the control of its frontier developer or user.",
+     "value": {
+      "deaths_or_serious_injuries_gt": 50,
+      "property_damage_usd_gt": 1000000000,
+      "single_incident": true
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk_exclusions",
+     "section": "B&P § 22757.11(c)(2)",
+     "quote": "(2) “Catastrophic risk” does not include a foreseeable and material risk from any of the following: (A) Information that a frontier model outputs if the information is otherwise publicly accessible in a substantially similar form from a source other than a foundation model. (B) Lawful activity of the federal government. (C) Harm caused by a frontier model in combination with other software if the frontier model did not materially contribute to the harm.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_safety_incident",
+     "section": "B&P § 22757.11(d)",
+     "quote": "(d) “Critical safety incident” means any of the following: (1) Unauthorized access to, modification of, or exfiltration of, the model weights of a frontier model that results in death or bodily injury. (2) Harm resulting from the materialization of a catastrophic risk. (3) Loss of control of a frontier model causing death or bodily injury. (4) A frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "definition",
+     "key": "deploy",
+     "section": "B&P § 22757.11(e)",
+     "quote": "(e) (1) “Deploy” means to make a frontier model available to a third party for use, modification, copying, or combination with other software. (2) “Deploy” does not include making a frontier model available to a third party for the primary purpose of developing or evaluating the frontier model.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "definition",
+     "key": "foundation_model",
+     "section": "B&P § 22757.11(f)",
+     "quote": "(f) “Foundation model” means an artificial intelligence model that is all of the following: (1) Trained on a broad data set. (2) Designed for generality of output. (3) Adaptable to a wide range of distinctive tasks.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_developer",
+     "section": "B&P § 22757.11(h)",
+     "quote": "(h) “Frontier developer” means a person who has trained, or initiated the training of, a frontier model, with respect to which the person has used, or intends to use, at least as much computing power to train the frontier model as would meet the technical specifications found in subdivision (i).",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute",
+     "section": "B&P § 22757.11(i)",
+     "quote": "(i) (1) “Frontier model” means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations. (2) The quantity of computing power described in paragraph (1) shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation model.",
+     "value": {
+      "flops_gt": 1e+26,
+      "includes_finetune_rl": true
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_frontier_developer_revenue",
+     "section": "B&P § 22757.11(j)",
+     "quote": "(j) “Large frontier developer” means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars ($500,000,000) in the preceding calendar year.",
+     "value": {
+      "annual_gross_revenue_usd_gt": 500000000,
+      "includes_affiliates": true
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "publish_frontier_ai_framework",
+     "section": "B&P § 22757.12(a)",
+     "quote": "22757.12. (a) A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models and describes how the large frontier developer approaches all of the following:",
+     "value": {
+      "applies_to": "large_frontier_developer"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "framework_third_party_assessment_element",
+     "section": "B&P § 22757.12(a)(5)",
+     "quote": "(5) Using third parties to assess the potential for catastrophic risks and the effectiveness of mitigations of catastrophic risks.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "deadline",
+     "key": "framework_annual_review_and_30_day_republish",
+     "section": "B&P § 22757.12(b)",
+     "quote": "(b) (1) A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year. (2) If a large frontier developer makes a material modification to its frontier AI framework, the large frontier developer shall clearly and conspicuously publish the modified frontier AI framework and a justification for that modification within 30 days.",
+     "value": {
+      "review_interval_months": 12,
+      "republish_days": 30
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "transparency_report_all_frontier_developers",
+     "section": "B&P § 22757.12(c)(1)",
+     "quote": "(c) (1) Before, or concurrently with, deploying a new frontier model or a substantially modified version of an existing frontier model, a frontier developer shall clearly and conspicuously publish on its internet website a transparency report containing all of the following: (A) The internet website of the frontier developer. (B) A mechanism that enables a natural person to communicate with the frontier developer. (C) The release date of the frontier model. (D) The languages supported by the frontier model. (E) The modalities of output supported by the frontier model. (F) The intended uses of the frontier model. (G) Any generally applicable restrictions or conditions on uses of the frontier model.",
+     "value": {
+      "timing": "before_or_concurrent_with_deployment",
+      "applies_to": "frontier_developer"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "transparency_report_large_developer_risk_summaries",
+     "section": "B&P § 22757.12(c)(2)",
+     "quote": "(2) Before, or concurrently with, deploying a new frontier model or a substantially modified version of an existing frontier model, a large frontier developer shall include in the transparency report required by paragraph (1) summaries of all of the following: (A) Assessments of catastrophic risks from the frontier model conducted pursuant to the large frontier developer’s frontier AI framework. (B) The results of those assessments. (C) The extent to which third-party evaluators were involved. (D) Other steps taken to fulfill the requirements of the frontier AI framework with respect to the frontier model.",
+     "value": {
+      "applies_to": "large_frontier_developer"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "deadline",
+     "key": "internal_use_assessment_to_oes_quarterly",
+     "section": "B&P § 22757.12(d)",
+     "quote": "(d) A large frontier developer shall transmit to the Office of Emergency Services a summary of any assessment of catastrophic risk resulting from internal use of its frontier models every three months or pursuant to another reasonable schedule specified by the large frontier developer and communicated in writing to the Office of Emergency Services with written updates, as appropriate.",
+     "value": {
+      "months": 3,
+      "recipient": "Cal OES"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "no_false_statements",
+     "section": "B&P § 22757.12(e)",
+     "quote": "(e) (1) (A) A frontier developer shall not make a materially false or misleading statement about catastrophic risk from its frontier models or its management of catastrophic risk. (B) A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework. (2) This subdivision does not apply to a statement that was made in good faith and was reasonable under the circumstances.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "redactions_retention",
+     "section": "B&P § 22757.12(f)",
+     "quote": "(f) (1) When a frontier developer publishes documents to comply with this section, the frontier developer may make redactions to those documents that are necessary to protect the frontier developer’s trade secrets, the frontier developer’s cybersecurity, public safety, or the national security of the United States or to comply with any federal or state law. (2) If a frontier developer redacts information in a document pursuant to this subdivision, the frontier developer shall describe the character and justification of the redaction in any published version of the document to the extent permitted by the concerns that justify redaction and shall retain the unredacted information for five years.",
+     "value": {
+      "retention_years": 5
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "deadline",
+     "key": "critical_safety_incident_report_15_days",
+     "section": "B&P § 22757.13(c)(1)",
+     "quote": "(c) (1) Subject to paragraph (2), a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days of discovering the critical safety incident.",
+     "value": {
+      "days": 15,
+      "recipient": "Cal OES",
+      "trigger": "discovery"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "deadline",
+     "key": "imminent_risk_disclosure_24_hours",
+     "section": "B&P § 22757.13(c)(2)",
+     "quote": "(2) If a frontier developer discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer shall disclose that incident within 24 hours to an authority, including any law enforcement agency or public safety agency with jurisdiction, that is appropriate based on the nature of that incident and as required by law.",
+     "value": {
+      "hours": 24,
+      "recipient": "appropriate authority incl. law enforcement / public safety agency"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "federal_equivalence_safe_harbor",
+     "section": "B&P § 22757.13(h)-(i)",
+     "quote": "(h) The Office of Emergency Services may adopt regulations designating one or more federal laws, regulations, or guidance documents that meet all of the following conditions for the purposes of subdivision (i): (1) (A) The law, regulation, or guidance document imposes or states standards or requirements for critical safety incident reporting that are substantially equivalent to, or stricter than, those required by this section. (B) The law, regulation, or guidance document described in subparagraph (A) does not need to require critical safety incident reporting to the State of California. (2) The law, regulation, or guidance document is intended to assess, detect, or mitigate the catastrophic risk. (i) (1) A frontier developer that intends to comply with this section by complying with the requirements of, or meeting the standards stated by, a federal law, regulation, or guidance document designated pursuant to subdivision (h) shall declare its intent to do so to the Office of Emergency Services. (2) After a frontier developer has declared its intent pursuant to paragraph (1), both of the following apply: (A) The frontier developer shall be deemed in compliance with this section to the extent that the frontier developer meets the standards of, or complies with the requirements imposed or stated by, the designated federal law, regulation, or guidance document until the frontier developer declares the revocation of that intent to the Office of Emergency Services or the Office of Emergency Services revokes a relevant regulation pursuant to subdivision (j). (B) The failure by a frontier developer to meet the standards of, or comply with the requirements stated by, the federal law, regulation, or guidance document designated pursuant to subdivision (h) shall constitute a violation of this chapter.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "B&P § 22757.15(a)",
+     "quote": "22757.15. (a) A large frontier developer that fails to publish or transmit a compliant document required to be published or transmitted under this chapter, makes a statement in violation of subdivision (e) of Section 22757.12, fails to report an incident as required by Section 22757.13, or fails to comply with its own frontier AI framework shall be subject to a civil penalty in an amount dependent upon the severity of the violation that does not exceed one million dollars ($1,000,000) per violation.",
+     "value": {
+      "usd_max_per_violation": 1000000,
+      "applies_to": "large_frontier_developer"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "enforcement",
+     "key": "ag_only",
+     "section": "B&P § 22757.15(b)",
+     "quote": "(b) A civil penalty described in this section shall be recovered in a civil action brought only by the Attorney General.",
+     "value": {
+      "enforcer": "California Attorney General",
+      "private_right_of_action": false
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "definition",
+     "key": "equity_loss_excluded",
+     "section": "B&P § 22757.16",
+     "quote": "22757.16. The loss of value of equity does not count as damage to or loss of property for the purposes of this chapter.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "definition",
+     "key": "covered_employee_whistleblower",
+     "section": "Lab. Code § 1107(b)",
+     "quote": "(b) “Covered employee” means an employee responsible for assessing, managing, or addressing risk of critical safety incidents.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "whistleblower_anti_retaliation",
+     "section": "Lab. Code § 1107.1(a)",
+     "quote": "1107.1. (a) A frontier developer shall not make, adopt, enforce, or enter into a rule, regulation, policy, or contract that prevents a covered employee from disclosing, or retaliates against a covered employee for disclosing, information to the Attorney General, a federal authority, a person with authority over the covered employee, or another covered employee who has authority to investigate, discover, or correct the reported issue, if the covered employee has reasonable cause to believe that the information discloses either of the following: (1) The frontier developer’s activities pose a specific and substantial danger to the public health or safety resulting from a catastrophic risk. (2) The frontier developer has violated Chapter 25.1 (commencing with Section 22757.10) of Division 8 of the Business and Professions Code.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "duty",
+     "key": "whistleblower_internal_anonymous_channel",
+     "section": "Lab. Code § 1107.1(e)(1)",
+     "quote": "(e) (1) A large frontier developer shall provide a reasonable internal process through which a covered employee may anonymously disclose information to the large frontier developer if the covered employee believes in good faith that the information indicates that the large frontier developer’s activities present a specific and substantial danger to the public health or safety resulting from a catastrophic risk or that the large frontier developer violated Chapter 25.1 (commencing with Section 22757.10) of Division 8 of the Business and Professions Code, including a monthly update to the person who made the disclosure regarding the status of the large frontier developer’s investigation of the disclosure and the actions taken by the large frontier developer in response to the disclosure.",
+     "value": {
+      "status_update_interval": "monthly"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_cumulative",
+     "section": "SB 53 § 5(c) (uncodified)",
+     "quote": "(c) The duties and obligations imposed by this act are cumulative with any other duties or obligations imposed under other law and shall not be construed to relieve any party from any duties or obligations imposed under other law and do not limit any rights or remedies under existing law.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "preemption",
+     "key": "federal_contract_and_federal_preemption_carveouts",
+     "section": "SB 53 § 5(d)-(e) (uncodified)",
+     "quote": "(d) This act shall not apply to the extent that it strictly conflicts with the terms of a contract between a federal government entity and a frontier developer. (e) This act shall not apply to the extent that it is preempted by federal law.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "kind": "preemption",
+     "key": "local_preemption",
+     "section": "SB 53 § 5(f) (uncodified)",
+     "quote": "(f) This act preempts any rule, regulation, code, ordinance, or other law adopted by a city, county, city and county, municipality, or local agency on or after January 1, 2025, specifically related to the regulation of frontier developers with respect to their management of catastrophic risk.",
+     "value": {
+      "displaces": "local laws adopted on or after 2025-01-01",
+      "cutoff": "2025-01-01"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    }
+   ],
+   "notes": "Quotes taken from the chaptered bill text on leginfo (09/29/25 Chaptered version); leginfo code display confirms 22757.11 and 22757.13 unchanged since enactment. No kill-switch/shutdown or pre-deployment-testing mandate; testing only via the framework and transparency-report summaries. No third-party audit mandate (framework must only describe use of third parties). Whistleblower catastrophic-risk definition in Lab. Code 1107(a) uses \"foundation model\" rather than \"frontier model\" (broader). Effective date: no operative date in the bill, so the default Jan 1, 2026 applies (confirmed by leginfo code annotation)."
+  },
+  {
+   "id": "ny-raise-final",
+   "name": "Responsible AI Safety and Education (RAISE) Act, as replaced by chapter amendment (S8828 / A9449)",
+   "citation": "N.Y. Gen. Bus. Law Art. 44-B §§ 1420-1429, as added by L. 2025 ch. 699 and REPEALED AND REPLACED by L. 2026 ch. 96 (S8828)",
+   "status": "Enacted. S6953-B signed 2025-12-19 (chap. 699); chapter amendment S8828 (substituted for A9449) passed Senate 2026-01-28 (58-1), Assembly 2026-03-11, signed 2026-03-27 (chap. 96). Article 44-B repealed and re-added in full by ch. 96.",
+   "effective": "2027-01-01",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk",
+     "section": "GBL § 1420(3)(a)",
+     "quote": "3. (A) \"CATASTROPHIC RISK\" MEANS A FORESEEABLE AND MATERIAL RISK THAT A FRONTIER DEVELOPER'S DEVELOPMENT, STORAGE, USE, OR DEPLOYMENT OF A FRONTIER MODEL WILL MATERIALLY CONTRIBUTE TO THE DEATH OF, OR SERIOUS INJURY TO, MORE THAN FIFTY PEOPLE OR MORE THAN ONE BILLION DOLLARS IN DAMAGE TO, OR LOSS OF, PROPERTY ARISING FROM A SINGLE INCIDENT INVOLVING A FRONTIER MODEL DOING ANY OF THE FOLLOWING: (I) PROVIDING EXPERT-LEVEL ASSISTANCE IN THE CREATION OR RELEASE OF A CHEMICAL, BIOLOGICAL, RADIOLOGICAL, OR NUCLEAR WEAPON; (II) ENGAGING IN CONDUCT WITH NO MEANINGFUL HUMAN OVERSIGHT, INTERVENTION, OR SUPERVISION THAT IS EITHER A CYBERATTACK OR, IF THE CONDUCT HAD BEEN COMMITTED BY A HUMAN, WOULD CONSTITUTE THE CRIME OF MURDER, ASSAULT, EXTORTION, OR THEFT, INCLUDING THEFT BY FALSE PRETENSE; OR (III) EVADING THE CONTROL OF ITS FRONTIER DEVELOPER OR USER.",
+     "value": {
+      "deaths_or_serious_injuries_gt": 50,
+      "property_damage_usd_gt": 1000000000,
+      "single_incident": true
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk_exclusions",
+     "section": "GBL § 1420(3)(b)",
+     "quote": "(B) \"CATASTROPHIC RISK\" DOES NOT INCLUDE A FORESEEABLE AND MATERIAL RISK FROM ANY OF THE FOLLOWING: (I) INFORMATION THAT A FRONTIER MODEL OUTPUTS IF THE INFORMATION IS OTHERWISE PUBLICLY ACCESSIBLE IN A SUBSTANTIALLY SIMILAR FORM FROM A SOURCE OTHER THAN A FOUNDATION MODEL; (II) LAWFUL ACTIVITY OF THE FEDERAL GOVERNMENT; OR (III) HARM CAUSED BY A FRONTIER MODEL IN COMBINATION WITH OTHER SOFTWARE IF THE FRONTIER MODEL DID NOT MATERIALLY CONTRIBUTE TO THE HARM.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_safety_incident",
+     "section": "GBL § 1420(4)",
+     "quote": "4. \"CRITICAL SAFETY INCIDENT\" MEANS ANY OF THE FOLLOWING: (A) UNAUTHORIZED ACCESS TO, MODIFICATION OF, OR EXFILTRATION OF, THE MODEL WEIGHTS OF A FRONTIER MODEL THAT RESULTS IN DEATH OR BODILY INJURY; (B) HARM RESULTING FROM THE MATERIALIZATION OF A CATASTROPHIC RISK; (C) LOSS OF CONTROL OF A FRONTIER MODEL CAUSING DEATH OR BODILY INJURY; OR (D) A FRONTIER MODEL THAT USES DECEPTIVE TECHNIQUES AGAINST THE FRONTIER DEVELOPER TO SUBVERT THE CONTROLS OR MONITORING OF ITS FRONTIER DEVELOPER OUTSIDE OF THE CONTEXT OF AN EVALUATION DESIGNED TO ELICIT THIS BEHAVIOR AND IN A MANNER THAT DEMONSTRATES MATERIALLY INCREASED CATASTROPHIC RISK.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "definition",
+     "key": "foundation_model",
+     "section": "GBL § 1420(6)",
+     "quote": "6. \"FOUNDATION MODEL\" MEANS AN ARTIFICIAL INTELLIGENCE MODEL THAT IS ALL OF THE FOLLOWING: (A) TRAINED ON A BROAD DATA SET; (B) DESIGNED FOR GENERALITY OF OUTPUT; AND (C) ADAPTABLE TO A WIDE RANGE OF DISTINCTIVE TASKS.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_developer",
+     "section": "GBL § 1420(8)",
+     "quote": "8. \"FRONTIER DEVELOPER\" MEANS A PERSON WHO HAS TRAINED, OR INITIATED THE TRAINING OF, A FRONTIER MODEL, WITH RESPECT TO WHICH THE PERSON HAS USED, OR INTENDS TO USE, AT LEAST AS MUCH COMPUTING POWER TO TRAIN THE FRONTIER MODEL AS WOULD MEET THE TECHNICAL SPECIFICATIONS FOUND IN SUBDIVISION NINE OF THIS SECTION.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute",
+     "section": "GBL § 1420(9)",
+     "quote": "9. (A) \"FRONTIER MODEL\" MEANS A FOUNDATION MODEL THAT WAS TRAINED USING A QUANTITY OF COMPUTING POWER GREATER THAN 10º26 INTEGER OR FLOATING-POINT OPERATIONS. (B) THE QUANTITY OF COMPUTING POWER DESCRIBED IN PARAGRAPH (A) OF THIS SUBDIVISION SHALL INCLUDE COMPUTING FOR THE ORIGINAL TRAINING RUN AND FOR ANY SUBSEQUENT FINE-TUNING, REINFORCEMENT LEARNING, OR OTHER MATERIAL MODIFICATIONS THE DEVELOPER APPLIES TO A PRECEDING FOUNDATION MODEL.",
+     "value": {
+      "flops_gt": 1e+26,
+      "includes_finetune_rl": true
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_frontier_developer_revenue",
+     "section": "GBL § 1420(10)",
+     "quote": "10. \"LARGE FRONTIER DEVELOPER\" MEANS A FRONTIER DEVELOPER THAT TOGETHER WITH ITS AFFILIATES COLLECTIVELY HAD ANNUAL GROSS REVENUES IN EXCESS OF FIVE HUNDRED MILLION DOLLARS IN THE PRECEDING CALENDAR YEAR.",
+     "value": {
+      "annual_gross_revenue_usd_gt": 500000000,
+      "includes_affiliates": true
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "enforcement",
+     "key": "regulator_department",
+     "section": "GBL § 1420(12)",
+     "quote": "12. \"DEPARTMENT\" MEANS THE DEPARTMENT OF FINANCIAL SERVICES.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "enforcement",
+     "key": "regulator_office_in_dfs",
+     "section": "GBL § 1420(16)",
+     "quote": "16. \"OFFICE\" MEANS AN OFFICE WITHIN THE DEPARTMENT OF FINANCIAL SERVICES, WHICH SHALL REPORT TO THE SUPERINTENDENT OF FINANCIAL SERVICES AND IS TASKED WITH IMPLEMENTATION OF THIS ARTICLE.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "duty",
+     "key": "publish_frontier_ai_framework",
+     "section": "GBL § 1421(1)",
+     "quote": "§ 1421. TRANSPARENCY REQUIREMENTS. 1. A LARGE FRONTIER DEVELOPER SHALL WRITE, IMPLEMENT, COMPLY WITH, AND CLEARLY AND CONSPICUOUSLY PUBLISH ON ITS INTERNET WEBSITE A FRONTIER AI FRAMEWORK THAT APPLIES TO THE LARGE FRONTIER DEVELOPER'S FRONTIER MODELS AND DESCRIBES IN DETAIL HOW THE LARGE FRONTIER DEVELOPER HANDLES ALL OF THE FOLLOWING:",
+     "value": {
+      "applies_to": "large_frontier_developer"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "deadline",
+     "key": "framework_annual_review_and_30_day_republish",
+     "section": "GBL § 1421(2)",
+     "quote": "2. (A) A LARGE FRONTIER DEVELOPER SHALL REVIEW AND, AS APPROPRIATE, UPDATE ITS FRONTIER AI FRAMEWORK AT LEAST ONCE PER YEAR. (B) IF A LARGE FRONTIER DEVELOPER MAKES A MATERIAL MODIFICATION TO ITS FRONTIER AI FRAMEWORK, THE LARGE FRONTIER DEVELOPER SHALL CLEARLY AND CONSPICUOUSLY PUBLISH THE MODIFIED FRONTIER AI FRAMEWORK AND A JUSTIFICATION FOR THAT MODIFICATION WITHIN THIRTY DAYS.",
+     "value": {
+      "review_interval_months": 12,
+      "republish_days": 30
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "duty",
+     "key": "transparency_report_all_frontier_developers",
+     "section": "GBL § 1421(3)(a)",
+     "quote": "3. (A) BEFORE, OR CONCURRENTLY WITH, DEPLOYING A NEW FRONTIER MODEL OR A SUBSTANTIALLY MODIFIED VERSION OF AN EXISTING FRONTIER MODEL, A FRONTIER DEVELOPER SHALL CLEARLY AND CONSPICUOUSLY PUBLISH ON ITS INTERNET WEBSITE A TRANSPARENCY REPORT CONTAINING ALL OF THE FOLLOWING: (I) THE INTERNET WEBSITE OF THE FRONTIER DEVELOPER; (II) A MECHANISM THAT ENABLES A NATURAL PERSON TO COMMUNICATE WITH THE FRONTIER DEVELOPER; (III) THE RELEASE DATE OF THE FRONTIER MODEL; (IV) THE LANGUAGES SUPPORTED BY THE FRONTIER MODEL; (V) THE MODALITIES OF OUTPUT SUPPORTED BY THE FRONTIER MODEL; (VI) THE INTENDED USES OF THE FRONTIER MODEL; AND (VII) ANY GENERALLY APPLICABLE RESTRICTIONS OR CONDITIONS ON USES OF THE FRONTIER MODEL.",
+     "value": {
+      "timing": "before_or_concurrent_with_deployment"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "duty",
+     "key": "transparency_report_large_developer_risk_summaries",
+     "section": "GBL § 1421(3)(b)",
+     "quote": "(B) BEFORE, OR CONCURRENTLY WITH, DEPLOYING A NEW FRONTIER MODEL OR A SUBSTANTIALLY MODIFIED VERSION OF AN EXISTING FRONTIER MODEL, A LARGE FRONTIER DEVELOPER SHALL INCLUDE IN THE TRANSPARENCY REPORT REQUIRED BY PARAGRAPH (A) OF THIS SUBDIVISION, SUMMARIES OF ALL OF THE FOLLOWING: (I) ASSESSMENTS OF CATASTROPHIC RISKS FROM THE FRONTIER MODEL CONDUCTED PURSUANT TO THE LARGE FRONTIER DEVELOPER'S FRONTIER AI FRAMEWORK; (II) THE RESULTS OF THE ASSESSMENTS UNDER SUBPARAGRAPH (I) OF THIS PARAGRAPH; (III) THE EXTENT TO WHICH THIRD-PARTY EVALUATORS WERE INVOLVED; AND (IV) OTHER STEPS TAKEN TO FULFILL THE REQUIREMENTS OF THE FRONTIER AI FRAMEWORK WITH RESPECT TO THE FRONTIER MODEL.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "duty",
+     "key": "no_false_statements",
+     "section": "GBL § 1421(4)",
+     "quote": "4. (A) (I) A FRONTIER DEVELOPER SHALL NOT MAKE A MATERIALLY FALSE OR MISLEADING STATEMENT ABOUT CATASTROPHIC RISK FROM ITS FRONTIER MODELS OR ITS MANAGEMENT OF CATASTROPHIC RISK. (II) A LARGE FRONTIER DEVELOPER SHALL NOT MAKE A MATERIALLY FALSE OR MISLEADING STATEMENT ABOUT ITS IMPLEMENTATION OF, OR COMPLIANCE WITH, ITS FRONTIER AI FRAMEWORK. (B) THIS SUBDIVISION SHALL NOT APPLY TO A STATEMENT THAT WAS MADE IN GOOD FAITH AND WAS REASONABLE UNDER THE CIRCUMSTANCES.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "deadline",
+     "key": "internal_use_assessment_quarterly",
+     "section": "GBL § 1422(2)(a)",
+     "quote": "2. (A) A LARGE FRONTIER DEVELOPER SHALL TRANSMIT TO THE OFFICE A SUMMARY OF ANY ASSESSMENT OF CATASTROPHIC RISK RESULTING FROM INTERNAL USE OF ITS FRONTIER MODELS EVERY THREE MONTHS OR PURSUANT TO ANOTHER REASONABLE SCHEDULE REQUESTED BY THE LARGE FRONTIER DEVELOPER, COMMUNICATED IN WRITING TO THE OFFICE WITH WRITTEN UPDATES, AS APPROPRIATE, AND AGREED UPON BY THE OFFICE.",
+     "value": {
+      "months": 3,
+      "recipient": "DFS office"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "deadline",
+     "key": "critical_safety_incident_report_72_hours",
+     "section": "GBL § 1422(3)(a)",
+     "quote": "3. (A) SUBJECT TO PARAGRAPH (B) OF THIS SUBDIVISION, A FRONTIER DEVELOPER SHALL REPORT ANY CRITICAL SAFETY INCIDENT PERTAINING TO ONE OR MORE OF ITS FRONTIER MODELS TO THE OFFICE WITHIN SEVENTY-TWO HOURS FROM A DETERMINATION THAT A CRITICAL SAFETY INCIDENT HAS OCCURRED OR WITHIN SEVENTY-TWO HOURS OF THE FRONTIER DEVELOPER LEARNING FACTS SUFFICIENT TO ESTABLISH A REASONABLE BELIEF THAT A CRITICAL SAFETY INCIDENT HAS OCCURRED.",
+     "value": {
+      "hours": 72,
+      "recipient": "DFS office",
+      "trigger": "determination or reasonable-belief facts"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "deadline",
+     "key": "imminent_risk_disclosure_24_hours",
+     "section": "GBL § 1422(3)(b)",
+     "quote": "(B) IF A FRONTIER DEVELOPER DISCOVERS THAT A CRITICAL SAFETY INCIDENT POSES AN IMMINENT RISK OF DEATH OR SERIOUS PHYSICAL INJURY, THE FRONTIER DEVELOPER SHALL DISCLOSE THAT INCIDENT WITHIN TWENTY-FOUR HOURS TO AN AUTHORITY, INCLUDING ANY LAW ENFORCEMENT AGENCY OR PUBLIC SAFETY AGENCY WITH JURISDICTION, THAT IS APPROPRIATE BASED ON THE NATURE OF THAT INCIDENT AND AS REQUIRED BY LAW.",
+     "value": {
+      "hours": 24
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "duty",
+     "key": "federal_equivalence_safe_harbor",
+     "section": "GBL § 1422(8)-(9)",
+     "quote": "8. THE OFFICE MAY ADOPT REGULATIONS DESIGNATING ONE OR MORE FEDERAL LAWS, REGULATIONS, OR GUIDANCE DOCUMENTS THAT MEET ALL OF THE FOLLOWING CONDITIONS FOR THE PURPOSES OF SUBDIVISION NINE OF THIS SECTION: (A) (I) THE LAW, REGULATION, OR GUIDANCE DOCUMENT IMPOSES OR STATES STANDARDS OR REQUIREMENTS FOR CRITICAL SAFETY INCIDENT REPORTING THAT ARE SUBSTANTIALLY EQUIVALENT TO, OR STRICTER THAN, THOSE REQUIRED BY SUBDIVISION THREE OF THIS SECTION; AND (II) THE LAW, REGULATION, OR GUIDANCE DOCUMENT DESCRIBED IN SUBPARAGRAPH (I) OF THIS PARAGRAPH DOES NOT NEED TO REQUIRE CRITICAL SAFETY INCIDENT REPORTING TO THE STATE OF NEW YORK; AND (B) THE LAW, REGULATION, OR GUIDANCE DOCUMENT IS INTENDED TO ASSESS, DETECT, OR MITIGATE THE CATASTROPHIC RISK. 9. (A) A FRONTIER DEVELOPER THAT INTENDS TO COMPLY WITH SUBDIVISION THREE OF THIS SECTION BY COMPLYING WITH THE REQUIREMENTS OF, OR MEETING THE STANDARDS STATED BY, A FEDERAL LAW, REGULATION, OR GUIDANCE DOCUMENT DESIGNATED PURSUANT TO SUBDIVISION EIGHT OF THIS SECTION SHALL DECLARE ITS INTENT TO DO SO TO THE OFFICE. (B) AFTER A FRONTIER DEVELOPER HAS DECLARED ITS INTENT PURSUANT TO PARAGRAPH (A) OF THIS SUBDIVISION, THE FOLLOWING SHALL APPLY: (I) THE FRONTIER DEVELOPER SHALL BE DEEMED IN COMPLIANCE WITH SUBDIVISION THREE OF THIS SECTION TO THE EXTENT THAT THE FRONTIER DEVELOPER MEETS THE STANDARDS OF, OR COMPLIES WITH THE REQUIREMENTS IMPOSED OR STATED BY, THE DESIGNATED FEDERAL LAW, REGULATION, OR GUIDANCE DOCUMENT UNTIL THE FRONTIER DEVELOPER DECLARES THE REVOCATION OF THAT INTENT TO THE OFFICE OR THE OFFICE REVOKES A RELEVANT REGULATION PURSUANT TO SUBDIVISION TEN OF THIS SECTION; (II) THE FAILURE BY A FRONTIER DEVELOPER TO MEET THE STANDARDS OF, OR COMPLY WITH THE REQUIREMENTS STATED BY, THE FEDERAL LAW, REGULATION, OR GUIDANCE DOCUMENT DESIGNATED PURSUANT TO SUBDIVISION EIGHT OF THIS SECTION SHALL CONSTITUTE A VIOLATION OF THIS ARTICLE; AND (III) FRONTIER DEVELOPERS WHO COMPLY WITH SUBDIVISION THREE OF THIS SECTION BY MEETING SUCH FEDERAL STANDARDS SHALL SEND COPIES OF ANY CRITICAL SAFETY INCIDENT REPORTS REQUIRED BY SUCH FEDERAL STANDARDS TO THE OFFICE CONCURRENTLY WITH SENDING THEM TO FEDERAL AUTHORITIES.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "definition",
+     "key": "equity_loss_excluded",
+     "section": "GBL § 1423",
+     "quote": "§ 1423. LOSS OF EQUITY. THE LOSS OF VALUE OF EQUITY SHALL NOT COUNT AS DAMAGE TO OR LOSS OF PROPERTY FOR THE PURPOSES OF THIS ARTICLE.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_cumulative",
+     "section": "GBL § 1424",
+     "quote": "§ 1424. DUTIES AND OBLIGATIONS. THE DUTIES AND OBLIGATIONS IMPOSED BY THIS ARTICLE ARE CUMULATIVE WITH ANY OTHER DUTIES OR OBLIGATIONS IMPOSED UNDER OTHER LAW AND SHALL NOT BE CONSTRUED TO RELIEVE ANY PARTY FROM ANY OTHER DUTIES OR OBLIGATIONS IMPOSED UNDER OTHER LAW AND DO NOT LIMIT ANY RIGHTS OR REMEDIES UNDER EXISTING LAW.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "coverage",
+     "key": "territorial_scope",
+     "section": "GBL § 1425",
+     "quote": "§ 1425. SCOPE. THIS ARTICLE SHALL ONLY APPLY TO FRONTIER MODELS THAT ARE DEVELOPED, DEPLOYED, OR OPERATING IN WHOLE OR IN PART IN NEW YORK STATE.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "coverage",
+     "key": "exceptions_universities_empire_ai",
+     "section": "GBL § 1426",
+     "quote": "§ 1426. EXCEPTIONS. NOTHING IN THIS ARTICLE SHALL APPLY TO: 1. ACCREDITED COLLEGES AND UNIVERSITIES IN NEW YORK STATE, TO THE EXTENT SUCH COLLEGES AND UNIVERSITIES ARE ENGAGING IN ACADEMIC RESEARCH REGARDING ARTIFICIAL INTELLIGENCE MODELS; OR 2. THE EMPIRE AI CONSORTIUM OR THE INSTITUTE, AS SUCH TERMS ARE DEFINED BY SECTION THREE HUNDRED SIXTY-ONE OF THE ECONOMIC DEVELOPMENT LAW.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "GBL § 1427(1)",
+     "quote": "§ 1427. VIOLATIONS. 1. THE ATTORNEY GENERAL MAY BRING A CIVIL ACTION TO RECOVER A CIVIL PENALTY IN AN AMOUNT NOT TO EXCEED ONE MILLION DOLLARS FOR A FIRST VIOLATION AND IN AN AMOUNT NOT TO EXCEED THREE MILLION DOLLARS PER SUBSEQUENT VIOLATION, DETERMINED BASED ON THE SEVERITY OF THE VIOLATION WHERE A LARGE FRONTIER DEVELOPER FAILS TO PUBLISH OR TRANSMIT A COMPLIANT DOCUMENT REQUIRED TO BE PUBLISHED OR TRANSMITTED UNDER THIS ARTICLE, MAKES A STATEMENT IN VIOLATION OF SUBDIVISION FOUR OF SECTION FOURTEEN HUNDRED TWENTY-ONE OF THIS ARTICLE, FAILS TO REPORT AN INCIDENT AS REQUIRED BY SECTION FOURTEEN HUNDRED TWENTY-TWO OF THIS ARTICLE, OR FAILS TO COMPLY WITH ITS OWN FRONTIER AI FRAMEWORK.",
+     "value": {
+      "usd_max_first": 1000000,
+      "usd_max_subsequent": 3000000,
+      "enforcer": "NY Attorney General"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "enforcement",
+     "key": "no_private_right_of_action",
+     "section": "GBL § 1427(2)",
+     "quote": "2. NOTHING IN THIS ARTICLE SHALL BE CONSTRUED TO ESTABLISH, AUTHORIZE OR CREATE A PRIVATE RIGHT OF ACTION ASSOCIATED WITH VIOLATIONS OF THIS ARTICLE.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "duty",
+     "key": "disclosure_statement_registration",
+     "section": "GBL § 1428(1)-(2)",
+     "quote": "§ 1428. LARGE FRONTIER DEVELOPER DISCLOSURE. 1. EXCEPT AS OTHERWISE PROVIDED IN THIS SECTION, NO LARGE FRONTIER DEVELOPER MAY DEVELOP, DEPLOY, OR OPERATE A FRONTIER MODEL, IN WHOLE OR IN PART IN NEW YORK STATE, WITHOUT HAVING A CURRENT DISCLOSURE STATEMENT FILED WITH THE OFFICE AND PAYING THE REQUIRED SHARE. 2. THE DISCLOSURE STATEMENT SHALL BE FILED IN THE FORM AND THE MANNER PRESCRIBED BY THE OFFICE AND SHALL CONTAIN ALL THE INFORMATION REQUIRED BY THE OFFICE. IT SHALL BE RENEWED EVERY TWO YEARS, WHENEVER OWNERSHIP OF THE FRONTIER MODEL IS TRANSFERRED OR WHENEVER THERE IS A MATERIAL CHANGE TO THE INFORMATION REPORTED IN THE PREVIOUSLY FILED DISCLOSURE STATEMENT, WHICHEVER OCCURS EARLIER.",
+     "value": {
+      "renewal_years": 2
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "penalty",
+     "key": "disclosure_statement_daily_penalty",
+     "section": "GBL § 1428(5)",
+     "quote": "5. IF ANY PERSON DEVELOPS, DEPLOYS, OR OPERATES A LARGE FRONTIER MODEL IN PART IN NEW YORK STATE WITHOUT A CURRENT DISCLOSURE FILED WITH THE OFFICE AS REQUIRED BY THIS SECTION, SUBMITS FALSE INFORMATION IN ITS DISCLOSURE OR FAILS TO TIMELY PAY ANY ASSESSMENT REQUIRED BY THIS ARTICLE, IN ADDITION TO ANY OTHER PENALTY OR LIABILITY THAT MAY BE IMPOSED UNDER THIS ARTICLE, THE OFFICE MAY, AFTER NOTICE AND HEARING, LEVY CIVIL PENALTIES, FEES, AND COSTS AS FOLLOWS: (A) A CIVIL PENALTY OF ONE THOUSAND DOLLARS FOR EACH DAY THE ENTITY FAILS TO FILE A DISCLOSURE AS REQUIRED BY THIS SECTION OR FAILS TO CORRECT FALSE INFORMATION; AND (B) AN AMOUNT EQUAL TO THE ASSESSMENTS OWED.",
+     "value": {
+      "usd_per_day": 1000,
+      "enforcer": "DFS office after notice and hearing"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "enforcement",
+     "key": "rulemaking",
+     "section": "GBL § 1429",
+     "quote": "§ 1429. RULEMAKING AUTHORITY. THE OFFICE IS HEREBY AUTHORIZED TO ADOPT RULES AND REGULATIONS TO IMPLEMENT THE PROVISIONS OF THIS ARTICLE AS NEEDED. TO THE EXTENT THE OFFICE DETERMINES THAT DOING SO WILL FACILITATE SAFETY AND TRANSPARENCY CONSISTENT WITH THE UNDERLYING PURPOSE OF THIS ARTICLE, THE OFFICE MAY CONSIDER ADDITIONAL REPORTING OR PUBLICATION REQUIREMENTS FOR INFORMATION TO FACILITATE SAFETY AND TRANSPARENCY, INCLUDING BUT NOT LIMITED TO, POST-CRITICAL SAFETY INCIDENT INFORMATION, SHARING PLANS AND PROTOCOLS, AND THE TRANSMISSION OF FRONTIER AI FRAMEWORKS TO THE OFFICE.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "kind": "deadline",
+     "key": "effective_date",
+     "section": "S8828 § 3 (amending L. 2025 ch. 699 § 3)",
+     "quote": "§ 3. This act shall take effect [on the ninetieth day after it shall have become a law] JANUARY 1, 2027.",
+     "value": {
+      "date": "2027-01-01"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    }
+   ],
+   "notes": "Operative text is Article 44-B as re-enacted in full by S8828 § 2 (L. 2026 ch. 96); quotes are from the nysenate.gov bill-text rendering, in which all new matter is uppercase (codified text will use normal case). Line-break hyphens in the bill text were rejoined (e.g. \"INJU- RY\" -> \"INJURY\"); no other edits. The FLOP exponent renders as \"10º26\" on nysenate.gov (superscript lost); read as 10^26. The final NY text has NO whistleblower section (the S6953-B as-signed text also had none in the B print; earlier prints had § 1422 employee protections), no pre-deployment testing or third-party audit mandate, no kill switch. Enforcement split: AG civil penalties (§ 1427); DFS office administers reporting, disclosure statements, fees, rulemaking. Deploy definition at § 1420(5) mirrors CA. Secondary sources (Cooley, Wiley, DWT) describe the same changes; not relied on."
+  },
+  {
+   "id": "ny-raise-s6953b-as-signed",
+   "name": "RAISE Act as signed (S6953-B / A6453-B), superseded before taking effect",
+   "citation": "L. 2025 ch. 699 (S6953-B), adding N.Y. Gen. Bus. Law Art. 44-B; repealed and replaced by L. 2026 ch. 96",
+   "status": "Signed 2025-12-19 (chap. 699, approval memo 76). Article 44-B as enacted by ch. 699 was repealed and replaced by ch. 96 of 2026 before it took effect; never operative.",
+   "effective": null,
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "compute_cost",
+     "section": "GBL § 1420(4) (as signed)",
+     "quote": "4. \"COMPUTE COST\" MEANS THE COST INCURRED TO PAY FOR COMPUTE USED IN THE FINAL TRAINING RUN OF A MODEL WHEN CALCULATED USING THE AVERAGE PUBLISHED MARKET PRICES OF CLOUD COMPUTE IN THE UNITED STATES AT THE START OF TRAINING SUCH MODEL AS REASONABLY ASSESSED BY THE PERSON DOING THE TRAINING.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute_and_cost",
+     "section": "GBL § 1420(6) (as signed)",
+     "quote": "6. \"FRONTIER MODEL\" MEANS EITHER OF THE FOLLOWING: (A) AN ARTIFICIAL INTELLIGENCE MODEL TRAINED USING GREATER THAN 10º26 COMPUTATIONAL OPERATIONS (E.G., INTEGER OR FLOATING-POINT OPERATIONS), THE COMPUTE COST OF WHICH EXCEEDS ONE HUNDRED MILLION DOLLARS; OR (B) AN ARTIFICIAL INTELLIGENCE MODEL PRODUCED BY APPLYING KNOWLEDGE DISTILLATION TO A FRONTIER MODEL AS DEFINED IN PARAGRAPH (A) OF THIS SUBDIVISION, PROVIDED THAT THE COMPUTE COST FOR SUCH MODEL PRODUCED BY APPLYING KNOWLEDGE DISTILLATION EXCEEDS FIVE MILLION DOLLARS.",
+     "value": {
+      "flops_gt": 1e+26,
+      "compute_cost_usd_gt": 100000000,
+      "distilled_compute_cost_usd_gt": 5000000
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_harm",
+     "section": "GBL § 1420(7) (as signed)",
+     "quote": "7. \"CRITICAL HARM\" MEANS THE DEATH OR SERIOUS INJURY OF ONE HUNDRED OR MORE PEOPLE OR AT LEAST ONE BILLION DOLLARS OF DAMAGES TO RIGHTS IN MONEY OR PROPERTY CAUSED OR MATERIALLY ENABLED BY A LARGE DEVELOPER'S USE, STORAGE, OR RELEASE OF A FRONTIER MODEL, THROUGH EITHER OF THE FOLLOWING: (A) THE CREATION OR USE OF A CHEMICAL, BIOLOGICAL, RADIOLOGICAL, OR NUCLEAR WEAPON; OR (B) AN ARTIFICIAL INTELLIGENCE MODEL ENGAGING IN CONDUCT THAT DOES BOTH OF THE FOLLOWING: (I) ACTS WITH NO MEANINGFUL HUMAN INTERVENTION; AND (II) WOULD, IF COMMITTED BY A HUMAN, CONSTITUTE A CRIME SPECIFIED IN THE PENAL LAW THAT REQUIRES INTENT, RECKLESSNESS, OR GROSS NEGLIGENCE, OR THE SOLICITATION OR AIDING AND ABETTING OF SUCH A CRIME.",
+     "value": {
+      "deaths_or_serious_injuries_gte": 100,
+      "damages_usd_gte": 1000000000
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_developer",
+     "section": "GBL § 1420(9) (as signed)",
+     "quote": "9. \"LARGE DEVELOPER\" MEANS A PERSON THAT HAS TRAINED AT LEAST ONE FRONTIER MODEL AND HAS SPENT OVER ONE HUNDRED MILLION DOLLARS IN COMPUTE COSTS IN AGGREGATE IN TRAINING FRONTIER MODELS.",
+     "value": {
+      "aggregate_compute_cost_usd_gt": 100000000
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "definition",
+     "key": "safety_incident",
+     "section": "GBL § 1420(13) (as signed)",
+     "quote": "13. \"SAFETY INCIDENT\" MEANS A KNOWN INCIDENCE OF CRITICAL HARM OR AN INCIDENT OF THE FOLLOWING KINDS THAT OCCURS IN SUCH A WAY THAT IT PROVIDES DEMONSTRABLE EVIDENCE OF AN INCREASED RISK OF CRITICAL HARM: (A) A FRONTIER MODEL AUTONOMOUSLY ENGAGING IN BEHAVIOR OTHER THAN AT THE REQUEST OF A USER; (B) THEFT, MISAPPROPRIATION, MALICIOUS USE, INADVERTENT RELEASE, UNAUTHORIZED ACCESS, OR ESCAPE OF THE MODEL WEIGHTS OF A FRONTIER MODEL; (C) THE CRITICAL FAILURE OF ANY TECHNICAL OR ADMINISTRATIVE CONTROLS, INCLUDING CONTROLS LIMITING THE ABILITY TO MODIFY A FRONTIER MODEL; OR (D) UNAUTHORIZED USE OF A FRONTIER MODEL.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "duty",
+     "key": "pre_deployment_safety_protocol",
+     "section": "GBL § 1421(1) (as signed)",
+     "quote": "§ 1421. TRANSPARENCY REQUIREMENTS REGARDING FRONTIER MODEL TRAINING AND USE. 1. BEFORE DEPLOYING A FRONTIER MODEL, THE LARGE DEVELOPER OF SUCH FRONTIER MODEL SHALL DO ALL OF THE FOLLOWING: (A) IMPLEMENT A WRITTEN SAFETY AND SECURITY PROTOCOL; (B) RETAIN AN UNREDACTED COPY OF THE SAFETY AND SECURITY PROTOCOL, INCLUDING RECORDS AND DATES OF ANY UPDATES OR REVISIONS. SUCH UNREDACTED COPY OF THE SAFETY AND SECURITY PROTOCOL, INCLUDING RECORDS AND DATES OF ANY UPDATES OR REVISIONS, SHALL BE RETAINED FOR AS LONG AS A FRONTIER MODEL IS DEPLOYED PLUS FIVE YEARS; (C) (I) CONSPICUOUSLY PUBLISH A COPY OF THE SAFETY AND SECURITY PROTOCOL WITH APPROPRIATE REDACTIONS AND TRANSMIT A COPY OF SUCH REDACTED SAFETY AND SECURITY PROTOCOL TO THE ATTORNEY GENERAL AND DIVISION OF HOMELAND SECURITY AND EMERGENCY SERVICES; (II) GRANT THE ATTORNEY GENERAL AND DIVISION OF HOMELAND SECURITY AND EMERGENCY SERVICES OR THE ATTORNEY GENERAL ACCESS TO THE SAFETY AND SECURITY PROTOCOL, WITH REDACTIONS ONLY TO THE EXTENT REQUIRED BY FEDERAL LAW, UPON REQUEST; (D) RECORD, AS AND WHEN REASONABLY POSSIBLE, AND RETAIN FOR AS LONG AS THE FRONTIER MODEL IS DEPLOYED PLUS FIVE YEARS INFORMATION ON THE SPECIFIC TESTS AND TEST RESULTS USED IN ANY ASSESSMENT OF THE FRONTIER MODEL REQUIRED BY THIS SECTION OR THE DEVELOPER'S SAFETY AND SECURITY PROTOCOL THAT PROVIDES SUFFICIENT DETAIL FOR THIRD PARTIES TO REPLICATE THE TESTING PROCEDURE; AND (E) IMPLEMENT APPROPRIATE SAFEGUARDS TO PREVENT UNREASONABLE RISK OF CRITICAL HARM.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "duty",
+     "key": "no_deploy_if_unreasonable_risk",
+     "section": "GBL § 1421(2) (as signed)",
+     "quote": "2. A LARGE DEVELOPER SHALL NOT DEPLOY A FRONTIER MODEL IF DOING SO WOULD CREATE AN UNREASONABLE RISK OF CRITICAL HARM.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "deadline",
+     "key": "safety_incident_72_hours",
+     "section": "GBL § 1421(4) (as signed)",
+     "quote": "4. A LARGE DEVELOPER SHALL DISCLOSE EACH SAFETY INCIDENT AFFECTING THE FRONTIER MODEL TO THE ATTORNEY GENERAL AND DIVISION OF HOMELAND SECURITY AND EMERGENCY SERVICES WITHIN SEVENTY-TWO HOURS OF THE LARGE DEVELOPER LEARNING OF THE SAFETY INCIDENT OR WITHIN SEVENTY-TWO HOURS OF THE LARGE DEVELOPER LEARNING FACTS SUFFICIENT TO ESTABLISH A REASONABLE BELIEF THAT A SAFETY INCIDENT HAS OCCURRED.",
+     "value": {
+      "hours": 72,
+      "recipient": "AG and DHSES"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "GBL § 1422(1) (as signed)",
+     "quote": "§ 1422. VIOLATIONS. 1. THE ATTORNEY GENERAL MAY BRING A CIVIL ACTION FOR A VIOLATION OF THIS ARTICLE AND TO RECOVER ALL OF THE FOLLOWING, DETERMINED BASED ON SEVERITY OF THE VIOLATION: (A) FOR A VIOLATION OF SECTION FOURTEEN HUNDRED TWENTY-ONE OF THIS ARTICLE, A CIVIL PENALTY IN AN AMOUNT NOT EXCEEDING TEN MILLION DOLLARS FOR A FIRST VIOLATION AND IN AN AMOUNT NOT EXCEEDING THIRTY MILLION DOLLARS FOR ANY SUBSEQUENT VIOLATION.",
+     "value": {
+      "usd_max_first": 10000000,
+      "usd_max_subsequent": 30000000
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    },
+    {
+     "kind": "deadline",
+     "key": "effective_date_as_signed",
+     "section": "ch. 699 § 3 (as signed)",
+     "quote": "§ 3. This act shall take effect on the ninetieth day after it shall have become a law.",
+     "value": {
+      "days_after_signing": 90
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S6953/amendment/B"
+    }
+   ],
+   "notes": "Text of the B print (last version on nysenate.gov page), which is what the Governor signed. Kept for comparison only; ch. 96 of 2026 repealed this Article 44-B. Uppercase = new matter in bill rendering."
+  },
+  {
+   "id": "ny-s10731-raise-2",
+   "name": "RAISE Act amendments (\"RAISE 2.0\"), S10731 (Gounardes)",
+   "citation": "NY S10731 (2025-2026 session), amending GBL Art. 44-B as added by L. 2026 ch. 96",
+   "status": "Pending. Introduced and referred to Senate Rules Committee 2026-10-28; no further action shown on nysenate.gov as of 2026-12-10. Assembly companion not identified.",
+   "effective": null,
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S10731",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk_amended",
+     "section": "GBL § 1420(3)(a) as proposed",
+     "quote": "3. (a) \"Catastrophic risk\" means a foreseeable and material risk that a frontier developer's development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than fifty people or more than one billion dollars in damage to, or loss of, property arising from a single incident OR MULTIPLE INCIDENTS involving a frontier model doing any of the following: (i) providing expert-level assistance in the creation or release of a chemical, biological, radiological, or nuclear weapon; (ii) engaging in conduct with [no meaningful] LIMITED human oversight, intervention, or supervision that is either a cyberattack or, if the conduct had been committed by a human, would constitute the crime of murder, assault, extortion, or theft, including theft by false pretense; [or] (iii) ATTEMPTING TO OVERTHROW OR SEIZE CONTROL OF THE FEDERAL GOVERNMENT OR STATE OR LOCAL GOVERNMENTS IN THE STATE OF NEW YORK; OR (IV) evading the control of its frontier developer or user.",
+     "value": {
+      "deaths_or_serious_injuries_gt": 50,
+      "property_damage_usd_gt": 1000000000,
+      "single_incident": false,
+      "multiple_incidents": true
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "definition",
+     "key": "covered_emergency",
+     "section": "GBL § 1420(4) as proposed",
+     "quote": "4. \"COVERED EMERGENCY\" MEANS A SITUATION THAT POSES AN IMMINENT CATASTROPHIC RISK OR SECURITY RISK. \"COVERED EMERGENCY\" SHALL BE CONSTRUED TO INCLUDE A SITUATION IN WHICH IMMEDIATE ACTION IS NECESSARY TO PREVENT A CATASTROPHIC RISK OR SECURITY RISK, EVEN IF THE HARM THAT WOULD BE PREVENTED IS NOT PROXIMATE IN TIME TO THE SITUATION.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_safety_incident_amended",
+     "section": "GBL § 1420(5) as proposed",
+     "quote": "5. \"Critical safety incident\" means any of the following: (a) unauthorized access to, modification of, or exfiltration of[, the] UNRELEASED model weights of a frontier model [that results in death or bodily injury]; (b) harm resulting from the materialization of a catastrophic risk; (c) [loss of control of a frontier model causing death or bodily injury; or (d) a frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk] CONDUCT BY A FOUNDATION MODEL OF A FRONTIER DEVELOPER THAT CIRCUMVENTS, DISABLES, EVADES, OR ATTEMPTS TO CIRCUMVENT, DISABLE, OR EVADE, A MATERIAL, TECHNICAL OR ORGANIZATIONAL CONTROL OF ITS FRONTIER DEVELOPER THAT LIMITS THE MODEL'S ACCESS TO SYSTEMS, RESOURCES, OR DATA, PROVIDES FOR ITS SUSPENSION OR MODIFICATION, OR MONITORS ITS CONDUCT OR CAPABILITIES, OUTSIDE OF THE CONTEXT OF AN EVALUATION DESIGNED TO ELICIT SUCH CONDUCT WHERE SUCH CONDUCT REMAINS CONFINED TO THE EVALUATION ENVIRONMENT; (D) CONDUCT BY A FRONTIER MODEL THAT, WITHOUT THE INTENT OF ANY USER, MATERIALLY IMPAIRS THE CONFIDENTIALITY, INTEGRITY, OR AVAILABILITY OF A COMPUTER SYSTEM OR COMPUTER NETWORK WHICH IS NOT OWNED OR OPERATED BY THE FRONTIER DEVELOPER OR USER AND WHERE SUCH CONDUCT OCCURS WITHOUT THE CONSENT OF THE OWNER OR OPERATOR OF SUCH SYSTEM OR NETWORK; (E) AN OCCURRENCE IN WHICH A SAFEGUARD AGAINST AN INCIDENT DESCRIBED IN THIS SUBDIVISION FAILED, WAS CIRCUMVENTED, OR WAS MATERIALLY DEGRADED, SUCH THAT, ABSENT TIMELY INTERVENTION, MITIGATION, OR FORTUITY, THERE WAS A SUBSTANTIAL LIKELIHOOD THAT SUCH A CRITICAL SAFETY INCIDENT WOULD HAVE RESULTED; OR (F) ANY OTHER OCCURRENCE OR CONDITION DESIGNATED BY REGULATION OF THE OFFICE WHICH IS RELATED TO CATASTROPHIC RISK, SECURITY RISK, OR THE AUTOMATION OF AI RESEARCH AND DEVELOPMENT.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute_amended",
+     "section": "GBL § 1420(12) as proposed",
+     "quote": "[9.] 12. (a) \"Frontier model\" means a foundation model that was trained using a quantity of computing power greater than 10º[26] 25 integer or floating-point operations, PROVIDED, HOWEVER, THAT FOUNDATION MODELS SHALL BE CONSIDERED TO BE FRONTIER MODELS IF THE OFFICE HAS DETERMINED THAT THE FOUNDATION MODEL: (I) IS AMONG THE MOST CAPABLE FOUNDATION MODELS; (II) POSSESSES CAPABILITIES WHICH POSE CATASTROPHIC RISK; AND (III) IS REASONABLY LIKELY TO POSSESS THE ABILITY TO AUTOMATE AI RESEARCH AND DEVELOPMENT.",
+     "value": {
+      "flops_gt": 1e+25,
+      "capability_designation_by_office": true
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_frontier_developer_amended",
+     "section": "GBL § 1420(14) as proposed",
+     "quote": "[10.] 14. \"Large frontier developer\" means a frontier developer that together with its affiliates collectively [had annual gross revenues in excess of five hundred million dollars in the preceding calendar year] INCURRED MORE THAN ONE BILLION DOLLARS IN EXPENDITURES FOR RESEARCH, DEVELOPMENT, TRAINING, FINE-TUNING, MODIFICATION, SECURITY, EVALUATION, OR OTHER ACTIVITIES WHICH HAVE CONTRIBUTED TO THE DEVELOPMENT, CREATION, OR MODIFICATION OF ONE OR MORE FRONTIER MODELS IN THE PRECEDING THIRTY-SIX MONTHS.",
+     "value": {
+      "rd_expenditure_usd_gt": 1000000000,
+      "lookback_months": 36,
+      "replaces_revenue_test": true
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "definition",
+     "key": "security_risk",
+     "section": "GBL § 1420(22) as proposed",
+     "quote": "22. \"SECURITY RISK\" MEANS A FORESEEABLE AND MATERIAL RISK OF UNAUTHORIZED ACCESS TO, MODIFICATION OF, OR TRANSFER OF THE UNRELEASED MODEL WEIGHTS OF A FRONTIER MODEL BY ANY PERSON, ENTITY, OR MODEL.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "duty",
+     "key": "dfs_minimum_standards",
+     "section": "GBL § 1422(1) as proposed",
+     "quote": "§ 1422. MINIMUM STANDARDS. 1. NO LATER THAN JANUARY FIRST, TWO THOUSAND TWENTY-NINE, THE OFFICE SHALL ADOPT REGULATIONS, WHICH SHALL BE BINDING ON LARGE FRONTIER DEVELOPERS, ESTABLISHING MINIMUM STANDARDS FOR THE FRONTIER AI FRAMEWORKS REQUIRED IN SECTION FOURTEEN HUNDRED TWENTY-ONE OF THIS ARTICLE AS WELL AS MINIMUM STANDARDS FOR REQUIRED MITIGATIONS OF CATASTROPHIC RISK AND SECURITY RISK WHICH SHALL ADDRESS: (A) EACH ELEMENT REQUIRED TO BE INCLUDED IN SUBDIVISION ONE OF SECTION FOURTEEN HUNDRED TWENTY-ONE OF THIS ARTICLE; (B) EACH TYPE OF CATASTROPHIC RISK ENUMERATED IN THE DEFINITION OF CATASTROPHIC RISK IN SUBDIVISION THREE OF SECTION FOURTEEN HUNDRED TWENTY OF THIS ARTICLE; (C) SECURITY RISKS; AND (D) THE AUTOMATION OF AI RESEARCH AND DEVELOPMENT.",
+     "value": {
+      "deadline": "2029-01-01"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "deadline",
+     "key": "critical_safety_incident_72_hours",
+     "section": "GBL § 1423(3)(a) as proposed",
+     "quote": "3. (a) [Subject to paragraph (b) of this subdivision, a] A frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the office within seventy-two hours from a determination that a critical safety incident has occurred or within seventy-two hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+     "value": {
+      "hours": 72
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "deadline",
+     "key": "imminent_risk_24_hours",
+     "section": "GBL § 1423(3)(b) as proposed",
+     "quote": "(b) If a frontier developer discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer shall disclose that incident within twenty-four hours to an authority, including any law enforcement agency or public safety agency with jurisdiction, that is appropriate based on the nature of that incident and as required by law.",
+     "value": {
+      "hours": 24
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "duty",
+     "key": "third_party_frontier_examiner_annual",
+     "section": "GBL § 1424(1)(a) as proposed",
+     "quote": "§ 1424. FRONTIER EXAMINERS. 1. (A) NO LATER THAN SIXTY DAYS AFTER THE EFFECTIVE DATE OF THIS ARTICLE OR SIXTY DAYS AFTER THE DATE ON WHICH A PERSON FIRST QUALIFIES AS A LARGE FRONTIER DEVELOPER, WHICHEVER IS LATER, AND THEREAFTER ON AN ANNUAL BASIS, A LARGE FRONTIER DEVELOPER SHALL RETAIN A FRONTIER EXAMINER TO PRODUCE A REPORT WHICH ASSESSES THE FOLLOWING: (I) WHETHER A LARGE FRONTIER DEVELOPER HAS COMPLIED WITH ITS FRONTIER AI FRAMEWORK AS WELL AS ANY INSTANCES OF NONCOMPLIANCE WITH SUCH FRAMEWORK; (II) WHETHER SUCH AI FRAMEWORK MAY REQUIRE ADDITIONAL DETAIL IN ORDER TO BETTER ASSESS SUCH COMPLIANCE; AND (III) WHETHER ANY STATEMENTS MADE BY THE LARGE FRONTIER DEVELOPER TO THE PUBLIC, OFFICE, ATTORNEY GENERAL, OR OTHER GOVERNMENTAL ENTITIES REGARDING CATASTROPHIC RISKS OR SECURITY RISKS, SUCH DEVELOPER'S MANAGEMENT OF SUCH RISKS, AND/OR SUCH DEVELOPER'S COMPLIANCE WITH ITS FRONTIER AI FRAMEWORK ARE INCONSISTENT WITH THE FINDINGS OF THE FRONTIER EXAMINER'S REPORT.",
+     "value": {
+      "days_to_retain": 60,
+      "interval": "annual"
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "duty",
+     "key": "compute_limitation_orders",
+     "section": "GBL § 1425 as proposed",
+     "quote": "§ 1425. COMPUTING POWER LIMITATIONS. 1. THE OFFICE SHALL BE EMPOWERED TO ADOPT REGULATIONS PRESCRIBING THE CIRCUMSTANCES UNDER WHICH, AND THE PROCEDURE BY WHICH, IT MAY ORDER THAT LARGE FRONTIER DEVELOPERS LIMIT COMPUTING POWER AS DESCRIBED IN THIS SECTION. SUCH ORDER SHALL APPLY TO ALL LARGE FRONTIER DEVELOPERS SIMULTANEOUSLY, PROVIDED HOWEVER THAT THE OFFICE SHALL RETAIN THE DISCRETION TO ORDER DIFFERENT LIMITATIONS OF COMPUTING POWER PER LARGE FRONTIER DEVELOPER AS THE OFFICE DEEMS NECESSARY AND IN ORDER TO ACHIEVE THE OBJECTIVE OF SUBDIVISION TWO OF THIS SECTION. 2. SUCH ORDER MAY ONLY BE ISSUED IN ORDER TO REDUCE CATASTROPHIC RISK, PREVENT A CRITICAL SAFETY INCIDENT, OR AVERT A COVERED EMERGENCY. SUCH ORDER MAY BE INFORMED BY REPORTS OR ASSESSMENTS SUBMITTED OR PUBLISHED UNDER THIS ARTICLE OR BY INFORMATION OTHERWISE AVAILABLE TO THE OFFICE. 3. SUCH ORDER MAY LIMIT THE AMOUNT OF COMPUTING POWER USED TO TRAIN NEW MODELS OF A LARGE FRONTIER DEVELOPER AND/OR THE AMOUNT OF COMPUTING POWER DEDICATED TO AUTOMATED RESEARCH AND DEVELOPMENT. 4. THE OFFICE SHALL RETAIN A FRONTIER EXAMINER AS DESCRIBED IN SECTION FOURTEEN HUNDRED TWENTY-FOUR OF THIS ARTICLE TO VERIFY COMPLIANCE WITH SUCH ORDER.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "duty",
+     "key": "whistleblower",
+     "section": "GBL § 1426(1)-(2) as proposed",
+     "quote": "§ 1426. WHISTLEBLOWER PROTECTIONS. 1. A LARGE FRONTIER DEVELOPER WHO IS AN EMPLOYER SHALL BE BOUND BY ALL OF THE PROVISIONS OF SECTION SEVEN HUNDRED FORTY OF THE LABOR LAW. 2. A LARGE FRONTIER DEVELOPER SHALL NOT MAKE, ADOPT, ENFORCE, OR ENTER INTO ANY RULE, REGULATION, POLICY, OR CONTRACT THAT PREVENTS AN EMPLOYEE FROM ENGAGING IN ANY OF THE PROTECTED ACTIVITIES PROVIDED IN PARAGRAPH (A), (B) OR (C) OF SUBDIVISION TWO OF SECTION SEVEN HUNDRED FORTY OF THE LABOR LAW.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty_per_day",
+     "section": "GBL § 1431(1) as proposed",
+     "quote": "§ 1431. Violations. 1. The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars [for a first violation] PER DAY THAT A FIRST VIOLATION OCCURS and in an amount not to exceed three million dollars per [subsequent violation, determined based on the severity of the violation] DAY THAT A SUBSEQUENT VIOLATION OCCURS where a large frontier developer fails to [publish or transmit a compliant document required to be published or transmitted under this article, makes a statement in violation of subdivision four of section fourteen hundred twenty-one of this article, fails to report an incident as required by section fourteen hundred twenty-two of this article, or fails to comply with its own frontier AI framework] COMPLY WITH THIS CHAPTER, A REGULATION ADOPTED PURSUANT TO THIS ARTICLE, OR A COURT ORDER ISSUED PURSUANT TO THIS SECTION.",
+     "value": {
+      "usd_max_per_day_first": 1000000,
+      "usd_max_per_day_subsequent": 3000000
+     },
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "enforcement",
+     "key": "ag_injunction_covered_emergency",
+     "section": "GBL § 1431(2)(a)-(b) as proposed",
+     "quote": "2. (A) THE ATTORNEY GENERAL MAY FURTHER BRING AN ACTION IN A COURT OF COMPETENT JURISDICTION FOR INJUNCTIVE RELIEF, INCLUDING A TEMPORARY RESTRAINING ORDER, AGAINST A LARGE FRONTIER DEVELOPER WHERE: (I) THE LARGE FRONTIER DEVELOPER VIOLATES THIS ARTICLE OR FAILS TO COMPLY WITH A REGULATION ADOPTED PURSUANT TO THIS ARTICLE; (II) A FRONTIER EXAMINER REPORTS PURSUANT TO SUBDIVISION SEVEN OF SECTION FOURTEEN HUNDRED TWENTY-FOUR OF THIS ARTICLE THAT THERE IS A COVERED EMERGENCY RELATED TO THE LARGE FRONTIER DEVELOPER'S ACTIVITIES; OR (III) THE ATTORNEY GENERAL OTHERWISE HAS REASON TO BELIEVE, INCLUDING ON THE BASIS OF A REPORT OR ASSESSMENT SUBMITTED OR PUBLISHED UNDER THIS ARTICLE, THAT THERE IS A COVERED EMERGENCY RELATED TO THE LARGE FRONTIER DEVELOPER'S ACTIVITIES. (B) IN AN ACTION UNDER THIS SECTION, THE COURT MAY ORDER ANY RELIEF REASONABLY NECESSARY TO PREVENT OR MATERIALLY MITIGATE THE COVERED EMERGENCY OR REMEDY THE VIOLATION, INCLUDING CORRECTIVE ACTIONS, THE CESSATION OF ANY ACTIVITY, AND/OR AN ORDER RESTRICTING THE DEPLOYMENT, USE, OR AVAILABILITY OF A MODEL WITHIN THE STATE. THE COURT MAY MODIFY OR DISSOLVE AN ORDER AS CIRCUMSTANCES CHANGE.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "kind": "deadline",
+     "key": "effective_date",
+     "section": "S10731 § 8",
+     "quote": "§ 8. This act shall take effect on the on the same date and in the same manner as chapter 699 of the laws of 2025, takes effect.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    }
+   ],
+   "notes": "Bill text in standard NY amendment format: new matter in CAPS, deleted matter in [brackets]; quotes preserve both. FLOP threshold renders as \"10º[26] 25\" (i.e. 10^26 struck, 10^25 inserted). The effective-date clause contains the bill's own duplicated \"on the on the\". Sponsor memo (same page) is a secondary description and was not used for numbers. Bill still in Senate Rules; legislature not in session until January 2027, and bills not passed die at end of 2026 session (2025-2026 two-year session) unless reintroduced (procedural inference, not verified on page)."
+  },
+  {
+   "id": "ca-ab1-2027",
+   "name": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act, AB 1 (Bauer-Kahan)",
+   "citation": "AB 1 (2027-2028), amends Bus. & Prof. Code §§ 22757.10-22757.16, adds §§ 22757.12.3, 22757.12.7, 22757.13.3, 22757.13.5, 22757.13.7; adds Gov. Code § 8586.51; amends Lab. Code §§ 1107-1107.2",
+   "status": "Introduced 2026-12-07 (read first time); 2026-12-08 \"From printer. May be heard in committee January 7.\" Not yet referred to committee. Urgency statute (needs 2/3 vote).",
+   "effective": null,
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk",
+     "section": "B&P § 22757.11(d) as proposed",
+     "quote": "(d) “Catastrophic risk” means a foreseeable and material risk of any of the following: (1) A frontier model materially contributing to the death of, or serious injury to, at least one person or at least _____ dollars ($____) in damage to, or loss of, property arising from a critical safety incident. (2) A person or entity, including, but not limited to, an employee or contractor of the frontier developer, a frontier model, or a state or nonstate external actor gaining access to, modifying, or transferring the unreleased model weights of a frontier model without authorization. (3) A frontier model engaging in recursive self-improvement outside the scope of an evaluation designed to elicit that behavior.",
+     "value": {
+      "deaths_or_serious_injuries_gte": 1,
+      "property_damage_usd": "blank in introduced text"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_safety_incident",
+     "section": "B&P § 22757.11(g)(1)",
+     "quote": "(g) (1) “Critical safety incident” means any of the following: (A) Any of the following incidents involving a foundation model exercising a dangerous capability: (i) A frontier model materially contributing to the death or serious physical injury of one or more people arising from a single incident. (ii) A frontier model materially contributing to more than _____ dollars ($_____) in damage to, or loss of, property arising from a single incident. (iii) A frontier model materially impairing the confidentiality, integrity, or availability of a computer system, as defined in Section 502 of the Penal Code, or computer network, as defined in Section 502 of the Penal Code, that is not owned or operated by the frontier developer without the consent of the computer system’s or computer network’s owner or operator. (iv) A frontier model materially impairing the effectiveness of mitigations against catastrophic risks outside the scope of an evaluation designed to elicit that behavior, including by concealing or misrepresenting its actions, deceiving or manipulating a natural person, or resisting efforts to restrict or terminate its operation. (v) A frontier model engaging in recursive self-improvement outside the scope of an evaluation designed to elicit that behavior. (vi) A frontier model running additional instances of itself or exfiltrating its model weights across external computing systems without authorization and outside the scope of an evaluation designed to elicit that behavior. (B) A person or entity, including, but not limited to, an employee or contractor of the frontier developer, a frontier model, or a state or nonstate external actor, gaining unauthorized access to, modifying, or transferring the unreleased model weights of a frontier model. (C) An occurrence in which, absent timely intervention, mitigation, or fortuity, there is a substantial likelihood that an incident described in subparagraph (A) or (B) will occur. (D) Any other incidents described in regulations adopted by the office that are of comparable risk to the incidents described in this paragraph.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "definition",
+     "key": "dangerous_capability",
+     "section": "B&P § 22757.11(h)",
+     "quote": "(h) “Dangerous capability” means the ability of a foundation model to autonomously perform substantial steps toward, or materially increase a person’s ability to do, any of the following: (1) Creating or releasing a chemical, biological, radiological, or nuclear weapon. (2) Conducting a cyberattack. (3) Engaging in conduct that, if committed by a natural person, would constitute the crime of murder, assault, extortion, or theft, including theft by false pretense. (4) Materially impairing the effectiveness of mitigations imposed on the foundation model, including by concealing or misrepresenting its actions, deceiving or manipulating a natural person, or resisting efforts to restrict or terminate its operation. (5) Engaging in recursive self-improvement. (6) Running additional instances of itself or exfiltrating its model weights across external computing systems. (7) Any additional capability described in regulations adopted by the office that poses a comparable risk to a capability described in this subdivision.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_developer",
+     "section": "B&P § 22757.11(l)",
+     "quote": "(l) (1) “Frontier developer” means a person who trains, or initiates the training of, a frontier model or who directs or initiates the training of a frontier model by a third party. (2) “Frontier developer” does not include a person that together with its affiliates incurred less than ten million dollars ($10,000,000) in expenditures that contributed to the research or development of one or more frontier models in the preceding 12 months.",
+     "value": {
+      "rd_expenditure_floor_usd": 10000000,
+      "lookback_months": 12
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute_or_capability",
+     "section": "B&P § 22757.11(m)",
+     "quote": "(m) “Frontier model” means a foundation model that meets either of the following criteria: (1) (A) The foundation model was trained using a quantity of computing power greater than 10^25 integer or floating-point operations. (B) For purposes of this paragraph, the quantity of computing power used to train the foundation model includes computing power for the original training run, any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to the foundation model, and computing power for generating synthetic data used to train the foundation model. (2) The foundation model possesses, or is reasonably likely to possess, one or more dangerous capabilities regardless of the quantity of computing power used to train the model.",
+     "value": {
+      "flops_gt": 1e+25,
+      "includes_synthetic_data_compute": true,
+      "capability_trigger": "dangerous capability"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_frontier_developer",
+     "section": "B&P § 22757.11(n)",
+     "quote": "(n) “Large frontier developer” means a frontier developer that, collectively with its affiliates, incurred more than one hundred million dollars ($100,000,000) in expenditures that contributed to the research or development of frontier models in the preceding 12 months.",
+     "value": {
+      "rd_expenditure_usd_gt": 100000000,
+      "lookback_months": 12
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "definition",
+     "key": "recursive_self_improvement",
+     "section": "B&P § 22757.11(t)",
+     "quote": "(t) “Recursive self-improvement” means a process in which a foundation model conducts research and development that materially improves, or is reasonably likely to materially improve, its own capabilities or those of a successor foundation model without active and continuous human oversight.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "definition",
+     "key": "risk_containment_protocol",
+     "section": "B&P § 22757.11(u)",
+     "quote": "(u) “Risk containment protocol” means a documented set of procedures and technical measures maintained by a frontier developer to promptly suspend the research, development, assessment, storage, use, or release of a frontier model under the frontier developer’s control and to identify, contain, and mitigate a critical safety incident.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "duty",
+     "key": "publish_frontier_ai_framework",
+     "section": "B&P § 22757.12(a)",
+     "quote": "22757.12. (a) A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to frontier models researched, developed, assessed, stored, or used by the large frontier developer and describes the large frontier developer’s practices in detail with respect to all of the following:",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "framework_quarterly_review",
+     "section": "B&P § 22757.12(b)",
+     "quote": "(b) (1) A large frontier developer shall review and, as appropriate, update its frontier AI framework at least quarterly. (2) A large frontier developer that materially modifies its frontier AI framework shall clearly and conspicuously publish the modified frontier AI framework and a justification for that modification within 30 days.",
+     "value": {
+      "review_interval_months": 3,
+      "republish_days": 30
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "duty",
+     "key": "safety_investment_ratio",
+     "section": "B&P § 22757.12(c)",
+     "quote": "(c) (1) On or before February 1, 2028, and annually thereafter, a large frontier developer shall publish its safety investment ratio for the previous calendar year in a publicly accessible format on the large frontier developer’s internet website. (2) A large frontier developer shall not publish a safety investment ratio that has not been verified by an embedded evaluator pursuant to this chapter.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "risk_report_quarterly",
+     "section": "B&P § 22757.12(f)",
+     "quote": "(f) On or before March 31, 2027, or within 90 days after first qualifying as a large frontier developer, whichever is later, a large frontier developer shall transmit an unredacted risk report to the office every three months, or pursuant to another reasonable schedule set forth in regulations duly adopted by the office, that includes all of the following:",
+     "value": {
+      "months": 3,
+      "first_due": "2027-03-31"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "duty",
+     "key": "kill_switch_risk_containment_protocol",
+     "section": "B&P § 22757.12.3(a)",
+     "quote": "22757.12.3. (a) A frontier developer shall do both of the following before initially using or releasing a frontier model in a manner that could foreseeably affect a third party: (1) Notify the office of both of the following: (A) The identity of the frontier developer. (B) Whether the frontier developer qualifies as a large frontier developer under this chapter. (2) Develop and maintain a risk containment protocol that enables the frontier developer to promptly do both of the following: (A) Suspend the research, development, assessment, use, and release of frontier models under the frontier developer’s control. (B) Contain and report to the office a critical safety incident upon becoming aware of it.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "duty",
+     "key": "pre_use_assessment_and_suspension",
+     "section": "B&P § 22757.12.3(b)",
+     "quote": "(b) A frontier developer shall do all of the following with respect to any frontier model under the frontier developer’s control: (1) Assess the frontier model for catastrophic risks and implement adequate mitigations to ensure the likelihood of a catastrophic risk materializing is negligible before using or releasing the frontier model in a manner that could foreseeably affect a third party. (2) Maintain active and continuous human oversight of the frontier model, including during the frontier model’s research, development, assessment, use, and release. (3) Monitor and record any actions initiated or executed by the frontier model, including, but not limited to, any interactions with external tools, systems, services, or other artificial intelligence systems. The record shall be both of the following: (A) Sufficiently detailed to enable the developer or an embedded evaluator to reconstruct the full sequence of actions taken by the frontier model. (B) Retained for at least five years after the record is generated or, if the record is relevant to a critical safety incident, for at least five years after the completion of any investigation of the incident by the frontier developer or an embedded evaluator pursuant to this chapter. (4) Promptly suspend the use and release of a frontier model upon discovering that the likelihood of a catastrophic risk materializing is not negligible and refrain from using or releasing the frontier model in a manner that could foreseeably affect a third party until adequate mitigations have been implemented.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "pre_training_notice_30_days",
+     "section": "B&P § 22757.12.7(a)(1)",
+     "quote": "22757.12.7. (a) (1) A large frontier developer shall notify the office at least 30 days before first initiating the training of a foundation model that is reasonably likely to qualify as a frontier model once training is complete.",
+     "value": {
+      "days_before_training": 30
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "duty",
+     "key": "embedded_evaluator_pre_release_gate",
+     "section": "B&P § 22757.12.7(d)(4)",
+     "quote": "(4) A large frontier developer shall not use or release a frontier model in a manner that could foreseeably affect a third party until an embedded evaluator has completed an evaluation and submitted a report pursuant to this subdivision.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "critical_safety_incident_24_hours",
+     "section": "B&P § 22757.13(c)(1)",
+     "quote": "(c) (1) Subject to paragraph (2), a frontier developer or an embedded evaluator shall report any critical safety incident pertaining to one or more of the frontier developer’s frontier models to the office within 24 hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+     "value": {
+      "hours": 24,
+      "recipient": "Cal OES"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "imminent_risk_1_hour",
+     "section": "B&P § 22757.13(c)(2)",
+     "quote": "(2) If a frontier developer or an embedded evaluator discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer or embedded evaluator shall disclose that incident within one hour to an authority, including any law enforcement agency or public safety agency with jurisdiction, that is appropriate based on the nature of that incident and as required by law.",
+     "value": {
+      "hours": 1
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "third_party_notification_48_hours",
+     "section": "B&P § 22757.13(c)(4)",
+     "quote": "(4) A frontier developer shall notify any third party that has been materially affected by a critical safety incident involving one or more frontier models under the frontier developer’s control within 48 hours of discovering the incident. The notification shall describe the nature of the incident, any known or reasonably foreseeable risks to the third party, and any measures the third party can take to mitigate those risks.",
+     "value": {
+      "hours": 48
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "enforcement",
+     "key": "oes_emergency_orders",
+     "section": "B&P § 22757.13.7(a)(1),(b)",
+     "quote": "22757.13.7. (a) (1) If the office determines that immediate action is necessary to reduce the likelihood or severity of a critical safety incident, the office may issue an emergency order to prevent, halt, or mitigate the critical safety incident or harms associated with the critical safety incident pursuant to Article 13 (commencing with Section 11460.10) of Chapter 4.5 of Part 1 of Division 3 of Title 2 of the Government Code, notwithstanding subdivision (c) of Section 11460.20 of the Government Code. (2) For the purposes of emergency orders issued under paragraph (1), the office shall not be required to have adopted regulations pursuant to Section 11460.20 of the Government Code. (3) A determination by the office under paragraph (1) constitutes a finding of an immediate danger to the public health, safety, or welfare that requires immediate agency action for purposes of Section 11460.30 of the Government Code. (b) An emergency order issued under subdivision (a) may require a person to take any action reasonably necessary to reduce the likelihood or severity of a critical safety incident, including, but not limited to, requiring the frontier developer to do any of the following: (1) Cease research, development, assessment, use, or release of a frontier model under the developer’s control.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "B&P § 22757.15(a)-(b)",
+     "quote": "22757.15. (a) A frontier developer that fails to comply with this chapter shall be subject to a civil penalty in an amount dependent upon the severity of the violation that does not exceed the greater of one million dollars ($1,000,000) or ____ percent of the frontier developer’s global annual revenue in the most recent fiscal year, per violation per day that the violation occurs. (b) Each subsequent violation by a frontier developer subjects the frontier developer to a civil penalty in an amount that does not exceed the higher of three million dollars ($3,000,000) or ____ percent of the frontier developer’s global annual revenue in the most recent fiscal year, per day that the violation occurs.",
+     "value": {
+      "usd_max_per_violation_per_day_first": 1000000,
+      "usd_max_per_day_subsequent": 3000000,
+      "revenue_pct": "blank in introduced text"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "enforcement",
+     "key": "ag_only",
+     "section": "B&P § 22757.15(d)",
+     "quote": "(d) A civil penalty described in this section shall be recovered in a civil action brought only by the Attorney General.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "definition",
+     "key": "covered_employee_expanded",
+     "section": "Lab. Code § 1107(a) as proposed",
+     "quote": "1107. For purposes of this chapter: (a) “Covered employee” means an employee, former employee, contractor, subcontractor, unpaid advisor, board member, or corporate officer of a frontier developer.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "duty",
+     "key": "whistleblower_recipients_expanded",
+     "section": "Lab. Code § 1107.1(a) as proposed",
+     "quote": "1107.1. (a) A frontier developer shall not make, adopt, enforce, or enter into a rule, regulation, policy, or contract that prevents a covered employee from disclosing, or retaliates against a covered employee for disclosing, information to the Attorney General, the Office of Emergency Services, a federal authority, the Legislature, an embedded evaluator, a person with authority over the covered employee, or another covered employee who has authority to investigate, discover, or correct the reported issue, if the covered employee has reasonable cause to believe that the information discloses either of the following:",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "kind": "deadline",
+     "key": "urgency_clause",
+     "section": "AB 1 § 21",
+     "quote": "SEC. 21. This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the California Constitution and shall go into immediate effect.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    }
+   ],
+   "notes": "AB 1 text read from leginfo with struck-through (deleted) matter removed and inserted (italic) matter kept, i.e. the law as it would read if enacted. Dollar thresholds for catastrophic risk / CSI property damage and the revenue-percentage penalty multiplier are literal blanks (\"_____\") in the introduced text. AB 1 does not touch SB 53 § 5 (local preemption, uncodified) and adds no state-preemption terms. Conflicts with SB 27 (both rewrite § 22757.11 differently; e.g. AB 1 lowers catastrophic-risk death count to \"at least one person\", SB 27 keeps \"more than 50\")."
+  },
+  {
+   "id": "ca-sb27-2027",
+   "name": "SB 27 (Becker), \"Very large frontier developers: research and development reports\" (reported as \"Keeping Human Control of AI Act\")",
+   "citation": "SB 27 (2027-2028), amends Bus. & Prof. Code § 22757.11; adds §§ 22757.20-22757.24",
+   "status": "Introduced 2026-12-07, to Senate Rules Committee for assignment; 2026-12-08 \"From printer. May be acted upon on or after January 7.\" Urgency statute (needs 2/3 vote).",
+   "effective": null,
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk",
+     "section": "B&P § 22757.11(c)(1) as proposed",
+     "quote": "(c) (1) “Catastrophic risk” means a foreseeable and material risk that a frontier developer’s development, storage, use, or release of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident involving a frontier model doing any of the following: (A) Providing expert-level assistance in the creation or release of a chemical, biological, radiological, or nuclear weapon. (B) Engaging in conduct with no meaningful human oversight, intervention, or supervision that is either a cyberattack or, if the conduct had been committed by a human, would constitute the crime of murder, assault, extortion, or theft, including theft by false pretense. (C) Evading the control of its frontier developer or user.",
+     "value": {
+      "deaths_or_serious_injuries_gt": 50,
+      "property_damage_usd_gt": 1000000000,
+      "single_incident": true
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "definition",
+     "key": "covered_research_and_development",
+     "section": "B&P § 22757.11(f) as proposed",
+     "quote": "(f) “Covered research and development” means any use of covered computing power other than serving customers, safety and security, or another activity designated by regulations adopted by the office as not contributing to increasing frontier model capabilities.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_capability_escalation",
+     "section": "B&P § 22757.11(g) as proposed",
+     "quote": "(g) “Critical capability escalation” means a circumstance in which frontier model capabilities are advancing at a rate that is reasonably likely to prevent a very large frontier developer from mitigating catastrophic risk or security risk to a reasonable level.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute",
+     "section": "B&P § 22757.11(l) as proposed",
+     "quote": "(l) (1) “Frontier model” means a foundation model that was trained using a quantity of computing power greater than 10^25 integer or floating-point operations. (2) The quantity of computing power described in paragraph (1) shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation model.",
+     "value": {
+      "flops_gt": 1e+25
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_frontier_developer_revenue_unchanged",
+     "section": "B&P § 22757.11(n) as proposed",
+     "quote": "(n) “Large frontier developer” means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars ($500,000,000) in the preceding calendar year.",
+     "value": {
+      "annual_gross_revenue_usd_gt": 500000000
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "coverage",
+     "key": "very_large_frontier_developer",
+     "section": "B&P § 22757.11(v) as proposed",
+     "quote": "(v) “Very large frontier developer” means a frontier developer that collectively with its affiliates incurred more than one billion dollars ($1,000,000,000) in expenditures for research, development, evaluation, security, or other activities that contributed to the research or development of one or more frontier models in the preceding 12 months, including compensation of employees and contractors, including equity-based compensation, and the cost of acquiring or using computing resources, whether purchased, leased, or obtained as a service.",
+     "value": {
+      "rd_expenditure_usd_gt": 1000000000,
+      "lookback_months": 12
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "deadline",
+     "key": "monthly_frontier_visibility_report",
+     "section": "B&P § 22757.20(a)(1)",
+     "quote": "22757.20. (a) (1) On or before May 5, 2027, or on the fifth day of a month within 60 days of first qualifying as a very large frontier developer, whichever is later, and on the fifth day of each month thereafter, a very large frontier developer shall clearly and conspicuously publish on its internet website a frontier visibility report that contains all of the following:",
+     "value": {
+      "first_due": "2027-05-05",
+      "interval": "monthly"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "duty",
+     "key": "independent_verification_from_oct_2028",
+     "section": "B&P § 22757.20(a)(2)",
+     "quote": "(2) Beginning October 1, 2028, a frontier visibility report shall not be deemed compliant with this subdivision unless its contents have been verified by an independent verification organization to accurately describe the activities listed in this subdivision",
+     "value": {
+      "from": "2028-10-01"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "deadline",
+     "key": "material_change_supplement_10_days",
+     "section": "B&P § 22757.20(c)",
+     "quote": "(c) If there is a material change to a very large frontier developer’s assessment described in subparagraph (A) of paragraph (1) of subdivision (a), to the types of activities it counts toward a category described in subparagraph (C) of paragraph (1) of subdivision (a), to the percentage of computing power used for any of those categories, or to the methodology it uses to measure computing power for a category pursuant to subparagraph (D) of paragraph (1) of subdivision (a), the very large frontier developer shall, within 10 days of the change, clearly and conspicuously publish on its internet website a supplement to its most recent frontier visibility report that describes the change and, for a change to those types of activities or that methodology, the justification for it.",
+     "value": {
+      "days": 10
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "duty",
+     "key": "rd_compute_cap",
+     "section": "B&P § 22757.22(a)(1)",
+     "quote": "22757.22. (a) (1) Beginning April 1, 2027, a very large frontier developer shall not use more than ____ percent of the total computing power described in subparagraph (C) of paragraph (1) of subdivision (a) of Section 22757.20 for the activities described in subclause (III) of clause (i) of subparagraph (C) of paragraph (1) of subdivision (a) of Section 22757.20.",
+     "value": {
+      "from": "2027-04-01",
+      "cap_pct": "blank in introduced text"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "duty",
+     "key": "post_weight_change_operating_freeze",
+     "section": "B&P § 22757.22(b)",
+     "quote": "(b) Beginning April 1, 2027, or beginning on the first day of the second calendar month after qualifying as a very large frontier developer, whichever is later, a very large frontier developer shall not do any of the following with respect to a frontier model during the first ____ days after its model weights were last changed: (1) Operate the frontier model other than to train it, to evaluate it, for serving customers, or for safety and security. (2) Use information that is generated by the frontier model during an activity permitted pursuant to paragraph (1) to materially improve frontier model architectures or training processes.",
+     "value": {
+      "freeze_days": "blank in introduced text"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "B&P § 22757.23(a)(1)-(2)",
+     "quote": "22757.23. (a) (1) A frontier developer that fails to comply with this chapter shall be subject to injunctive relief and a civil penalty in an amount dependent upon the severity of the violation that does not exceed the greater of one million dollars ($1,000,000) or ____ percent of the frontier developer’s global annual revenue in the most recent fiscal year per violation per day that the violation occurs. (2) A frontier developer that violates this chapter after a court has entered a final judgment against that frontier developer is subject to a civil penalty in an amount that does not exceed the higher of three million dollars ($3,000,000) or ____ percent of the frontier developer’s global annual revenue in the most recent fiscal year.",
+     "value": {
+      "usd_max_per_violation_per_day": 1000000,
+      "usd_max_after_final_judgment": 3000000,
+      "revenue_pct": "blank"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "enforcement",
+     "key": "ag_only",
+     "section": "B&P § 22757.23(b)",
+     "quote": "(b) A civil penalty described in subdivision (a) or injunctive relief pursuant to this section shall be recovered or obtained in a civil action brought only by the Attorney General.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_cumulative",
+     "section": "SB 27 § 8(b)",
+     "quote": "(b) The duties and obligations imposed by this act are cumulative with any other duties or obligations imposed under other law and shall not be construed to relieve any party from any duties or obligations imposed under other law and do not limit any rights or remedies under existing law.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "kind": "deadline",
+     "key": "urgency_clause",
+     "section": "SB 27 § 10",
+     "quote": "SEC. 10. This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the California Constitution and shall go into immediate effect.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    }
+   ],
+   "notes": "Text read with struck-through matter removed. The phrase \"Keeping Human Control of AI Act\" does not appear in the bill text; the leginfo title is \"Very large frontier developers: research and development reports.\" No short-title section. § 22757.21 is intent language only (embedded evaluators to come). Percent cap, freeze-days and penalty revenue percentages are blanks in the introduced text. Changes \"deploy\" to \"release\" in definitions (§ 22757.11(r))."
+  },
+  {
+   "id": "us-hr9925-frontier-act",
+   "name": "Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act (FRONTIER Act), H.R. 9925",
+   "citation": "H.R. 9925, 119th Cong. (introduced 2026-07-23, Obernolte et al.)",
+   "status": "Introduced 2026-07-23; referred to House Energy and Commerce and Science, Space, and Technology. No further action on congress.gov as of 2026-12-10 (3 actions, all referral).",
+   "effective": null,
+   "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm",
+   "provisions": [
+    {
+     "kind": "definition",
+     "key": "catastrophic_risk",
+     "section": "§ 2(6)",
+     "quote": "(6) Catastrophic risk.--The term ``catastrophic risk'' means-- (A) a foreseeable and material risk that a frontier developer's development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people, or more than $1,000,000,000 in damage to, or loss of, property, arising from a single incident involving a frontier model doing any of the following: (i) providing, in the development or release of a chemical, biological, radiological, nuclear, or cyber weapon, assistance that is not publicly available; (ii) engaging in conduct with no meaningful human oversight or intervention, that-- (I) is a cyberattack; or (II) if such conduct is committed by an individual, would constitute murder, assault, extortion, or theft, including such theft by false pretense; or (iii) evading control of such developer or a user of such model; and (B) does not include a foreseeable and material risk from any of the following: (i) information that a frontier model outputs if the information is otherwise publicly accessible in a substantially similar form from a source other than a foundation model; (ii) lawful activity of the Federal Government; or (iii) harm caused by a frontier model in combination with other software if such model did not materially contribute to the harm.",
+     "value": {
+      "deaths_or_serious_injuries_gt": 50,
+      "property_damage_usd_gt": 1000000000,
+      "single_incident": true
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "definition",
+     "key": "critical_safety_incident",
+     "section": "§ 2(7)",
+     "quote": "(7) Critical safety incident.--The term ``critical safety incident'' means any of the following: (A) Unauthorized access to, modification of, or exfiltration of, the model weights of a frontier model. (B) Harm resulting from the materialization of a catastrophic risk. (C) Loss of control of such model. (D) A frontier model using deceptive techniques against its frontier developer to subvert the controls or monitoring of such developer, outside the context of an evaluation designed to elicit such behavior, in a manner that demonstrates materially increased catastrophic risk.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_developer",
+     "section": "§ 2(11)",
+     "quote": "(11) Frontier developer.--The term ``frontier developer'' means an entity operating in interstate or foreign commerce that has trained, or initiated the training of, a frontier model using a quantity of computing power that meets the technical specifications set forth in subsection (l).",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_model_compute",
+     "section": "§ 2(12)",
+     "quote": "(12) Frontier model.--The term ``frontier model'' means a foundation model that was trained using a quantity of computing power greater than 10-26 integer or floating-point operations. The quantity of computing power described in this paragraph includes computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other substantial modification the developer applies to a preceding foundation model.",
+     "value": {
+      "flops_gt": 1e+26
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "large_frontier_developer",
+     "section": "§ 2(15)",
+     "quote": "(15) Large frontier developer.--The term ``large frontier developer'' means a frontier developer that, together with its affiliates, collectively, during the preceding 36-month period, determined as of the first day of each calendar month, both-- (A) had gross revenues in excess of $50,000,000; and (B) incurred not less than $1,000,000,000 in AI-related development expenditures.",
+     "value": {
+      "gross_revenue_usd_gt": 50000000,
+      "ai_dev_expenditure_usd_gte": 1000000000,
+      "lookback_months": 36
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "very_large_frontier_developer",
+     "section": "§ 2(22)",
+     "quote": "(22) Very large frontier developer.--The term ``very large frontier developer'' means a frontier developer that, together with its affiliates, collectively, during the preceding 36-month period, determined as of the first day of each calendar month, both-- (A) had gross revenues in excess of $5,000,000,000; and (B) incurred not less than $10,000,000,000 in AI-related development expenditures.",
+     "value": {
+      "gross_revenue_usd_gt": 5000000000,
+      "ai_dev_expenditure_usd_gte": 10000000000,
+      "lookback_months": 36
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "publish_frontier_ai_framework",
+     "section": "§ 4(a)",
+     "quote": "(a) Frontier AI Framework.--Not later than one year after the date of enactment of this Act, or 90 days after a developer first qualifies as a large frontier developer, whichever is later, a large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on a publicly available website of such developer a frontier AI framework that satisfies the following requirements:",
+     "value": {
+      "deadline": "later of 1 year after enactment or 90 days after qualifying"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "framework_material_modification_30_days",
+     "section": "§ 4(b)(2)",
+     "quote": "(2) Material modification.--If a large frontier developer makes a material modification to the frontier AI framework of such developer published pursuant to subsection (a), not later than 30 days after the date of such modification, such developer shall publish on a publicly available website a justification for such modification.",
+     "value": {
+      "days": 30
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "annual_third_party_compliance_audit",
+     "section": "§ 4(c)",
+     "quote": "(c) Compliance Audit.--Not later than one year after the date of enactment of this Act, or 90 days after a developer first qualifies as a large frontier developer, whichever is later, and annually thereafter, a large frontier developer shall retain a third party to perform an independent audit of compliance with the frontier AI framework of such developer published pursuant to subsection (a). The third party shall conduct the audit consistent with generally accepted auditing approaches, best practices, frameworks, and methods and shall possess demonstrated competence to perform the audit, including experience employing or contracting with individuals who possess technical expertise in the safety of frontier models. A large frontier developer shall not retain a third party if either the developer or the third party has a financial interest in the other. A large frontier developer may compensate a third party for its services but shall not condition any payment, or the amount of any payment, on the results of the third party's audit.",
+     "value": {
+      "interval": "annual",
+      "applies_to": "large_frontier_developer"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "transparency_report",
+     "section": "§ 4(d)(1)",
+     "quote": "(d) Transparency Report.-- (1) In general.--Before, or concurrently with, deploying a frontier model that is new or includes a substantial modification, the frontier developer of such model shall publish on a publicly available website of such developer a report on such model that includes information relating to the following:",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "internal_use_assessment_quarterly",
+     "section": "§ 4(g)(2)(B)",
+     "quote": "(B) Periodic transmittal.--Not less frequently than every 3 months, or pursuant to another reasonable schedule specified by a large frontier developer in writing and agreed to by the Under Secretary, such developer shall transmit to the Under Secretary, through the mechanism established under subparagraph (g)(2)(A), a summary of an assessment of catastrophic risks arising from internal use of its frontier models.",
+     "value": {
+      "months": 3,
+      "recipient": "Under Secretary of Commerce for AI Security"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "critical_safety_incident_72_hours",
+     "section": "§ 4(h)(1)",
+     "quote": "(1) In general.--Subject to subsection (g) and except as provided in paragraph (2), not later than 72 hours after a frontier developer learns facts sufficient to establish a reasonable belief that a critical safety incident has occurred with respect to a frontier model of such developer, such developer shall submit through the mechanism established under subsection (g)(1) a report on such incident.",
+     "value": {
+      "hours": 72,
+      "recipient": "Under Secretary of Commerce for AI Security"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "imminent_risk_24_hours",
+     "section": "§ 4(h)(2)",
+     "quote": "(2) Imminent risk.--Not later than 24 hours after a frontier developer discovers a critical safety incident that poses an imminent risk of death or serious physical injury, such developer shall report such incident to a law enforcement agency with jurisdiction over such incident.",
+     "value": {
+      "hours": 24
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "enforcement",
+     "key": "state_ag_opt_in",
+     "section": "§ 4(i)",
+     "quote": "(i) State Attorneys General Opt-In.--Pursuant to the regulations promulgated by the Under Secretary under section 3, State Attorneys General may opt in to receive reports submitted to the Under Secretary under subsections (g) and (h).",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty_sec4",
+     "section": "§ 4(j)(1)-(2)",
+     "quote": "(j) Civil Penalty.-- (1) In general.--A frontier developer that violates this section shall be subject to a civil penalty of not more than $1,000,000 per violation. For purposes of this paragraph, each day during which a violation continues constitutes a separate violation. (2) Action by attorney general.--The Attorney General may bring an action to collect a civil penalty under paragraph (1) and for an injunction ensuring compliance with the provisions of this section.",
+     "value": {
+      "usd_max_per_violation": 1000000,
+      "each_day_separate": true,
+      "enforcer": "US Attorney General; opted-in State AGs"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "registration_daily_penalty",
+     "section": "§ 4(k)(6)",
+     "quote": "(6) Civil penalty.--A large frontier developer that develops, deploys, or operates a frontier model without a current disclosure statement on file under this subsection, that submits false information in such a statement, or that fails to timely pay a fee required under paragraph (k)(4), shall be subject to a civil penalty of $10,000 for each day of noncompliance, which the Attorney General or a State Attorney General who has opted in under subsection (i) may bring an action to collect.",
+     "value": {
+      "usd_per_day": 10000
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "ivo_ongoing_assessment",
+     "section": "§ 5(b)",
+     "quote": "(b) Assessment Requirement.--Not later than one year after the date on which the Under Secretary first licenses an IVO with capacity to accept an engagement under this section, or 90 days after a developer first qualifies as a very large frontier developer, whichever is later, a very large frontier developer shall retain an independent verification organization that has been licensed pursuant to the regulations prescribed under subsection (c) of section 3 to perform ongoing assessment of the adequacy of the very large frontier developer's frontier AI framework, governance policies and practices, risk-monitoring, and mitigation of detected risks for achieving acceptable levels of catastrophic risk mitigation. All assessment, monitoring, reporting, and corrective action obligations under this section shall apply to catastrophic risks arising from a very large frontier developer's internal use of frontier models, in addition to catastrophic risks arising from the release of such frontier models for use by third parties.",
+     "value": {
+      "applies_to": "very_large_frontier_developer"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty_sec5",
+     "section": "§ 5(p)(2)(A)",
+     "quote": "(A) In general.--A very large frontier developer that violates subsection (b), (e), (g), (h), (i), (j), or (k), or that makes a material misrepresentation or omission in a post-assessment report submitted under subsection (g), shall be subject to a civil penalty of not more than $1,000,000 per violation. For purposes of this subparagraph, each day during which a violation continues constitutes a separate violation.",
+     "value": {
+      "usd_max_per_violation": 1000000,
+      "each_day_separate": true
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "emergency_order_kill_switch",
+     "section": "§ 8(a)(1)",
+     "quote": "(1) In general.--The Secretary may issue an emergency order suspending or restricting a frontier developer's development, deployment, or internal use of a frontier model upon finding that such development, deployment, or internal use of that model presents an imminent catastrophic risk.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "emergency_order_civil_and_criminal",
+     "section": "§ 8(m)(1),(3)",
+     "quote": "(1) Civil penalty.--A person bound by an emergency order under paragraph (d)(2) that violates the order shall be subject to a civil penalty of not more than $10,000,000 per violation. For purposes of this paragraph, each day during which a violation continues constitutes a separate violation. (2) Action by attorney general.--The Attorney General may bring a civil action in the United States District Court for the District of Columbia to enforce an emergency order, to collect a civil penalty under paragraph (1), or both. In such an action, upon a showing that a person has violated, or is about to violate, an emergency order, the court shall issue an injunction, restraining order, or other order requiring compliance, without the showing of irreparable harm or the inadequacy of other remedies at law otherwise required for equitable relief. (3) Criminal penalty.--A person that willfully violates, or willfully directs, induces, or procures a violation of, an emergency order shall be fined not more than $1,000,000 per violation, imprisoned not more than 10 years, or both.",
+     "value": {
+      "civil_usd_max_per_violation": 10000000,
+      "criminal_fine_usd_max": 1000000,
+      "prison_years_max": 10
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "covered_subject_area",
+     "section": "§ 9(a)",
+     "quote": "(a) Covered Subject Area.--For purposes of this section, the term ``Covered Subject Area'' means any of the following: (1) Frontier ai risk transparency.--The disclosure by a developer, to any State, member of the public, or other person, of information regarding-- (A) the policies, procedures, frameworks, or practices used by the developer to identify, assess, manage, or mitigate catastrophic risks associated with the development, training, evaluation, or release of an AI model; (B) the results, methodologies, benchmarks, or thresholds of testing, evaluation, or red-teaming of an AI model with respect to catastrophic risks; or (C) the characteristics, capabilities, training, or deployment of an AI model, where the disclosure relates to the assessment, monitoring, communication, or mitigation of catastrophic risks. (2) Frontier ai third-party auditing and independent verification.--The assessment, audit, evaluation, certification, attestation, or verification, by a person other than its developer, of-- (A) activities involved in the development, training, evaluation, or deployment of an AI model by such developer that relate to the identification, assessment, management, or mitigation of catastrophic risks; (B) the policies, procedures, frameworks, or practices of such developer relating to the identification, assessment, management, or mitigation of catastrophic risks; or (C) the compliance of such developer with any requirement relating to the development, training, evaluation, or release of an AI model, if such requirement relates to the mitigation of catastrophic risks, including any requirement that such developer obtain certification, attestation, registration, accreditation, or other approval as a condition of, or in connection with, the development, training, evaluation, or release of an AI model, or that such developer provide access to an AI model, model weights, training data, source code, evaluation results, or other technical materials for purposes of any such assessment, audit, evaluation, or verification. (3) Frontier ai incident reporting.--The reporting by a developer to any State, agency, regulator, or other governmental entity of-- (A) safety or security incidents involving an AI model, including unauthorized access to or exfiltration of model weights, loss of control over a deployed model, use of a model to cause or materially contribute to catastrophic harm, or material failure of a safety mitigation; or (B) other events involving the development, training, evaluation, or release of an AI model that bear on the potential for the model to cause or materially contribute to catastrophic harm.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "express_preemption",
+     "section": "§ 9(b)",
+     "quote": "(b) Preemption.--Except as provided in subsection (c), no State or political subdivision of a State may adopt or enforce any law, regulation, order, or other requirement that imposes new substantive obligations on artificial intelligence developers with respect to any Covered Subject Area.",
+     "value": {
+      "type": "ceiling (field-style within Covered Subject Areas)",
+      "applies_to": "State or political subdivision",
+      "trigger": "new substantive obligations on AI developers"
+     },
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_clause",
+     "section": "§ 9(c)",
+     "quote": "(c) Rule of Construction.--Nothing in this section shall be construed to affect the authority of a State or political subdivision of a State to-- (1) adopt or enforce generally applicable laws, regulations, orders, or other requirements that do not target artificial intelligence developers; (2) regulate the use or deployment of AI systems by deployers or users, including via consumer protection, civil rights, contract, criminal, or privacy laws, provided that no substantive obligations are imposed on developers with respect to model development, training, evaluation, or release; (3) adopt or enforce laws, regulations, orders, or other requirements specifically relating to the protection of minors from harms arising from the use of AI systems, including requirements addressing sexually explicit content, content promoting self-harm, content facilitating exploitation, age verification, parental controls, or similar matters; and (4) adopt or enforce laws, regulations, orders, or other requirements governing the procurement or use of AI systems by State governments.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "kind": "definition",
+     "key": "ai_developer_for_preemption",
+     "section": "§ 9(d)",
+     "quote": "(d) Definition.--In this section, the term ``artificial intelligence developer'' means-- (1) an entity that builds, designs, codes, produces, trains, or owns an artificial intelligence model or models for internal use or for use by a third party; and (2) does not include an entity that is solely a deployer of the artificial intelligence model.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    }
+   ],
+   "notes": "Quotes from GPO HTML of the introduced text (GPO renders quotation marks as `` and ''). The FLOP exponent renders as \"10-26\" in GPO HTML (superscript lost); read as 10^26. § 2(11) cross-references \"subsection (l)\" although the frontier-model definition is paragraph (12) (drafting error in bill). No whistleblower provision found (grep for whistle/retaliat returned nothing). No effective-date section; obligations keyed to dates after enactment. Reports of a revised Nov 2026 framework/discussion draft are secondary only; no revised text found on congress.gov."
+  },
+  {
+   "id": "us-s5576-ai-rmsa",
+   "name": "Artificial Intelligence Risk Management and Security Act of 2026, S. 5576 (Warner, Schatz, Kim)",
+   "citation": "S. 5576, 119th Cong. (introduced 2026-09-29)",
+   "status": "Introduced 2026-09-29; read twice and referred to Senate Commerce, Science, and Transportation. Only action on congress.gov as of 2026-12-10.",
+   "effective": null,
+   "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm",
+   "provisions": [
+    {
+     "kind": "coverage",
+     "key": "developer",
+     "section": "§ 2(10)",
+     "quote": "(10) Developer.--The term ``developer'' means a developer of a frontier artificial intelligence model.",
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "frontier_ai_model_capability_based",
+     "section": "§ 2(11)",
+     "quote": "(11) Frontier artificial intelligence model.--The term ``frontier artificial intelligence model'' means an artificial intelligence model, or system combining multiple artificial intelligence models, that exhibits or could be modified to exhibit high levels of performance at tasks that pose a serious risk to national security, national economic security, or public health or safety.",
+     "value": {
+      "flops": null,
+      "capability_trigger": true
+     },
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "definition",
+     "key": "ai_safety_incident",
+     "section": "§ 2(5)",
+     "quote": "(5) Artificial intelligence safety incident.--The term ``artificial intelligence safety incident'' means an event that materially increases the risk that operation of an artificial intelligence system leads to a state in which human life, health, property, or the environment is endangered.",
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "definition",
+     "key": "capabilities_or_risk_assessment",
+     "section": "§ 2(3)",
+     "quote": "(3) Artificial intelligence capabilities or risk assessment.--The term ``artificial intelligence capabilities or risk assessment'' means information regarding an assessment performed by a developer of an artificial intelligence system evaluating the capabilities of, or risks posed by, such system, including an assessment of the potential of the artificial intelligence system-- (A) to materially assist in the design, development, acquisition, or use of a chemical, biological, radiological, or nuclear weapon; (B) to materially assist in the design, development, or production of munitions or other weapons; (C) to materially assist in the unlawful manufacture, synthesis, or distribution of a controlled substance; (D) to evade the control of, or act outside the intended instructions of, its developer or operator; (E) to facilitate a cybersecurity threat, including through the discovery or exploitation of a security vulnerability; (F) to be subject to the unauthorized exfiltration of the weights of the artificial intelligence system, or unauthorized, deliberate, malicious modification of such weights; or (G) to be transformed, stolen, reverse-engineered, or otherwise manipulated by an unauthorized user or users acting outside of the terms of service governing access to the artificial intelligence system.",
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "mandatory_standards_compliance",
+     "section": "§ 3(c)",
+     "quote": "(c) Mandatory Compliance.--Each developer shall comply with each standard adopted under subsection (b)(2) that is applicable to the developer.",
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "§ 3(d)(2)-(3)",
+     "quote": "(2) Civil penalty.--A developer that violates subsection (c) shall be liable to the United States for a civil penalty of not more than $250,000 for each violation. (3) Continuing violations.--Each day during which a violation under subsection (c) continues shall constitute a separate violation.",
+     "value": {
+      "usd_max_per_violation": 250000,
+      "each_day_separate": true,
+      "enforcer": "Secretary of Commerce; AG civil action at Secretary request"
+     },
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "pre_release_access_45_days",
+     "section": "§ 3(f)",
+     "quote": "(f) Requirement That Developers of Frontier Artificial Intelligence Models Give Access to Board Before Public Release.--Not later than 45 calendar days before a developer introduces into interstate or foreign commerce a frontier artificial intelligence model, the developer shall make available to the Board access to the frontier artificial intelligence model, including model's weights, configuration files, runtimes, or software libraries necessary to operate the frontier artificial intelligence model.",
+     "value": {
+      "days_before_release": 45,
+      "includes_weights": true
+     },
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "model_safety_plan",
+     "section": "§ 4(a)",
+     "quote": "(a) In General.--Each developer shall develop, publish, and follow a safety plan (referred to in this section as the ``Model Safety Plan'') for each artificial intelligence system or model that the developer-- (1) creates; (2) substantially modifies; or (3) uses in the training or evaluation of other artificial intelligence models.",
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "incident_reporting_30_days_72_hours",
+     "section": "§ 5(a)(3)(A)",
+     "quote": "(A) In general.--The following entities shall report any confirmed artificial intelligence safety incident or artificial intelligence security incident within 30 days of confirmation of such incident and within 72 hours if such incident poses an imminent threat to national security, critical infrastructure, or public safety: (i) Any developer or provider of a frontier artificial intelligence model. (ii) Any operator of critical infrastructure that utilizes an artificial intelligence model in the context of managing industrial control systems or other operational technologies.",
+     "value": {
+      "days": 30,
+      "imminent_hours": 72,
+      "trigger": "confirmation",
+      "recipient": "NIST database mechanism"
+     },
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    }
+   ],
+   "notes": "No compute or revenue threshold: frontier model is capability-defined. No preemption clause found (grep for preempt/State law found only an FOIA-style disclosure exemption in § 5(a)(5)(B) overriding State disclosure laws for submitted information). No whistleblower clause found. Secondary trackers describe penalties as \"$250k/day\"; primary text is $250,000 per violation with each day a separate violation."
+  },
+  {
+   "id": "us-hr11157-rsi-safety-act",
+   "name": "RSI Safety Act of 2026, H.R. 11157 (Gottheimer, Moran)",
+   "citation": "H.R. 11157, 119th Cong. (introduced 2026-11-24)",
+   "status": "Introduced 2026-11-24; referred to House Science, Space, and Technology. No further action on congress.gov as of 2026-12-10.",
+   "effective": null,
+   "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm",
+   "provisions": [
+    {
+     "kind": "coverage",
+     "key": "covered_developer",
+     "section": "§ 2(b)(1)",
+     "quote": "(1) Initial qualifications.--Subject to paragraph (2), a developer shall be a covered developer on the date that the following qualifications both first apply with respect to the developer, whether directly by the entity or through an employee, agent, affiliate, or subsidiary of the entity: (A) The developer has used, or has made a determination that the developer intends to use, not less than 10 septillion integer or floating-point operations in the training of an artificial intelligence model. (B) In the immediately preceding 12 months, the developer expended not less than $100,000,000 for the training of artificial intelligence models.",
+     "value": {
+      "flops_gte": 1e+25,
+      "training_spend_usd_gte": 100000000,
+      "lookback_months": 12,
+      "note": "10 septillion = 1e25"
+     },
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "capability_based_alternative",
+     "section": "§ 2(b)(2)(B)",
+     "quote": "(B) Alternative determination of qualification.--Not earlier than 1 year after the date of the enactment of this Act, the Secretary may prescribe regulations to specify requirements based on capability for the registration of covered developers under this subsection, in place of the qualification described in paragraph (1)(A).",
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "registration_30_days",
+     "section": "§ 2(b)(3)",
+     "quote": "(3) Registration.--A covered developer shall-- (A) register with the Secretary not later than 30 days after becoming a covered developer; and (B) comply with the requirements under this section.",
+     "value": {
+      "days": 30
+     },
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "quarterly_disclosure_45_days",
+     "section": "§ 2(c)(3)",
+     "quote": "(3) Date of submission.--A covered developer shall submit the disclosure report for a calendar quarter under paragraph (1) not later than 45 days after the end of the quarter.",
+     "value": {
+      "days_after_quarter": 45
+     },
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "material_shift_4_business_days",
+     "section": "§ 2(d)(1)",
+     "quote": "(d) Material Change Disclosure Requirement.-- (1) In general.--A covered developer that discovers or implements a material shift in the automation of the research and development of technologies related to artificial intelligence shall submit to the Secretary a report on the discovery or implementation of the shift not later than 4 business days after the date of the discovery or implementation.",
+     "value": {
+      "business_days": 4
+     },
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "whistleblower_anti_retaliation",
+     "section": "§ 2(f)(3)-(4)",
+     "quote": "(3) Prohibition against retaliation.--It shall be unlawful for a covered developer to discharge or in any other manner discriminate against an individual who is employed by, or affiliated with, the covered developer because the individual-- (A) submits a report under paragraph (1) or cooperates with the Secretary in an investigation under this subsection; or (B) reports a matter alleged in a report under paragraph (1) to another individual who is employed by, or affiliated with, the covered developer. (4) Penalties.--A violation of paragraph (3) shall be treated as a violation of section 15(a)(3) of the Fair Labor Standards Act of 1938, and for the purposes of such Act with respect to such a violation-- (A) the individual who is employed by, or affiliated with, the covered developer shall be deemed an employee; and (B) the covered developer shall be deemed an employer.",
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "failure_to_register",
+     "section": "§ 2(f)(6)",
+     "quote": "(6) Civil penalty for failure to register.--The Attorney General may file a civil action in an appropriate United States district court against a covered developer that is required to register as a covered developer under subsection (b) and knowingly and willfully fails to comply with the registration requirements under the subsection, and the court in such action may assess against the covered developer a civil penalty in any amount, not to exceed $100,000 for each day that begins after the period specified in paragraph (3) of the subsection until the covered developer complies with the registration requirements under the subsection.",
+     "value": {
+      "usd_per_day_max": 100000
+     },
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "failure_to_report",
+     "section": "§ 2(f)(7)",
+     "quote": "(7) Civil penalty for failure to report.--The Attorney General may file a civil action in an appropriate United States district court against a covered developer that knowingly and willfully falsifies or omits material information required in, or knowingly and willfully fails to submit, a report under subsection (c) or (d) or a response under subsection (e), and the court in such action may assess against the covered developer a civil penalty in any amount, not to exceed $5,000,000 with respect to the first imposition of a penalty under this paragraph and $10,000,000 with respect to a subsequent imposition of a penalty under this paragraph.",
+     "value": {
+      "usd_max_first": 5000000,
+      "usd_max_subsequent": 10000000,
+      "mens_rea": "knowingly and willfully"
+     },
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    }
+   ],
+   "notes": "Quarterly disclosure about automation of AI R&D, not catastrophic risk per se; no catastrophic-risk definition, no incident reporting in the CA/NY sense, no preemption clause found. Whistleblower and penalty paragraphs sit in § 2(f) (Disclosure Protections), confirmed in the GPO text."
+  },
+  {
+   "id": "us-eo14365",
+   "name": "Executive Order 14365, Ensuring a National Policy Framework for Artificial Intelligence",
+   "citation": "Exec. Order No. 14365, 90 Fed. Reg. 58499 (Dec. 16, 2025) (signed Dec. 11, 2025)",
+   "status": "In force (executive order). Does not itself preempt state law; directs litigation, funding conditions, agency proceedings and a legislative recommendation.",
+   "effective": "2025-12-11",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm",
+   "provisions": [
+    {
+     "kind": "preemption",
+     "key": "policy",
+     "section": "Sec. 2",
+     "quote": "Sec. 2. Policy. It is the policy of the United States to sustain and enhance the United States' global AI dominance through a minimally burdensome national policy framework for AI.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+     "kind": "enforcement",
+     "key": "ai_litigation_task_force",
+     "section": "Sec. 3",
+     "quote": "Sec. 3. AI Litigation Task Force. Within 30 days of the date of this order, the Attorney General shall establish an AI Litigation Task Force (Task Force) whose sole responsibility shall be to challenge State AI laws inconsistent with the policy set forth in section 2 of this order, including on grounds that such laws unconstitutionally regulate interstate commerce, are preempted by existing Federal regulations, or are otherwise unlawful in the Attorney General's judgment, including, if appropriate, those laws identified pursuant to section 4 of this order.",
+     "value": {
+      "days": 30
+     },
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "commerce_state_law_evaluation",
+     "section": "Sec. 4",
+     "quote": "Sec. 4. Evaluation of State AI Laws. Within 90 days of the date of this order, the Secretary of Commerce, consistent with the Secretary's authorities under 47 U.S.C. 902(b), shall, in consultation with the Special Advisor for AI and Crypto, the Assistant to the President for Economic Policy, the Assistant to the President for Science and Technology, and the Assistant to the President and Counsel to the President, publish an evaluation of existing State AI laws that identifies onerous laws that conflict with the policy set forth in section 2 of this order, as well as laws that should be referred to the Task Force established pursuant to section 3 of this order. That evaluation of State AI laws shall, at a minimum, identify laws that require AI models to alter their truthful outputs, or that may compel AI developers or deployers to disclose or report information in a manner that would violate the First Amendment or any other provision of the Constitution.",
+     "value": {
+      "days": 90
+     },
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+     "kind": "enforcement",
+     "key": "bead_funding_condition",
+     "section": "Sec. 5(a)",
+     "quote": "That Policy Notice must provide that States with onerous AI laws identified pursuant to section 4 of this order are ineligible for non-deployment funds, to the maximum extent allowed by Federal law.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "fcc_reporting_disclosure_standard",
+     "section": "Sec. 6",
+     "quote": "Sec. 6. Federal Reporting and Disclosure Standard. Within 90 days of the publication of the identification specified in section 4 of this order, the Chairman of the Federal Communications Commission shall, in consultation with the Special Advisor for AI and Crypto, initiate a proceeding to determine whether to adopt a Federal reporting and disclosure standard for AI models that preempts conflicting State laws.",
+     "value": {
+      "days_after_sec4_identification": 90
+     },
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "ftc_policy_statement",
+     "section": "Sec. 7",
+     "quote": "Sec. 7. Preemption of State Laws Mandating Deceptive Conduct in AI Models. Within 90 days of the date of this order, the Chairman of the Federal Trade Commission shall, in consultation with the Special Advisor for AI and Crypto, issue a policy statement on the application of the Federal Trade Commission Act's prohibition on unfair and deceptive acts or practices under 15 U.S.C. 45 to AI models. That policy statement must explain the circumstances under which State laws that require alterations to the truthful outputs of AI models are preempted by the Federal Trade Commission Act's prohibition on engaging in deceptive acts or practices affecting commerce.",
+     "value": {
+      "days": 90
+     },
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "legislative_recommendation_and_carveouts",
+     "section": "Sec. 8",
+     "quote": "Sec. 8. Legislation. (a) The Special Advisor for AI and Crypto and the Assistant to the President for Science and Technology shall jointly prepare a legislative recommendation establishing a uniform Federal policy framework for AI that preempts State AI laws that conflict with the policy set forth in this order. (b) The legislative recommendation called for in subsection (a) of this section shall not propose preempting otherwise lawful State AI laws relating to: (i) child safety protections; (ii) AI compute and data center infrastructure, other than generally applicable permitting reforms; (iii) State government procurement and use of AI; and (iv) other topics as shall be determined.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/html/2025-23092.htm"
+    }
+   ],
+   "notes": "Quotes from the GPO Federal Register HTML (official). Sec. 4 targets laws that \"compel AI developers or deployers to disclose or report information\" in violation of the First Amendment, the hook most relevant to SB 53 / RAISE transparency duties. Whether Commerce published the Sec. 4 list, which laws it named, and DOJ task-force litigation status were not verified from primary sources here."
+  },
+  {
+   "id": "us-wh-framework-2026",
+   "name": "White House, A National Policy Framework for Artificial Intelligence: Legislative Recommendations (March 2026)",
+   "citation": "White House legislative recommendations, dated March 2026 (PDF file name 03.20.26), issued under EO 14365 § 8",
+   "status": "Non-binding recommendations to Congress; no legislative text.",
+   "effective": null,
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+   "provisions": [
+    {
+     "kind": "preemption",
+     "key": "preempt_undue_burden",
+     "section": "Part VII",
+     "quote": "Congress should preempt state AI laws that impose undue burdens to ensure a minimally burdensome national standard consistent with these recommendations, not fifty discordant ones.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_police_powers",
+     "section": "Part VII",
+     "quote": "The traditional police powers retained by the states to enforce laws of general applicability against AI developers and users, including particular laws to protect children, prevent fraud, and protect consumers.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_zoning",
+     "section": "Part VII",
+     "quote": "State zoning laws, including state authorities, to determine the placement of AI infrastructure.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "savings_state_own_use",
+     "section": "Part VII",
+     "quote": "Requirements governing a state’s own use of AI, whether through procurement or services they provide like law enforcement and public education.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "no_state_regulation_of_ai_development",
+     "section": "Part VII",
+     "quote": "States should not be permitted to regulate AI development, because it is an inherently interstate phenomenon with key foreign policy and national security implications.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "no_state_burden_on_lawful_use",
+     "section": "Part VII",
+     "quote": "States should not unduly burden Americans’ use of AI for activity that would be lawful if performed without AI.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "no_third_party_liability",
+     "section": "Part VII",
+     "quote": "States should not be permitted to penalize AI developers for a third party’s unlawful conduct involving their models.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "preemption",
+     "key": "child_safety_savings",
+     "section": "Part I",
+     "quote": "Congress should ensure that it does not preempt states from enforcing their own generally applicable laws protecting children, such as prohibitions on child sexual abuse material, even where such material is generated by AI.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    },
+    {
+     "kind": "enforcement",
+     "key": "no_new_federal_ai_regulator",
+     "section": "Part V",
+     "quote": "Congress should not create any new federal rulemaking body to regulate AI, and should instead support development and deployment of sector-specific AI applications through existing regulatory bodies with subject matter expertise and through industry-led standards.",
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf"
+    }
+   ],
+   "notes": "Text extracted from the whitehouse.gov PDF with pdftotext; bullet glyphs removed, wording unchanged. \"States should not be permitted to regulate AI development\" is the recommendation that would cover SB 53/RAISE/AB 1/SB 27 if enacted as written. The \"no new federal rulemaking body\" item conflicts with H.R. 9925 (new Under Secretary for AI Security) and S. 5576 (AI Safety Board)."
+  },
+  {
+   "id": "ca-sb243",
+   "name": "Companion chatbots, SB 243 (Padilla)",
+   "citation": "Stats. 2025, ch. 677; Cal. Bus. & Prof. Code §§ 22601-22606",
+   "status": "Enacted. Approved by Governor and chaptered 2025-10-13 (Chapter 677, Statutes of 2025). Later amendment not checked.",
+   "effective": "2026-01-01",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+   "provisions": [
+    {
+     "kind": "coverage",
+     "key": "companion_chatbot",
+     "section": "B&P § 22601(b)(1)",
+     "quote": "(b) (1) “Companion chatbot” means an artificial intelligence system with a natural language interface that provides adaptive, human-like responses to user inputs and is capable of meeting a user’s social needs, including by exhibiting anthropomorphic features and being able to sustain a relationship across multiple interactions.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "coverage",
+     "key": "companion_chatbot_exclusions",
+     "section": "B&P § 22601(b)(2)",
+     "quote": "(2) “Companion chatbot” does not include any of the following: (A) A bot that is used only for customer service, a business’ operational purposes, productivity and analysis related to source information, internal research, or technical assistance. (B) A bot that is a feature of a video game and is limited to replies related to the video game that cannot discuss topics related to mental health, self-harm, sexually explicit conduct, or maintain a dialogue on other topics unrelated to the video game. (C) A stand-alone consumer electronic device that functions as a speaker and voice command interface, acts as a voice-activated virtual assistant, and does not sustain a relationship across multiple interactions or generate outputs that are likely to elicit emotional responses in the user.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "coverage",
+     "key": "operator",
+     "section": "B&P § 22601(e)",
+     "quote": "(e) “Operator” means a person who makes a companion chatbot platform available to a user in the state.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "duty",
+     "key": "ai_disclosure_if_misleading",
+     "section": "B&P § 22602(a)",
+     "quote": "22602. (a) If a reasonable person interacting with a companion chatbot would be misled to believe that the person is interacting with a human, an operator shall issue a clear and conspicuous notification indicating that the companion chatbot is artificially generated and not human.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "duty",
+     "key": "suicide_self_harm_protocol",
+     "section": "B&P § 22602(b)",
+     "quote": "(b) (1) An operator shall prevent a companion chatbot on its companion chatbot platform from engaging with users unless the operator maintains a protocol for preventing the production of suicidal ideation, suicide, or self-harm content to the user, including, but not limited to, by providing a notification to the user that refers the user to crisis service providers, including a suicide hotline or crisis text line, if the user expresses suicidal ideation, suicide, or self-harm. (2) The operator shall publish details on the protocol required by this subdivision on the operator’s internet website.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "duty",
+     "key": "known_minor_protections",
+     "section": "B&P § 22602(c)",
+     "quote": "(c) An operator shall, for a user that the operator knows is a minor, do all of the following: (1) Disclose to the user that the user is interacting with artificial intelligence. (2) Provide by default a clear and conspicuous notification to the user at least every three hours for continuing companion chatbot interactions that reminds the user to take a break and that the companion chatbot is artificially generated and not human. (3) Institute reasonable measures to prevent its companion chatbot from producing visual material of sexually explicit conduct or directly stating that the minor should engage in sexually explicit conduct.",
+     "value": {
+      "break_reminder_hours": 3,
+      "age_trigger": "operator knows user is a minor"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "deadline",
+     "key": "annual_report_from_july_2027",
+     "section": "B&P § 22603(a)",
+     "quote": "22603. (a) Beginning July 1, 2027, an operator shall annually report to the office all of the following: (1) The number of times the operator has issued a crisis service provider referral notification pursuant to Section 22602 in the preceding calendar year. (2) Protocols put in place to detect, remove, and respond to instances of suicidal ideation by users. (3) Protocols put in place to prohibit a companion chatbot response about suicidal ideation or actions with the user.",
+     "value": {
+      "first": "2027-07-01",
+      "interval": "annual",
+      "recipient": "Office of Suicide Prevention"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "penalty",
+     "key": "private_right_of_action",
+     "section": "B&P § 22605",
+     "quote": "22605. A person who suffers injury in fact as a result of a violation of this chapter may bring a civil action to recover all of the following relief: (a) Injunctive relief. (b) Damages in an amount equal to the greater of actual damages or one thousand dollars ($1,000) per violation. (c) Reasonable attorney’s fees and costs.",
+     "value": {
+      "usd_min_per_violation": 1000,
+      "enforcer": "private plaintiffs"
+     },
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "kind": "preemption",
+     "key": "cumulative",
+     "section": "B&P § 22606",
+     "quote": "22606. The duties, remedies, and obligations imposed by this chapter are cumulative to the duties, remedies, or obligations imposed under other law and shall not be construed to relieve an operator from any duties, remedies, or obligations imposed under any other law.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    }
+   ],
+   "notes": "Chaptered text from leginfo. \"Minor\" is not defined in the chapter. Effective date is the default Jan 1, 2026 (no operative-date clause except the July 1, 2027 reporting start); leginfo code annotation for these sections not separately checked."
+  },
+  {
+   "id": "us-s3062-guard-act",
+   "name": "GUARD Act, S. 3062 (Hawley, Blumenthal et al.), as reported with amendment in the nature of a substitute",
+   "citation": "S. 3062, 119th Cong., reported 2026-05-11 (Calendar No. 406)",
+   "status": "Introduced 2025-10-28; Senate Judiciary ordered reported 2026-04-30; reported with an amendment in the nature of a substitute 2026-05-11; placed on Senate Legislative Calendar, Calendar No. 406. No floor action as of 2026-12-10.",
+   "effective": null,
+   "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm",
+   "provisions": [
+    {
+     "kind": "coverage",
+     "key": "ai_companion",
+     "section": "§ 3(1) (RS)",
+     "quote": "(1) AI companion.--The term ``AI companion'' means an artificial intelligence chatbot that, in a manner that simulates a sustained interpersonal relationship or emotional interaction with the user-- (A) exhibits persistent responses suggesting affection or attachment directed toward the user or engages in interactions involving emotional disclosures from the user; or (B) presents at least one persistent identity, persona, or character and holds itself out as a sentient being, fictional character, or social entity.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "covered_entity",
+     "section": "§ 3(3) (RS)",
+     "quote": "(3) Covered entity.--The term ``covered entity'' means any person who makes publicly available to end consumers an artificial intelligence chatbot.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "minor_under_18",
+     "section": "§ 3(4) (RS)",
+     "quote": "(4) Minor.--The term ``minor'' means any individual who has not attained 18 years of age.",
+     "value": {
+      "age_lt": 18
+     },
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "criminal_sexual_content",
+     "section": "18 U.S.C. § 91(b) as added by § 4 (RS)",
+     "quote": "``(b) Offense Relating to Sexually Explicit Conduct.-- ``(1) Offense.--It shall be unlawful to make publicly available an artificial intelligence chatbot, knowing or with reckless disregard for the fact that the artificial intelligence chatbot-- ``(A) engages minors in, erotically describes to minors, or erotically simulates to minors sexually explicit conduct or obscene material (as applicable); or ``(B) makes available to a minor any material that erotically depicts, erotically describes, or erotically simulates-- ``(i) any visual depiction of sexually explicit conduct; or ``(ii) any visual depiction described in section 1466A(a). ``(2) Penalty.--Any person who violates paragraph (1) shall be fined not more than $250,000 per offense.",
+     "value": {
+      "usd_max_per_offense": 250000
+     },
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "age_verification_new_accounts",
+     "section": "§ 5(b)(2) (RS)",
+     "quote": "(2) Age verification of new accounts.--At the time an individual creates a new user account to use or interact with an AI companion, a covered entity shall-- (A) require verification that the user is an adult using a reasonable age verification process, subject to paragraph (4); and (B) using the verification described in subparagraph (A), classify the user as a minor or an adult.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "non_human_disclosure",
+     "section": "§ 5(c)(1) (RS)",
+     "quote": "(1) Disclosure of non-human status.--Each artificial intelligence chatbot made publicly available to end consumers shall-- (A) at the initiation of each conversation with a user, clearly and conspicuously disclose to the user that the chatbot is an artificial intelligence system and not a human being; and (B) be programmed to ensure that the chatbot does not claim to be a human being or otherwise respond deceptively when asked by a user if the chatbot is a human being.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "minor_ban_ai_companions",
+     "section": "§ 6 (RS)",
+     "quote": "If the age verification process described in section 5(b) determines that an individual is a minor, a covered entity shall prohibit the minor from accessing or using any AI companion made publicly available to end consumers by the covered entity.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "penalty",
+     "key": "civil_penalty",
+     "section": "§ 7(c) (RS)",
+     "quote": "(c) Civil Penalties.-- (1) In general.--Any person who violates section 5 or 6, or a regulation promulgated thereunder, shall be subject to a civil penalty not to exceed $250,000 for each violation. (2) Separate violations.--Each violation described in paragraph (1) shall be considered a separate violation.",
+     "value": {
+      "usd_max_per_violation": 250000,
+      "enforcer": "US Attorney General; State AGs injunctive only"
+     },
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "floor_not_ceiling",
+     "section": "§ 7(e) (RS)",
+     "quote": "(e) Relationship to State Laws.--Nothing in this Act or an amendment made by this Act, or any regulation promulgated thereunder, shall be construed to prohibit or otherwise affect the enforcement of any State law or regulation that is at least as protective of users of artificial intelligence chatbots as this Act and the amendments made by this Act, and the regulations promulgated thereunder.",
+     "value": {
+      "type": "floor"
+     },
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "effective_180_days",
+     "section": "§ 9 (RS)",
+     "quote": "This Act and the amendments made by this Act shall take effect on the date that is 180 days after the date of enactment of this Act.",
+     "value": {
+      "days_after_enactment": 180
+     },
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    }
+   ],
+   "notes": "Quotes from the reported (RS) version, which replaces the introduced text. Introduced version differed: $100,000 penalties, 30-minute recurring AI disclosure, account and age verification for all chatbots (not only AI companions). Repo note citing a CHATBOT Act S. 4407 was not checked."
+  },
+  {
+   "id": "us-hr7757-kids-act-safe-bots",
+   "name": "KIDS Act, H.R. 7757, Title IV (SAFE BOTs Act)",
+   "citation": "H.R. 7757, 119th Cong., Title IV §§ 401-406; Title VII §§ 701, 704, 706",
+   "status": "Passed House 2026-06-29; received in Senate and referred to Commerce, Science, and Transportation 2026-07-13. No later action found.",
+   "effective": null,
+   "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm",
+   "provisions": [
+    {
+     "kind": "coverage",
+     "key": "chatbot",
+     "section": "§ 2(4)",
+     "quote": "(4) Chatbot.--The term ``chatbot'' means an artificial intelligence system, marketed to and available for use by consumers, that engages in interactive, natural-language communication with a user and generates or selects content in response to user inputs (including text, voice, or other inputs) using a conversational context.",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "minor_under_17",
+     "section": "§ 2(8)",
+     "quote": "(8) Minor.--Except as otherwise provided, the term ``minor'' means an individual under the age of 17 years.",
+     "value": {
+      "age_lt": 17
+     },
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "chatbot_provider",
+     "section": "§ 402(1)",
+     "quote": "(1) Chatbot provider.-- (A) In general.--The term ``chatbot provider'' means a person engaged in the business of providing a chatbot directly to a consumer for the use of the consumer, including through a website, mobile application, or other online means. (B) Limitation.--A person that provides a website, mobile application, or other online service that includes a chat function incidental to the primary purpose of such website, application, or service may not be treated as a chatbot provider solely on the basis of such incidental chat function.",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "coverage",
+     "key": "covered_user_knowledge",
+     "section": "§ 402(2)-(3)",
+     "quote": "(2) Covered user.--The term ``covered user'' means a user of an interactive online video game if the online video game provider of such interactive online video game knows that such user is a minor. (3) Interactive online video game.--The term ``interactive online video game'' means a video game that-- (A) connects to the internet; and (B) allows a user of such video game to communicate with other users of such video game. (4) Know; knows.--The term ``know'' or ``knows'' means know or should have known.",
+     "value": {
+      "age_trigger": "provider knows or should have known user is a minor"
+     },
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "no_licensed_professional_claims",
+     "section": "§ 403",
+     "quote": "A chatbot provider may not provide to a covered user a chatbot that states to the covered user that the chatbot is a licensed professional (unless such statement is true).",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "ai_and_crisis_disclosure",
+     "section": "§ 404(a)",
+     "quote": "(a) In General.--A chatbot provider shall clearly and conspicuously disclose to each covered user of a chatbot of such chat provider a disclosure of the following: (1) The chatbot is an artificial intelligence system and not a natural person. (2) Resources for contacting a suicide and crisis intervention hotline.",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "duty",
+     "key": "break_reminder_and_policies",
+     "section": "§ 405",
+     "quote": "A chatbot provider shall establish, implement, and maintain reasonable policies, practices, and procedures-- (1) to ensure that a chatbot of the chatbot provider advises a covered user of the chatbot to take a break from the chatbot at the point at which a continuous and uninterrupted interaction of such covered user with such chatbot has lasted for 3 hours; and (2) to address, with respect to covered users-- (A) sexual exploitation and abuse; (B) the promotion of gambling that is restricted from or prohibited for minors by law; and (C) the promotion of the distribution, sale, or use of narcotic drugs, tobacco products, or alcohol that are restricted from or prohibited for minors by law.",
+     "value": {
+      "break_reminder_hours": 3
+     },
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "enforcement",
+     "key": "ftc_and_state_ags",
+     "section": "§ 701(a)(1)",
+     "quote": "(1) Unfair or deceptive acts or practices.--A violation of this Act shall be treated as a violation of a regulation under section 18(a)(1)(B) of the Federal Trade Commission Act (15 U.S.C. 57a(a)(1)(B)) regarding unfair or deceptive acts or practices.",
+     "value": {
+      "enforcer": "FTC; State AGs parens patriae"
+     },
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "preemption",
+     "key": "conflict_preemption_floor",
+     "section": "§ 704(a)-(b)",
+     "quote": "(a) In General.--The provisions of this Act shall preempt any law, rule, requirement, or regulation of a State, or a political subdivision of a State, only to the extent that such law, rule, requirement, or regulation conflicts with a provision of this Act. (b) Exception.--Notwithstanding subsection (a), nothing in this Act may be construed-- (1) to preempt any law, rule, requirement, or regulation of a State, or political subdivision of a State, with respect to contract, tort, or product liability; or (2) to prohibit a State, or a political subdivision of a State, from enacting or enforcing any law, rule, requirement, or regulation that provides greater protection to minors than the protection provided by the provisions of this Act.",
+     "value": {
+      "type": "conflict preemption with floor savings"
+     },
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "kind": "deadline",
+     "key": "effective_1_year",
+     "section": "§ 706",
+     "quote": "Except as otherwise provided in this Act, this Act shall take effect on the date that is 1 year after the date of the enactment of this Act.",
+     "value": {
+      "days_after_enactment": 365
+     },
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    }
+   ],
+   "notes": "Quotes from the referred-in-Senate (RFS) print = House-passed text. Civil penalties follow FTC Act rule-violation penalties (amount set by 15 U.S.C. 45(m) as inflation-adjusted; not stated in bill). § 704(a) applies to the whole Act, including Title IV."
+  }
+ ]
+}

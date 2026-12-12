@@ -1,0 +1,606 @@
+{
+ "leanVersion": "4.36.0",
+ "checkedAt": "2026-12-12",
+ "method": "We wrote 11 AI laws and bills as code, from their exact text, and used Lean, a proof checker, to find where they repeat each other, where one is stricter, where nothing applies and where two cannot both stand. The logic underneath comes from Lexifina's open formalization of US law.",
+ "notModeled": [
+  "Capability-based triggers: AB 1's “dangerous capabilities”, RAISE 2.0's designations, S. 5576's coverage and the RSI Safety Act's alternative test. Results about who is covered use only compute and spending tests.",
+  "Duties other than incident reporting and safety frameworks: transparency reports, audits, embedded evaluators, whistleblower rules and penalties.",
+  "Whether a court would read a state rule as a “new substantive obligation” under the FRONTIER Act. We treat a shorter state deadline as one.",
+  "The reported November revision of the FRONTIER Act, which has no public text, and Executive Order 14365, which preempts nothing by itself.",
+  "Blank amounts in AB 1 and SB 27 (the property-damage threshold and revenue-based penalties)."
+ ],
+ "laws": [
+  {
+   "id": "ca-sb53",
+   "name": "California SB 53, Transparency in Frontier AI Act",
+   "short": "Calif. SB 53",
+   "status": "In force since Jan. 1, 2026",
+   "inForce": true,
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+  },
+  {
+   "id": "ny-raise-final",
+   "name": "New York RAISE Act (as rewritten in 2026)",
+   "short": "N.Y. RAISE Act",
+   "status": "Takes effect Jan. 1, 2027",
+   "inForce": true,
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+  },
+  {
+   "id": "ny-s10731-raise-2",
+   "name": "New York S10731, “RAISE 2.0”",
+   "short": "N.Y. S10731",
+   "status": "In Senate Rules Committee",
+   "inForce": false,
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+  },
+  {
+   "id": "ca-ab1-2027",
+   "name": "California AB 1, ASSURE Act",
+   "short": "Calif. AB 1",
+   "status": "Introduced Dec. 7, 2026",
+   "inForce": false,
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+  },
+  {
+   "id": "ca-sb27-2027",
+   "name": "California SB 27",
+   "short": "Calif. SB 27",
+   "status": "Introduced Dec. 7, 2026",
+   "inForce": false,
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+  },
+  {
+   "id": "us-hr9925-frontier-act",
+   "name": "H.R. 9925, FRONTIER Act",
+   "short": "FRONTIER Act",
+   "status": "In House Energy and Commerce",
+   "inForce": false,
+   "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+  },
+  {
+   "id": "us-s5576-ai-rmsa",
+   "name": "S. 5576, AI Risk Management and Security Act",
+   "short": "S. 5576",
+   "status": "In Senate Commerce",
+   "inForce": false,
+   "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+  },
+  {
+   "id": "us-hr11157-rsi-safety-act",
+   "name": "H.R. 11157, RSI Safety Act",
+   "short": "RSI Safety Act",
+   "status": "In House Science Committee",
+   "inForce": false,
+   "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+  },
+  {
+   "id": "ca-sb243",
+   "name": "California SB 243, companion chatbots",
+   "short": "Calif. SB 243",
+   "status": "In force since Jan. 1, 2026",
+   "inForce": true,
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+  },
+  {
+   "id": "us-s3062-guard-act",
+   "name": "S. 3062, GUARD Act",
+   "short": "GUARD Act",
+   "status": "Reported by Senate Judiciary",
+   "inForce": false,
+   "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+  },
+  {
+   "id": "us-hr7757-kids-act-safe-bots",
+   "name": "H.R. 7757, KIDS Act (SAFE BOTs title)",
+   "short": "KIDS Act",
+   "status": "Passed the House; in Senate Commerce",
+   "inForce": false,
+   "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+  }
+ ],
+ "findings": [
+  {
+   "theorem": "sb53_raise_same_coverage",
+   "kind": "same",
+   "laws": [
+    "ca-sb53",
+    "ny-raise-final"
+   ],
+   "headline": "California and New York cover the same companies",
+   "plain": "Both laws require a published safety framework from developers that trained a model with more than 10^26 operations and had more than $500 million in revenue. The tests are word for word the same, so no company is covered by one and not the other.",
+   "quotes": [
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.11(j)",
+     "text": "(j) “Large frontier developer” means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars ($500,000,000) in the preceding calendar year.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "law": "ny-raise-final",
+     "section": "GBL § 1420(10)",
+     "text": "10. \"LARGE FRONTIER DEVELOPER\" MEANS A FRONTIER DEVELOPER THAT TOGETHER WITH ITS AFFILIATES COLLECTIVELY HAD ANNUAL GROSS REVENUES IN EXCESS OF FIVE HUNDRED MILLION DOLLARS IN THE PRECEDING CALENDAR YEAR.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 97,
+   "axioms": []
+  },
+  {
+   "theorem": "sb53_raise_same_catastrophe",
+   "kind": "same",
+   "laws": [
+    "ca-sb53",
+    "ny-raise-final"
+   ],
+   "headline": "They define a catastrophe the same way",
+   "plain": "Both set the line at more than 50 deaths or serious injuries, or more than $1 billion in damage, from a single incident.",
+   "quotes": [
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.11(c)(1)",
+     "text": "“Catastrophic risk” means a foreseeable and material risk that a frontier developer’s development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "law": "ny-raise-final",
+     "section": "GBL § 1420(3)(a)",
+     "text": "3. (A) \"CATASTROPHIC RISK\" MEANS A FORESEEABLE AND MATERIAL RISK THAT A FRONTIER DEVELOPER'S DEVELOPMENT, STORAGE, USE, OR DEPLOYMENT OF A FRONTIER MODEL WILL MATERIALLY CONTRIBUTE TO THE DEATH OF, OR SERIOUS INJURY TO, MORE THAN FIFTY PEOPLE OR MORE THAN ONE BILLION DOLLARS IN DAMAGE TO, OR LOSS OF, PROPERTY ARISING FROM A SINGLE INCIDENT …",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 100,
+   "axioms": []
+  },
+  {
+   "theorem": "raise_deadline_meets_sb53",
+   "kind": "stricter",
+   "laws": [
+    "ny-raise-final",
+    "ca-sb53"
+   ],
+   "headline": "New York's 72-hour incident deadline makes California's 15 days redundant",
+   "plain": "A company covered by both that reports a safety incident within New York's 72 hours has always met California's 15-day deadline. In practice, New York sets the pace.",
+   "quotes": [
+    {
+     "law": "ny-raise-final",
+     "section": "GBL § 1422(3)(a)",
+     "text": "3. (A) SUBJECT TO PARAGRAPH (B) OF THIS SUBDIVISION, A FRONTIER DEVELOPER SHALL REPORT ANY CRITICAL SAFETY INCIDENT PERTAINING TO ONE OR MORE OF ITS FRONTIER MODELS TO THE OFFICE WITHIN SEVENTY-TWO HOURS FROM A DETERMINATION THAT A CRITICAL SAFETY INCIDENT HAS OCCURRED OR WITHIN SEVENTY-TWO HOURS OF THE FRONTIER DEVELOPER LEARNING FACTS SUFFICIENT TO ESTABLISH A REASONABLE BELIEF THAT A CRITICAL SAFETY INCIDENT HAS …",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    },
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.13(c)(1)",
+     "text": "(c) (1) Subject to paragraph (2), a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the Office of Emergency Services within 15 days of discovering the critical safety incident.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 105,
+   "axioms": []
+  },
+  {
+   "theorem": "frontier_matches_raise_deadline",
+   "kind": "same",
+   "laws": [
+    "us-hr9925-frontier-act",
+    "ny-raise-final"
+   ],
+   "headline": "The FRONTIER Act copies New York's 72 hours",
+   "plain": "The federal bill sets the same incident deadline as New York, so New York's rule would lose nothing on timing.",
+   "quotes": [
+    {
+     "law": "us-hr9925-frontier-act",
+     "section": "§ 4(h)(1)",
+     "text": "(1) In general.--Subject to subsection (g) and except as provided in paragraph (2), not later than 72 hours after a frontier developer learns facts sufficient to establish a reasonable belief that a critical safety incident has occurred with respect to a frontier model of such developer, such developer shall submit through the mechanism established under subsection (g)(1) a report on such incident.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 109,
+   "axioms": []
+  },
+  {
+   "theorem": "frontier_reaches_past_sb53",
+   "kind": "overlap",
+   "laws": [
+    "us-hr9925-frontier-act",
+    "ca-sb53"
+   ],
+   "headline": "The FRONTIER Act reaches smaller companies than California does",
+   "plain": "California's framework duty starts at $500 million in revenue. The FRONTIER Act starts at $50 million in revenue plus $1 billion of AI spending over three years. A company with $400 million in revenue that spends heavily on AI would be covered federally but not in California.",
+   "quotes": [
+    {
+     "law": "us-hr9925-frontier-act",
+     "section": "§ 2(15)",
+     "text": "(15) Large frontier developer.--The term ``large frontier developer'' means a frontier developer that, together with its affiliates, collectively, during the preceding 36-month period, determined as of the first day of each calendar month, both-- (A) had gross revenues in excess of $50,000,000; and (B) incurred not less than $1,000,000,000 in AI-related development expenditures.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.11(j)",
+     "text": "(j) “Large frontier developer” means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars ($500,000,000) in the preceding calendar year.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 113,
+   "axioms": []
+  },
+  {
+   "theorem": "ab1_broader_catastrophe",
+   "kind": "stricter",
+   "laws": [
+    "ca-ab1-2027",
+    "ca-sb53"
+   ],
+   "headline": "AB 1 would call harm to one person a catastrophe",
+   "plain": "Current California law needs more than 50 deaths or serious injuries. AB 1 lowers the bar to one person, so every incident SB 53 covers, AB 1 covers too, and many more. AB 1 leaves its dollar threshold blank.",
+   "quotes": [
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.11(d) as proposed",
+     "text": "(d) “Catastrophic risk” means a foreseeable and material risk of any of the following: (1) A frontier model materially contributing to the death of, or serious injury to, at least one person or at least _____ dollars ($____) in damage to, or loss of, property arising from a critical safety incident. …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.11(c)(1)",
+     "text": "“Catastrophic risk” means a foreseeable and material risk that a frontier developer’s development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 117,
+   "axioms": []
+  },
+  {
+   "theorem": "ab1_deadline_meets_raise",
+   "kind": "stricter",
+   "laws": [
+    "ca-ab1-2027",
+    "ny-raise-final"
+   ],
+   "headline": "AB 1 would set the shortest incident deadline in the country",
+   "plain": "AB 1 gives 24 hours to report a safety incident, against 72 in New York and the FRONTIER Act. A company meeting AB 1 meets both.",
+   "quotes": [
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.13(c)(1)",
+     "text": "(c) (1) Subject to paragraph (2), a frontier developer or an embedded evaluator shall report any critical safety incident pertaining to one or more of the frontier developer’s frontier models to the office within 24 hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 121,
+   "axioms": []
+  },
+  {
+   "theorem": "ab1_sb27_inconsistent",
+   "kind": "conflict",
+   "laws": [
+    "ca-ab1-2027",
+    "ca-sb27-2027"
+   ],
+   "headline": "California's two new bills rewrite the same definition differently",
+   "plain": "AB 1 and SB 27 both rewrite section 22757.11. AB 1 calls harm to one person catastrophic; SB 27 keeps “more than 50.” A harm to between 1 and 50 people is catastrophic under one and not the other, so both cannot be enacted as written. The Legislature would have to reconcile them.",
+   "quotes": [
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.11(d) as proposed",
+     "text": "(d) “Catastrophic risk” means a foreseeable and material risk of any of the following: (1) A frontier model materially contributing to the death of, or serious injury to, at least one person or at least _____ dollars ($____) in damage to, or loss of, property arising from a critical safety incident. …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "law": "ca-sb27-2027",
+     "section": "B&P § 22757.11(c)(1) as proposed",
+     "text": "(c) (1) “Catastrophic risk” means a foreseeable and material risk that a frontier developer’s development, storage, use, or release of a frontier model will materially contribute to the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    }
+   ],
+   "faultType": "Conflicting definitions (Lexifina): one term, two meanings",
+   "file": "LawCompare/Faults.lean",
+   "line": 30,
+   "axioms": []
+  },
+  {
+   "theorem": "in_force_framework_incomplete",
+   "kind": "gap",
+   "laws": [
+    "ca-sb53",
+    "ny-raise-final"
+   ],
+   "headline": "A frontier developer under $500 million in revenue has no framework duty",
+   "plain": "A company that trained a model past 10^26 operations but had $499 million in revenue does not have to publish a safety framework under either law in force. California still requires it to report incidents and publish a transparency report.",
+   "quotes": [
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.11(j)",
+     "text": "(j) “Large frontier developer” means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars ($500,000,000) in the preceding calendar year.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "law": "ny-raise-final",
+     "section": "GBL § 1420(10)",
+     "text": "10. \"LARGE FRONTIER DEVELOPER\" MEANS A FRONTIER DEVELOPER THAT TOGETHER WITH ITS AFFILIATES COLLECTIVELY HAD ANNUAL GROSS REVENUES IN EXCESS OF FIVE HUNDRED MILLION DOLLARS IN THE PRECEDING CALENDAR YEAR.",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+    }
+   ],
+   "faultType": "Gap (Lexifina): a case the law is meant to settle that no rule covers",
+   "file": "LawCompare/Faults.lean",
+   "line": 83,
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "theorem": "pending_bills_close_revenue_gap",
+   "kind": "gap",
+   "laws": [
+    "ca-ab1-2027",
+    "ny-s10731-raise-2",
+    "us-hr9925-frontier-act",
+    "us-hr11157-rsi-safety-act"
+   ],
+   "headline": "Four pending bills would close that gap",
+   "plain": "AB 1, RAISE 2.0, the FRONTIER Act and the RSI Safety Act test spending rather than revenue, so each would cover the same company. RAISE 2.0 drops the revenue test entirely.",
+   "quotes": [
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.11(n)",
+     "text": "(n) “Large frontier developer” means a frontier developer that, collectively with its affiliates, incurred more than one hundred million dollars ($100,000,000) in expenditures that contributed to the research or development of frontier models in the preceding 12 months.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    },
+    {
+     "law": "ny-s10731-raise-2",
+     "section": "GBL § 1420(14) as proposed",
+     "text": "[10.] 14. \"Large frontier developer\" means a frontier developer that together with its affiliates collectively [had annual gross revenues in excess of five hundred million dollars in the preceding calendar year] INCURRED MORE THAN ONE BILLION DOLLARS IN EXPENDITURES FOR RESEARCH, DEVELOPMENT, TRAINING, FINE-TUNING, MODIFICATION, SECURITY, EVALUATION, OR OTHER ACTIVITIES WHICH HAVE CONTRIBUTED TO THE DEVELOPMENT, …",
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S10731"
+    },
+    {
+     "law": "us-hr11157-rsi-safety-act",
+     "section": "§ 2(b)(1)",
+     "text": "(1) Initial qualifications.--Subject to paragraph (2), a developer shall be a covered developer on the date that the following qualifications both first apply with respect to the developer, whether directly by the entity or through an employee, agent, affiliate, or subsidiary of the entity: (A) The developer has used, or has made a determination that the developer intends to use, not less than 10 septillion integer …",
+     "url": "https://www.congress.gov/119/bills/hr11157/BILLS-119hr11157ih.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 137,
+   "axioms": []
+  },
+  {
+   "theorem": "in_force_gap_compute",
+   "kind": "gap",
+   "laws": [
+    "ca-sb53",
+    "ny-raise-final"
+   ],
+   "headline": "No law in force covers models trained with 10^26 operations or fewer",
+   "plain": "However large the company, a model trained with up to 10^26 operations is outside both laws in force. AB 1, SB 27 and RAISE 2.0 would lower the line to 10^25.",
+   "quotes": [
+    {
+     "law": "ca-sb53",
+     "section": "B&P § 22757.11(i)",
+     "text": "(i) (1) “Frontier model” means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations. (2) The quantity of computing power described in paragraph (1) shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53"
+    },
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.11(m)",
+     "text": "(m) “Frontier model” means a foundation model that meets either of the following criteria: (1) (A) The foundation model was trained using a quantity of computing power greater than 10^25 integer or floating-point operations. (B) For purposes of this paragraph, the quantity of computing power used to train the foundation model includes computing power for the original training run, any subsequent fine-tuning, …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 143,
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "theorem": "sb27_within_ab1",
+   "kind": "overlap",
+   "laws": [
+    "ca-sb27-2027",
+    "ca-ab1-2027"
+   ],
+   "headline": "Every company SB 27 covers, AB 1 covers too",
+   "plain": "SB 27 applies to developers spending more than $1 billion a year on frontier AI; AB 1 starts at $100 million. If both passed, SB 27's companies would face both sets of duties.",
+   "quotes": [
+    {
+     "law": "ca-sb27-2027",
+     "section": "B&P § 22757.11(v) as proposed",
+     "text": "(v) “Very large frontier developer” means a frontier developer that collectively with its affiliates incurred more than one billion dollars ($1,000,000,000) in expenditures for research, development, evaluation, security, or other activities that contributed to the research or development of one or more frontier models in the preceding 12 months, including compensation of employees and contractors, including …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27"
+    },
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.11(n)",
+     "text": "(n) “Large frontier developer” means a frontier developer that, collectively with its affiliates, incurred more than one hundred million dollars ($100,000,000) in expenditures that contributed to the research or development of frontier models in the preceding 12 months.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 150,
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "theorem": "frontier_ab1_inconsistent",
+   "kind": "conflict",
+   "laws": [
+    "us-hr9925-frontier-act",
+    "ca-ab1-2027"
+   ],
+   "headline": "As introduced, the FRONTIER Act would block AB 1's 24-hour rule",
+   "plain": "Section 9(b) bars states from imposing “new substantive obligations” on incident reporting. A 24-hour deadline where federal law allows 72 is one. Sponsors described a November revision that would let stronger state laws stand, but no new text has been filed.",
+   "quotes": [
+    {
+     "law": "us-hr9925-frontier-act",
+     "section": "§ 9(b)",
+     "text": "(b) Preemption.--Except as provided in subsection (c), no State or political subdivision of a State may adopt or enforce any law, regulation, order, or other requirement that imposes new substantive obligations on artificial intelligence developers with respect to any Covered Subject Area.",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    },
+    {
+     "law": "ca-ab1-2027",
+     "section": "B&P § 22757.13(c)(1)",
+     "text": "(c) (1) Subject to paragraph (2), a frontier developer or an embedded evaluator shall report any critical safety incident pertaining to one or more of the frontier developer’s frontier models to the office within 24 hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1"
+    }
+   ],
+   "faultType": "Contradiction (Lexifina): two rules give clashing answers in one case",
+   "file": "LawCompare/Faults.lean",
+   "line": 58,
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "theorem": "frontier_ceiling_keeps_raise",
+   "kind": "same",
+   "laws": [
+    "us-hr9925-frontier-act",
+    "ny-raise-final"
+   ],
+   "headline": "New York's deadline would survive the FRONTIER Act",
+   "plain": "Because the two deadlines are equal, New York's adds no new obligation and is not displaced on timing. Other parts of RAISE, such as its framework rules, fall in the bill's covered areas and could be.",
+   "quotes": [
+    {
+     "law": "us-hr9925-frontier-act",
+     "section": "§ 9(a)",
+     "text": "(a) Covered Subject Area.--For purposes of this section, the term ``Covered Subject Area'' means any of the following: (1) Frontier ai risk transparency.--The disclosure by a developer, to any State, member of the public, or other person, of information regarding-- (A) the policies, procedures, frameworks, or practices used by the developer to identify, assess, manage, or mitigate catastrophic risks associated with …",
+     "url": "https://www.congress.gov/119/bills/hr9925/BILLS-119hr9925ih.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 160,
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "theorem": "raise_deadline_meets_s5576",
+   "kind": "stricter",
+   "laws": [
+    "ny-raise-final",
+    "us-s5576-ai-rmsa"
+   ],
+   "headline": "S. 5576 gives 30 days; New York gives 72 hours",
+   "plain": "A developer covered by both meets the Senate bill by meeting New York's rule.",
+   "quotes": [
+    {
+     "law": "us-s5576-ai-rmsa",
+     "section": "§ 5(a)(3)(A)",
+     "text": "(A) In general.--The following entities shall report any confirmed artificial intelligence safety incident or artificial intelligence security incident within 30 days of confirmation of such incident and within 72 hours if such incident poses an imminent threat to national security, critical infrastructure, or public safety: (i) Any developer or provider of a frontier artificial intelligence model. (ii) Any operator …",
+     "url": "https://www.congress.gov/119/bills/s5576/BILLS-119s5576is.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 163,
+   "axioms": []
+  },
+  {
+   "theorem": "all_deadlines_compatible",
+   "kind": "overlap",
+   "laws": [
+    "ca-sb53",
+    "ny-raise-final",
+    "ca-ab1-2027",
+    "us-hr9925-frontier-act",
+    "us-s5576-ai-rmsa"
+   ],
+   "headline": "The incident deadlines overlap but never conflict",
+   "plain": "Every law and bill here sets a maximum time to report, not a minimum, so one early report satisfies all of them. The burden is filing the same incident with several offices.",
+   "quotes": [],
+   "file": "LawCompare/Laws.lean",
+   "line": 167,
+   "axioms": []
+  },
+  {
+   "theorem": "sb243_kids_same_break",
+   "kind": "same",
+   "laws": [
+    "ca-sb243",
+    "us-hr7757-kids-act-safe-bots"
+   ],
+   "headline": "California and the KIDS Act require the same three-hour break reminder",
+   "plain": "Both require chatbots to remind minors to take a break after three hours of continuous use.",
+   "quotes": [
+    {
+     "law": "ca-sb243",
+     "section": "B&P § 22602(c)",
+     "text": "(c) An operator shall, for a user that the operator knows is a minor, do all of the following: (1) Disclose to the user that the user is interacting with artificial intelligence. (2) Provide by default a clear and conspicuous notification to the user at least every three hours for continuing companion chatbot interactions that reminds the user to take a break and that the companion chatbot is artificially generated and not human. …",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243"
+    },
+    {
+     "law": "us-hr7757-kids-act-safe-bots",
+     "section": "§ 405",
+     "text": "A chatbot provider shall establish, implement, and maintain reasonable policies, practices, and procedures-- (1) to ensure that a chatbot of the chatbot provider advises a covered user of the chatbot to take a break from the chatbot at the point at which a continuous and uninterrupted interaction of such covered user with such chatbot has lasted for 3 hours; …",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 190,
+   "axioms": []
+  },
+  {
+   "theorem": "seventeen_year_old_gap",
+   "kind": "gap",
+   "laws": [
+    "us-hr7757-kids-act-safe-bots",
+    "us-s3062-guard-act",
+    "ca-sb243"
+   ],
+   "headline": "17-year-olds fall outside the KIDS Act",
+   "plain": "The KIDS Act defines a minor as under 17; the GUARD Act uses under 18. If only the KIDS Act passed, its chatbot protections would not reach 17-year-olds.",
+   "quotes": [
+    {
+     "law": "us-hr7757-kids-act-safe-bots",
+     "section": "§ 2(8)",
+     "text": "(8) Minor.--Except as otherwise provided, the term ``minor'' means an individual under the age of 17 years.",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    },
+    {
+     "law": "us-s3062-guard-act",
+     "section": "§ 3(4) (RS)",
+     "text": "(4) Minor.--The term ``minor'' means any individual who has not attained 18 years of age.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 193,
+   "axioms": []
+  },
+  {
+   "theorem": "chatbot_bills_leave_sb243",
+   "kind": "overlap",
+   "laws": [
+    "us-s3062-guard-act",
+    "us-hr7757-kids-act-safe-bots",
+    "ca-sb243"
+   ],
+   "headline": "Neither federal chatbot bill would displace California's law",
+   "plain": "Both let states keep stronger protections for minors, so California's SB 243 would stand alongside either.",
+   "quotes": [
+    {
+     "law": "us-s3062-guard-act",
+     "section": "§ 7(e) (RS)",
+     "text": "(e) Relationship to State Laws.--Nothing in this Act or an amendment made by this Act, or any regulation promulgated thereunder, shall be construed to prohibit or otherwise affect the enforcement of any State law or regulation that is at least as protective of users of artificial intelligence chatbots as this Act and the amendments made by this Act, and the regulations promulgated thereunder.",
+     "url": "https://www.congress.gov/119/bills/s3062/BILLS-119s3062rs.htm"
+    },
+    {
+     "law": "us-hr7757-kids-act-safe-bots",
+     "section": "§ 704(a)-(b)",
+     "text": "(a) In General.--The provisions of this Act shall preempt any law, rule, requirement, or regulation of a State, or a political subdivision of a State, only to the extent that such law, rule, requirement, or regulation conflicts with a provision of this Act. (b) Exception.--Notwithstanding subsection (a), nothing in this Act may be construed-- (1) to preempt any law, rule, requirement, or regulation of a State, or political subdivision of a State, with respect to contract, tort, or product liability; or (2) to prohibit a State, or a political subdivision of a State, from enacting or enforcing any law, rule, requirement, or regulation that provides greater protection to minors than the protection provided by the provisions of this Act. …",
+     "url": "https://www.congress.gov/119/bills/hr7757/BILLS-119hr7757rfs.htm"
+    }
+   ],
+   "file": "LawCompare/Laws.lean",
+   "line": 197,
+   "axioms": []
+  }
+ ]
+}

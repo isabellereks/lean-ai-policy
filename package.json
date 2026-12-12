@@ -1,0 +1,20 @@
+{
+  "name": "lean-ai-policy",
+  "version": "0.1.0",
+  "description": "US federal and state AI laws written in Lean, with proofs of where they repeat, conflict or leave gaps",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/isabellereks/lean-ai-policy.git" },
+  "files": ["data/", "README.md", "LICENSE"],
+  "exports": {
+    "./results.json": "./data/results.json",
+    "./findings.json": "./data/findings.json",
+    "./provisions.json": "./data/provisions.json",
+    "./lexifina.json": "./data/lexifina.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "lexifina": "python3 scripts/lexifina.py"
+  }
+}

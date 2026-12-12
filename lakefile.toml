@@ -1,0 +1,8 @@
+name = "LawCompare"
+defaultTargets = ["LawCompare"]
+
+[[lean_lib]]
+name = "Logic"
+
+[[lean_lib]]
+name = "LawCompare"

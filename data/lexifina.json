@@ -1,0 +1,1089 @@
+{
+ "source": "https://github.com/lexifina/lean-us-law",
+ "explorer": "https://lexifina.com/watch/us-law-errors",
+ "license": "CC0 1.0",
+ "groups": [
+  {
+   "id": "ai-initiative",
+   "name": "National Artificial Intelligence Initiative Act",
+   "scope": "15 U.S.C. 9401–9462",
+   "total": 5,
+   "byFamily": {
+    "Broken reference": 1,
+    "Out of date": 2,
+    "Wording slip": 2
+   },
+   "items": [
+    {
+     "id": "b123a5c51f93",
+     "family": "Broken reference",
+     "kind": "wrongReference",
+     "proved": false,
+     "citation": "15 U.S.C. 9412(c)",
+     "url": "https://www.govinfo.gov/link/uscode/15/9412?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Subsection (c) refers to 'Initiative Coordination Office' instead of the 'National Artificial Intelligence Initiative Office' ('Initiative Office') established in subsection (a).",
+     "leanDecl": "UsLaw.Faults.Usc.WrongReference.F3.f_b123a5c51f93"
+    },
+    {
+     "id": "b7dd9fce9cd0",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 U.S.C. 9462(b)(4)",
+     "url": "https://www.govinfo.gov/link/uscode/15/9462?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Mandatory duty to submit a report within two years of December 27, 2020 expired on December 27, 2022.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F4.f_b7dd9fce9cd0"
+    },
+    {
+     "id": "9f69f080902c",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 U.S.C. 9462(c)(3)",
+     "url": "https://www.govinfo.gov/link/uscode/15/9462?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Mandatory duty to submit an evaluation report within two years of December 27, 2020 expired on December 27, 2022.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F4.f_9f69f080902c"
+    },
+    {
+     "id": "78bc11fbc075",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 U.S.C. 9415(a)(2)(E)",
+     "url": "https://www.govinfo.gov/link/uscode/15/9415?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Erroneously pluralizes 'National Science Foundation' as 'National Sciences Foundation', contrasting with the next sentence.",
+     "leanDecl": "UsLaw.Faults.Usc.WrongWord.F4.f_78bc11fbc075"
+    },
+    {
+     "id": "e2f68fc6cf80",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 U.S.C. 9451(f)(2)(A)",
+     "url": "https://www.govinfo.gov/link/uscode/15/9451?type=usc&year=mostrecent&link-type=html",
+     "explanation": "'Janaury' is a misspelling of 'January'.",
+     "leanDecl": "UsLaw.Faults.Usc.WrongWord.F4.f_e2f68fc6cf80"
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "name": "CHIPS semiconductor incentives",
+   "scope": "15 U.S.C. 4651–4659",
+   "total": 16,
+   "byFamily": {
+    "Broken reference": 2,
+    "Out of date": 4,
+    "Wording slip": 10
+   },
+   "items": [
+    {
+     "id": "591235f66df9",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 U.S.C. 4651(8)(C)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4651?type=usc&year=mostrecent&link-type=html",
+     "explanation": "10 U.S.C. 2533c was renumbered as 10 U.S.C. 4872.",
+     "leanDecl": "UsLaw.Faults.Usc.RefToInactive.F0.f_591235f66df9"
+    },
+    {
+     "id": "f1ffb0b0d80b",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 U.S.C. 4653(a)(4)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4653?type=usc&year=mostrecent&link-type=html",
+     "explanation": "10 U.S.C. 2371 was renumbered as 10 U.S.C. 4021.",
+     "leanDecl": "UsLaw.Faults.Usc.RefToInactive.F0.f_f1ffb0b0d80b"
+    },
+    {
+     "id": "240956279f65",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 U.S.C. 4653(a)(6)(C)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4653?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The October 1, 2022 deadline to deliver the study has passed while the text still reads as a live duty.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F3.f_240956279f65"
+    },
+    {
+     "id": "2bcecf54baaf",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 U.S.C. 4653(a)(7)(A)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4653?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The deadline of 90 days after January 1, 2021 has passed while the text still reads as a live duty.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F3.f_2bcecf54baaf"
+    },
+    {
+     "id": "32c818b81703",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 U.S.C. 4656(a)(3)(C)(i)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4656?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The one-time progress briefing deadline of January 1, 2022 has fully passed.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F3.f_32c818b81703"
+    },
+    {
+     "id": "7379aaa9d3ee",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 U.S.C. 4658(a)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4658?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The one-time reporting deadline of June 30, 2021 has fully passed.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F3.f_7379aaa9d3ee"
+    },
+    {
+     "id": "7fbd18db2c76",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 U.S.C. 4651(6)(A)(ii)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4651?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Opening parenthesis before 'as such term is defined' is never closed.",
+     "leanDecl": "UsLaw.Faults.Usc.Punctuation.F0.f_7fbd18db2c76"
+    },
+    {
+     "id": "ca737721a806",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 U.S.C. 4651(1)(B)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4651?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Subparagraph ends with a typo, a double period ('Representatives..').",
+     "leanDecl": "UsLaw.Faults.Usc.Punctuation.F10.f_ca737721a806"
+    },
+    {
+     "id": "d43948a82a5a",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 U.S.C. 4651(6)(B)(i)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4651?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Doubled indefinite article 'a an' before 'entity'.",
+     "leanDecl": "UsLaw.Faults.Usc.WrongWord.F2.f_d43948a82a5a"
+    },
+    {
+     "id": "2ff468b33f27",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 U.S.C. 4651(8)(D)(vii)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4651?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Transposes the Act's title; it is the International Emergency Economic Powers Act.",
+     "leanDecl": "UsLaw.Faults.Usc.WrongWord.F2.f_2ff468b33f27"
+    },
+    {
+     "id": "36f2b69f4f76",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 U.S.C. 4652(g)(8)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4652?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Text mistakenly reads 'amended of waived' instead of 'amended or waived'.",
+     "leanDecl": "UsLaw.Faults.Usc.WrongWord.F2.f_36f2b69f4f76"
+    },
+    {
+     "id": "128218ab563f",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 U.S.C. 4653(a)(3)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4653?type=usc&year=mostrecent&link-type=html",
+     "explanation": "\"consortium and or partnership\" uses consecutive conjunctions without proper syntax.",
+     "leanDecl": "UsLaw.Faults.Usc.Punctuation.F10.f_128218ab563f"
+    },
+    {
+     "id": "e134a34b9eb9",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 U.S.C. 4655(a)(4)(B)(ii)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4655?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The preposition 'in' is missing between 'described' and 'clause (i)'.",
+     "leanDecl": "UsLaw.Faults.Usc.MissingWord.F1.f_e134a34b9eb9"
+    },
+    {
+     "id": "12c2572ad64f",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 U.S.C. 4655(c)(1)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4655?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The article 'a' is missing between 'Congress' and 'report in writing'.",
+     "leanDecl": "UsLaw.Faults.Usc.MissingWord.F1.f_12c2572ad64f"
+    },
+    {
+     "id": "7acfdad5ece7",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 U.S.C. 4656(a)(1)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4656?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The closing quotation mark is misplaced outside the closing parenthesis in '“Subcommittee)”'.",
+     "leanDecl": "UsLaw.Faults.Usc.Punctuation.F10.f_7acfdad5ece7"
+    },
+    {
+     "id": "5c4094b493f1",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 U.S.C. 4659(b)",
+     "url": "https://www.govinfo.gov/link/uscode/15/4659?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Subsection (b) is missing a terminating period after 'was made'.",
+     "leanDecl": "UsLaw.Faults.Usc.MissingWord.F1.f_5c4094b493f1"
+    }
+   ]
+  },
+  {
+   "id": "ecra",
+   "name": "Export Control Reform Act",
+   "scope": "50 U.S.C. 4801–4852",
+   "total": 7,
+   "byFamily": {
+    "Broken reference": 3,
+    "Out of date": 3,
+    "Wording slip": 1
+   },
+   "items": [
+    {
+     "id": "146d75918584",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "50 U.S.C. 4817(g)(2)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4817?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Live provisions cite repealed Export Administration Act, 50 U.S.C. 4601.",
+     "leanDecl": "UsLaw.Faults.Usc.RefToInactive.F14.f_146d75918584"
+    },
+    {
+     "id": "5304b74771de",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "50 U.S.C. 4820(h)(2)(B)(i)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4820?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Live provisions cite repealed Export Administration Act, 50 U.S.C. 4601.",
+     "leanDecl": "UsLaw.Faults.Usc.RefToInactive.F14.f_5304b74771de"
+    },
+    {
+     "id": "7433db698f49",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "50 U.S.C. 4826(a)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4826?type=usc&year=mostrecent&link-type=html",
+     "explanation": "Live provisions cite repealed Export Administration Act, 50 U.S.C. 4601.",
+     "leanDecl": "UsLaw.Faults.Usc.RefToInactive.F14.f_7433db698f49"
+    },
+    {
+     "id": "786a6b1dec08",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "50 U.S.C. 4816(c)(1)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4816?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The one-time duty to submit a plan within 120 days of August 13, 2018 has long passed.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F27.f_786a6b1dec08"
+    },
+    {
+     "id": "ce8b78d8cc79",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "50 U.S.C. 4818(b)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4818?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The 270-day implementation deadline after August 13, 2018 passed in May 2019 while still reading as a live duty.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F27.f_ce8b78d8cc79"
+    },
+    {
+     "id": "7da28c5dca8f",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "50 U.S.C. 4822(b)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4822?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The one-time 180-day reporting deadline from August 13, 2018 passed in February 2019, while the text still reads as a live duty.",
+     "leanDecl": "UsLaw.Faults.Usc.Expired.F27.f_7da28c5dca8f"
+    },
+    {
+     "id": "8187e3d37c7c",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "50 U.S.C. 4813(c)(4)(B)(i)",
+     "url": "https://www.govinfo.gov/link/uscode/50/4813?type=usc&year=mostrecent&link-type=html",
+     "explanation": "The preposition 'of' is missing between 'acts' and 'international terrorism'.",
+     "leanDecl": "UsLaw.Faults.Usc.MissingWord.F9.f_8187e3d37c7c"
+    }
+   ]
+  },
+  {
+   "id": "ear",
+   "name": "Export Administration Regulations (chip export rules)",
+   "scope": "15 CFR parts 730–774",
+   "total": 72,
+   "byFamily": {
+    "Logic": 3,
+    "Broken reference": 16,
+    "Out of date": 6,
+    "Wording slip": 47
+   },
+   "items": [
+    {
+     "id": "14738fb38d54",
+     "family": "Logic",
+     "kind": "contradiction",
+     "proved": false,
+     "citation": "15 CFR 734.9(k)(1)(i)",
+     "url": "https://www.ecfr.gov/current/title-15/section-734.9#p-734.9(k)(1)(i)",
+     "explanation": "Paragraph (k)(1)(i) says \"meets the product scope of this paragraph (k)\", whereas product scope is defined in (k)(1) and the provision itself is paragraph (k)(1)(i).",
+     "leanDecl": "UsLaw.Faults.Cfr.Contradiction.F0.f_14738fb38d54"
+    },
+    {
+     "id": "add51cd89de0",
+     "family": "Logic",
+     "kind": "contradiction",
+     "proved": false,
+     "citation": "15 CFR 742.9(a)(3)(i)",
+     "url": "https://www.ecfr.gov/current/title-15/section-742.9#p-742.9(a)(3)(i)",
+     "explanation": "Paragraph (a)(3)(i) sweeps 'other end-users in Syria' (all end-users) into section 6(j) control, leaving no 'other end-users' for paragraph (a)(3)(ii) or clashing directly with its section 6(a) rule (superseded by paragraph (e)).",
+     "leanDecl": "UsLaw.Faults.Cfr.Contradiction.F0.f_add51cd89de0"
+    },
+    {
+     "id": "015e35efbb9c",
+     "family": "Logic",
+     "kind": "contradiction",
+     "proved": false,
+     "citation": "15 CFR 754.4(d)(1)",
+     "url": "https://www.ecfr.gov/current/title-15/section-754.4#p-754.4(d)(1)",
+     "explanation": "The certification cutoff date of after October 1, 1979 conflicts with the cutoff of after September 30, 1979 (prior to October 1, 1979) in paragraphs (b)(1), (b)(2), and (d)(3)(i).",
+     "leanDecl": "UsLaw.Faults.Cfr.Contradiction.F0.f_015e35efbb9c"
+    },
+    {
+     "id": "639e2cafce21",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 CFR 730.1",
+     "url": "https://www.ecfr.gov/current/title-15/section-730.1",
+     "explanation": "authority cites a statute section the Code marks repealed",
+     "leanDecl": "UsLaw.Faults.Cfr.RefToInactive.F65.f_639e2cafce21"
+    },
+    {
+     "id": "53a8d876abbb",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 CFR 732.3(i)",
+     "url": "https://www.ecfr.gov/current/title-15/section-732.3#p-732.3(i)",
+     "explanation": "Live EAR sanctions provisions cite 15 CFR 746.5, which is reserved.",
+     "leanDecl": "UsLaw.Faults.Cfr.RefToInactive.F0.f_53a8d876abbb"
+    },
+    {
+     "id": "205e9ac8d5b4",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 CFR 742.1(d)",
+     "url": "https://www.ecfr.gov/current/title-15/section-742.1#p-742.1(d)",
+     "explanation": "Live reference to reserved section 15 CFR 742.10.",
+     "leanDecl": "UsLaw.Faults.Cfr.RefToInactive.F0.f_205e9ac8d5b4"
+    },
+    {
+     "id": "d5c9cba29af4",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 CFR 744.16(b)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.16#p-744.16(b)",
+     "explanation": "Live reference to reserved section 15 CFR 744.20.",
+     "leanDecl": "UsLaw.Faults.Cfr.RefToInactive.F0.f_d5c9cba29af4"
+    },
+    {
+     "id": "767c9a14d428",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 CFR 746.1(c)",
+     "url": "https://www.ecfr.gov/current/title-15/section-746.1#p-746.1(c)",
+     "explanation": "Live EAR sanctions provisions cite 15 CFR 746.5, which is reserved.",
+     "leanDecl": "UsLaw.Faults.Cfr.RefToInactive.F0.f_767c9a14d428"
+    },
+    {
+     "id": "0d54e4c50ace",
+     "family": "Broken reference",
+     "kind": "danglingRef",
+     "proved": true,
+     "citation": "15 CFR 746.3(f)(2)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-746.3#p-746.3(f)(2)(ii)",
+     "explanation": "15 CFR 744.12-744.14 were removed and reserved.",
+     "leanDecl": "UsLaw.Faults.Cfr.DanglingRef.F58.f_0d54e4c50ace"
+    },
+    {
+     "id": "e94096643300",
+     "family": "Broken reference",
+     "kind": "danglingRef",
+     "proved": true,
+     "citation": "15 CFR 754.3(b)(1)",
+     "url": "https://www.ecfr.gov/current/title-15/section-754.3#p-754.3(b)(1)",
+     "explanation": "10 U.S.C. 7430 was renumbered to 10 U.S.C. 8730.",
+     "leanDecl": "UsLaw.Faults.Cfr.DanglingRef.F114.f_e94096643300"
+    },
+    {
+     "id": "76cbf5fcc701",
+     "family": "Broken reference",
+     "kind": "danglingRef",
+     "proved": true,
+     "citation": "15 CFR 758.1(d)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.1#p-758.1(d)",
+     "explanation": "15 CFR 30.45 has no paragraph (e).",
+     "leanDecl": "UsLaw.Faults.Cfr.DanglingRef.F5.f_76cbf5fcc701"
+    },
+    {
+     "id": "d96efcfa7bcf",
+     "family": "Broken reference",
+     "kind": "danglingRef",
+     "proved": true,
+     "citation": "15 CFR 762.2(b)(50)",
+     "url": "https://www.ecfr.gov/current/title-15/section-762.2#p-762.2(b)(50)",
+     "explanation": "15 CFR 772.2 does not exist; typo for 15 CFR 772.1.",
+     "leanDecl": "UsLaw.Faults.Cfr.DanglingRef.F58.f_d96efcfa7bcf"
+    },
+    {
+     "id": "6761c1ced0c0",
+     "family": "Broken reference",
+     "kind": "danglingRef",
+     "proved": true,
+     "citation": "15 CFR 772.1(17)(e)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-772.1#p-772.1(17)(e)(ii)",
+     "explanation": "15 CFR 744.12-744.14 were removed and reserved.",
+     "leanDecl": "UsLaw.Faults.Cfr.DanglingRef.F58.f_6761c1ced0c0"
+    },
+    {
+     "id": "fa056d37068a",
+     "family": "Broken reference",
+     "kind": "refToInactive",
+     "proved": true,
+     "citation": "15 CFR 772.1(17)(e)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-772.1#p-772.1(17)(e)(ii)",
+     "explanation": "Live reference to reserved section 15 CFR 744.10.",
+     "leanDecl": "UsLaw.Faults.Cfr.RefToInactive.F0.f_fa056d37068a"
+    },
+    {
+     "id": "99a9837f927c",
+     "family": "Broken reference",
+     "kind": "wrongReference",
+     "proved": false,
+     "citation": "15 CFR 740.19",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.19",
+     "explanation": "Paragraph (b)(18) refers to 'equipment described in paragraphs (b)(8) through (17)', but paragraph (b)(8) covers software, not equipment.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongReference.F4.f_99a9837f927c"
+    },
+    {
+     "id": "febe683ed26a",
+     "family": "Broken reference",
+     "kind": "wrongReference",
+     "proved": false,
+     "citation": "15 CFR 744.22(f)(2)(xi)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.22#p-744.22(f)(2)(xi)",
+     "explanation": "Paragraph (f)(2)(ix) lists only Venezuela's DGCIM, not military-intelligence end users in all other countries.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongReference.F4.f_febe683ed26a"
+    },
+    {
+     "id": "ae879cfc8061",
+     "family": "Broken reference",
+     "kind": "wrongReference",
+     "proved": false,
+     "citation": "15 CFR 744.24(b)(1)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.24#p-744.24(b)(1)",
+     "explanation": "No paragraph (3) or (a)(3) exists in this section, and paragraph (b)(3) does not designate destinations.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongReference.F4.f_ae879cfc8061"
+    },
+    {
+     "id": "b96629548105",
+     "family": "Broken reference",
+     "kind": "wrongReference",
+     "proved": false,
+     "citation": "15 CFR 744.7(b)(1)(iv)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.7#p-744.7(b)(1)(iv)",
+     "explanation": "Paragraph (b)(2) cites commodities in nonexistent paragraph (e) instead of paragraph (b)(3) of this section.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongReference.F4.f_b96629548105"
+    },
+    {
+     "id": "3ae567c2c1f1",
+     "family": "Broken reference",
+     "kind": "wrongReference",
+     "proved": false,
+     "citation": "15 CFR 744.8(d)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.8#p-744.8(d)",
+     "explanation": "Paragraph (d) relies on 'note 1 to paragraph (a)(1)' for an exception, but paragraph (a)(1) contains no note 1.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongReference.F4.f_3ae567c2c1f1"
+    },
+    {
+     "id": "60e83bfd8fd1",
+     "family": "Out of date",
+     "kind": "staleName",
+     "proved": false,
+     "citation": "15 CFR 732.1(a)(1)(iv)",
+     "url": "https://www.ecfr.gov/current/title-15/section-732.1#p-732.1(a)(1)(iv)",
+     "explanation": "The U.S. Customs Service was merged into U.S. Customs and Border Protection in 2003.",
+     "leanDecl": "UsLaw.Faults.Cfr.StaleName.F0.f_60e83bfd8fd1"
+    },
+    {
+     "id": "1d95c20da016",
+     "family": "Out of date",
+     "kind": "staleName",
+     "proved": false,
+     "citation": "15 CFR 736.1",
+     "url": "https://www.ecfr.gov/current/title-15/section-736.1",
+     "explanation": "The U.S. Customs Service was merged into U.S. Customs and Border Protection in 2003.",
+     "leanDecl": "UsLaw.Faults.Cfr.StaleName.F0.f_1d95c20da016"
+    },
+    {
+     "id": "a71adb28a94c",
+     "family": "Out of date",
+     "kind": "expired",
+     "proved": false,
+     "citation": "15 CFR 743.1(f)(1)",
+     "url": "https://www.ecfr.gov/current/title-15/section-743.1#p-743.1(f)(1)",
+     "explanation": "The August 1, 1998 deadline for the initial report has long passed but remains phrased as a live requirement.",
+     "leanDecl": "UsLaw.Faults.Cfr.Expired.F2.f_a71adb28a94c"
+    },
+    {
+     "id": "8b0039cd16ad",
+     "family": "Out of date",
+     "kind": "staleName",
+     "proved": false,
+     "citation": "15 CFR 750.3(b)(1)",
+     "url": "https://www.ecfr.gov/current/title-15/section-750.3#p-750.3(b)(1)",
+     "explanation": "The Arms Control and Disarmament Agency (ACDA) was abolished and merged into the Department of State in 1999.",
+     "leanDecl": "UsLaw.Faults.Cfr.StaleName.F0.f_8b0039cd16ad"
+    },
+    {
+     "id": "05b1c3fe51a8",
+     "family": "Out of date",
+     "kind": "staleName",
+     "proved": false,
+     "citation": "15 CFR 750.3(b)(2)",
+     "url": "https://www.ecfr.gov/current/title-15/section-750.3#p-750.3(b)(2)",
+     "explanation": "ACDA was abolished and merged into the Department of State in 1999.",
+     "leanDecl": "UsLaw.Faults.Cfr.StaleName.F0.f_05b1c3fe51a8"
+    },
+    {
+     "id": "8d34dc0a4cbf",
+     "family": "Out of date",
+     "kind": "staleName",
+     "proved": false,
+     "citation": "15 CFR 758.4(b)(2)(iii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.4#p-758.4(b)(2)(iii)",
+     "explanation": "The U.S. Customs Service was merged into U.S. Customs and Border Protection in 2003.",
+     "leanDecl": "UsLaw.Faults.Cfr.StaleName.F0.f_8d34dc0a4cbf"
+    },
+    {
+     "id": "c2151a3df126",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 732.3(a)",
+     "url": "https://www.ecfr.gov/current/title-15/section-732.3#p-732.3(a)",
+     "explanation": "Double opening parenthesis in '((Exports and Reexports)' has only one closing parenthesis.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F1.f_c2151a3df126"
+    },
+    {
+     "id": "0f7b3530f708",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 740.2(a)(8)(i)",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.2#p-740.2(a)(8)(i)",
+     "explanation": "Extra closing parenthesis in '(see Supplement 1 to part 740));'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_0f7b3530f708"
+    },
+    {
+     "id": "4a6699b4862b",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 740.2(a)(9)(ii)(B)",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.2#p-740.2(a)(9)(ii)(B)",
+     "explanation": "Subparagraph has an unmatched closing parenthesis.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_4a6699b4862b"
+    },
+    {
+     "id": "a63fc2ab1929",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 740.23(c)",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.23#p-740.23(c)",
+     "explanation": "Parenthetical beginning '(e.g.,' is not closed in paragraph (c).",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_a63fc2ab1929"
+    },
+    {
+     "id": "689fdf0f5767",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 743.4(a)",
+     "url": "https://www.ecfr.gov/current/title-15/section-743.4#p-743.4(a)",
+     "explanation": "Paragraph (a) contains an unmatched closing parenthesis.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_689fdf0f5767"
+    },
+    {
+     "id": "dcfcf9354433",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 754.1(b)(1)(ii)(D)",
+     "url": "https://www.ecfr.gov/current/title-15/section-754.1#p-754.1(b)(1)(ii)(D)",
+     "explanation": "Outer parenthesis before 'Manufactured gas' is never closed.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_dcfcf9354433"
+    },
+    {
+     "id": "ee8f43b5a22a",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 758.10(b)(1)(iv)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.10#p-758.10(b)(1)(iv)",
+     "explanation": "Stray closing parenthesis at the end of 'servicing or replacement).'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_ee8f43b5a22a"
+    },
+    {
+     "id": "7cce1863c52b",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": true,
+     "citation": "15 CFR 758.11(d)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.11#p-758.11(d)",
+     "explanation": "Stray closing parenthesis after 'Taken Abroad)'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F2.f_7cce1863c52b"
+    },
+    {
+     "id": "83d887a60042",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 732.2",
+     "url": "https://www.ecfr.gov/current/title-15/section-732.2",
+     "explanation": "\"though\" is a typographical error for \"through\".",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_83d887a60042"
+    },
+    {
+     "id": "5c0cf192cfd5",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 CFR 734.9(e)(3)(i)(B)(2)",
+     "url": "https://www.ecfr.gov/current/title-15/section-734.9#p-734.9(e)(3)(i)(B)(2)",
+     "explanation": "There is an extraneous closing parenthesis in '3E991 (for 3B991 and 3B992)),'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F31.f_5c0cf192cfd5"
+    },
+    {
+     "id": "3839f3110629",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 738.2(d)",
+     "url": "https://www.ecfr.gov/current/title-15/section-738.2#p-738.2(d)",
+     "explanation": "Uses singular 'this' with plural 'second and third digits'; should be 'these'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_3839f3110629"
+    },
+    {
+     "id": "7d1abea93409",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 CFR 738.2(d)(2)(ii)(B)",
+     "url": "https://www.ecfr.gov/current/title-15/section-738.2#p-738.2(d)(2)(ii)(B)",
+     "explanation": "Missing article 'the' (or 'a') before 'list maintained by the European Union'.",
+     "leanDecl": "UsLaw.Faults.Cfr.MissingWord.F1.f_7d1abea93409"
+    },
+    {
+     "id": "9ff9fbba1170",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 738.2(d)(2)(ii)(B)",
+     "url": "https://www.ecfr.gov/current/title-15/section-738.2#p-738.2(d)(2)(ii)(B)",
+     "explanation": "'indepth' is a misspelling of 'in-depth'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_9ff9fbba1170"
+    },
+    {
+     "id": "e1ae280cd15f",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 738.2(d)(2)(ii)(B)",
+     "url": "https://www.ecfr.gov/current/title-15/section-738.2#p-738.2(d)(2)(ii)(B)",
+     "explanation": "'all-exclusive list' is a wrong word for 'all-inclusive list' or 'exclusive list', though context clarifies the meaning.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_e1ae280cd15f"
+    },
+    {
+     "id": "a8fe62256062",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 738.4(a)(2)(ii)(B)",
+     "url": "https://www.ecfr.gov/current/title-15/section-738.4#p-738.4(a)(2)(ii)(B)",
+     "explanation": "Wrong word 'affect' used instead of 'effect' (compare 'effect your shipment' in (a)(2)(ii)(A)).",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_a8fe62256062"
+    },
+    {
+     "id": "f9de9ffec407",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 738.4(b)",
+     "url": "https://www.ecfr.gov/current/title-15/section-738.4#p-738.4(b)",
+     "explanation": "Erroneous 'entire entry' after '2A000.b' contradicts the sample analysis stating NP applies only to paragraph .b.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F1.f_f9de9ffec407"
+    },
+    {
+     "id": "1043e7333d61",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 740.13",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.13",
+     "explanation": "The opening states that the license exception authorizes exports and reexports of sales software, but paragraph (b) only defines and authorizes sales technology, omitting sales software.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F1.f_1043e7333d61"
+    },
+    {
+     "id": "2f4abdbfd282",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 740.21(b)(2)",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.21#p-740.21(b)(2)",
+     "explanation": "The entire text of paragraph (b)(2), including its '(2)' designation, is duplicated verbatim.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F1.f_2f4abdbfd282"
+    },
+    {
+     "id": "1db89048a817",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 740.25(c)(2)(i)(B)",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.25#p-740.25(c)(2)(i)(B)",
+     "explanation": "Extraneous preposition in 'in of supplement no. 1 to part 736'.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F1.f_1db89048a817"
+    },
+    {
+     "id": "9dd338771bf6",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 CFR 740.26(e)(1)",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.26#p-740.26(e)(1)",
+     "explanation": "The phrase 'previous notifications sent to BIS, including notifications.' is truncated or tautological.",
+     "leanDecl": "UsLaw.Faults.Cfr.MissingWord.F1.f_9dd338771bf6"
+    },
+    {
+     "id": "f539364181b8",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 CFR 740.6",
+     "url": "https://www.ecfr.gov/current/title-15/section-740.6",
+     "explanation": "In the four-item list under paragraph (a)(1), paragraph (a)(1)(iii) ends with a period instead of \"; or\" before paragraph (a)(1)(iv), whereas (i) and (ii) end with \"; or\".",
+     "leanDecl": "UsLaw.Faults.Cfr.MissingWord.F19.f_f539364181b8"
+    },
+    {
+     "id": "05a938490e41",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 742.19(a)(3)(i)",
+     "url": "https://www.ecfr.gov/current/title-15/section-742.19#p-742.19(a)(3)(i)",
+     "explanation": "\"supplement so. 2\" is a clear typographical error for \"supplement no. 2\".",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_05a938490e41"
+    },
+    {
+     "id": "c2400b1d0803",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 CFR 742.19(b)(1)(vii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-742.19#p-742.19(b)(1)(vii)",
+     "explanation": "The phrase \"controlled any destination\" is missing a preposition such as \"to\".",
+     "leanDecl": "UsLaw.Faults.Cfr.MissingWord.F1.f_c2400b1d0803"
+    },
+    {
+     "id": "a78054ee5890",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 742.2(b)(4)",
+     "url": "https://www.ecfr.gov/current/title-15/section-742.2#p-742.2(b)(4)",
+     "explanation": "Paragraph (b)(4) contains an extraneous hyphen in 'activities-will' and duplicated words in 'certain other certain specified activities specified'.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F1.f_a78054ee5890"
+    },
+    {
+     "id": "86d6a33fe2d5",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 743.4(a)",
+     "url": "https://www.ecfr.gov/current/title-15/section-743.4#p-743.4(a)",
+     "explanation": "An extraneous period between 'reports' and 'required' breaks the sentence into a fragment.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F1.f_86d6a33fe2d5"
+    },
+    {
+     "id": "61293ccd5a13",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 744.11(a)(2)(v)(A)(3)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.11#p-744.11(a)(2)(v)(A)(3)(ii)",
+     "explanation": "Appending 'of this section' to 'supplement no. 4 to part 742' is an extraneous drafting error; part 742 is not part of § 744.11.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F2.f_61293ccd5a13"
+    },
+    {
+     "id": "5cc3fba1dd7c",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 744.24(a)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.24#p-744.24(a)",
+     "explanation": "\"in-county\" is a clear typographical error for \"in-country\".",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_5cc3fba1dd7c"
+    },
+    {
+     "id": "a4315c5f1f4e",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 744.24(b)(2)(iii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.24#p-744.24(b)(2)(iii)",
+     "explanation": "\"with 90 days\" is a clear typographical error for \"within 90 days\".",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_a4315c5f1f4e"
+    },
+    {
+     "id": "681b070945b4",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 744.6(d)(3)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.6#p-744.6(d)(3)",
+     "explanation": "The phrase 'whether a manufacturing stage is back-end' is erroneously duplicated verbatim.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F2.f_681b070945b4"
+    },
+    {
+     "id": "f9aaa4cfaf9b",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 744.6(e)(3)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-744.6#p-744.6(e)(3)(ii)",
+     "explanation": "Uses 'either' (indicating two conditions) to introduce three conditions: (A), (B), and (C).",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_f9aaa4cfaf9b"
+    },
+    {
+     "id": "d6c0912ca6be",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 746.6(a)(1)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-746.6#p-746.6(a)(1)(ii)",
+     "explanation": "Plural 'paragraphs' is used before a single subdivision '(a)(1)(ii)'; the reference itself is valid.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_d6c0912ca6be"
+    },
+    {
+     "id": "7bf42da372c9",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 748.12(e)(2)",
+     "url": "https://www.ecfr.gov/current/title-15/section-748.12#p-748.12(e)(2)",
+     "explanation": "Typo 'thorough' appears where 'through' is meant.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_7bf42da372c9"
+    },
+    {
+     "id": "12bd2c9a0061",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 748.15(a)(2)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-748.15#p-748.15(a)(2)(ii)",
+     "explanation": "'paragraph 6 or supplement no. 10' is a typo for 'paragraph 6 of supplement no. 10'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_12bd2c9a0061"
+    },
+    {
+     "id": "81ddfa099f50",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 750.9(a)",
+     "url": "https://www.ecfr.gov/current/title-15/section-750.9#p-750.9(a)",
+     "explanation": "Unmatched closing quotation mark after 'Duplicate License Request.' with no opening quote.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F2.f_81ddfa099f50"
+    },
+    {
+     "id": "58418331e460",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "15 CFR 758.11(d)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.11#p-758.11(d)",
+     "explanation": "Missing preposition 'to' in 'exported pursuant this section'.",
+     "leanDecl": "UsLaw.Faults.Cfr.MissingWord.F1.f_58418331e460"
+    },
+    {
+     "id": "6ea609b9ba6a",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 758.2(a)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.2#p-758.2(a)",
+     "explanation": "The text duplicates 'Census Bureau' immediately after the parenthetical '(Census Bureau)'.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F2.f_6ea609b9ba6a"
+    },
+    {
+     "id": "af68b446372c",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 758.4(b)(2)(iii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-758.4#p-758.4(b)(2)(iii)",
+     "explanation": "'unforseen' is a misspelling of 'unforeseen'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_af68b446372c"
+    },
+    {
+     "id": "79eae02ed341",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 760.3(c)(1)(i)",
+     "url": "https://www.ecfr.gov/current/title-15/section-760.3#p-760.3(c)(1)(i)",
+     "explanation": "Paragraph (c)(1)(i) reads 'The country or origin of the goods,' where 'or' is clearly a typo for 'of'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_79eae02ed341"
+    },
+    {
+     "id": "687b30e5a67a",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 760.4(e)",
+     "url": "https://www.ecfr.gov/current/title-15/section-760.4#p-760.4(e)",
+     "explanation": "Plural verb 'are' disagrees with the singular gerund subject 'furnishing' (should be 'is').",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_687b30e5a67a"
+    },
+    {
+     "id": "06cd4da01f58",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 CFR 762.5(c)",
+     "url": "https://www.ecfr.gov/current/title-15/section-762.5#p-762.5(c)",
+     "explanation": "The period after 'requests' splits a single sentence into an ungrammatical fragment and a main clause.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F31.f_06cd4da01f58"
+    },
+    {
+     "id": "638ca567d056",
+     "family": "Wording slip",
+     "kind": "extraWord",
+     "proved": false,
+     "citation": "15 CFR 770.2(e)(2)(ii)",
+     "url": "https://www.ecfr.gov/current/title-15/section-770.2#p-770.2(e)(2)(ii)",
+     "explanation": "Extraneous 'and' between the subject 'Arms, ammunition, and implements of war' and the verb 'are under the jurisdiction'.",
+     "leanDecl": "UsLaw.Faults.Cfr.ExtraWord.F2.f_638ca567d056"
+    },
+    {
+     "id": "76ffaaebd652",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 CFR 770.2(k)(36)",
+     "url": "https://www.ecfr.gov/current/title-15/section-770.2#p-770.2(k)(36)",
+     "explanation": "Missing opening parenthesis before 'C.A.S. #75-97-8)'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F31.f_76ffaaebd652"
+    },
+    {
+     "id": "56f50e01f063",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 CFR 770.2(k)(43)",
+     "url": "https://www.ecfr.gov/current/title-15/section-770.2#p-770.2(k)(43)",
+     "explanation": "Extraneous closing parenthesis after 'C.A.S.' in '(C.A.S.) #1333-83-1)'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F31.f_56f50e01f063"
+    },
+    {
+     "id": "276dc7b248a2",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 770.2(k)(48)",
+     "url": "https://www.ecfr.gov/current/title-15/section-770.2#p-770.2(k)(48)",
+     "explanation": "Misspelling of 'dichloride' as 'dicholoride'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_276dc7b248a2"
+    },
+    {
+     "id": "fbb5df9d7fcd",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 CFR 770.2(k)(50)",
+     "url": "https://www.ecfr.gov/current/title-15/section-770.2#p-770.2(k)(50)",
+     "explanation": "Missing opening parenthesis before 'C.A.S. #7719-09-7)'.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F31.f_fbb5df9d7fcd"
+    },
+    {
+     "id": "e64cdfe21d01",
+     "family": "Wording slip",
+     "kind": "wrongWord",
+     "proved": false,
+     "citation": "15 CFR 770.3(c)(2)",
+     "url": "https://www.ecfr.gov/current/title-15/section-770.3#p-770.3(c)(2)",
+     "explanation": "Typo 'is' appears where 'in' is meant in 'is the same manner'.",
+     "leanDecl": "UsLaw.Faults.Cfr.WrongWord.F5.f_e64cdfe21d01"
+    },
+    {
+     "id": "ee9fd3aaafdf",
+     "family": "Wording slip",
+     "kind": "punctuation",
+     "proved": false,
+     "citation": "15 CFR 772.1",
+     "url": "https://www.ecfr.gov/current/title-15/section-772.1",
+     "explanation": "Section 772.1 contains an unmatched closing parenthesis.",
+     "leanDecl": "UsLaw.Faults.Cfr.Punctuation.F31.f_ee9fd3aaafdf"
+    }
+   ]
+  },
+  {
+   "id": "ca-ai",
+   "name": "California AI statutes",
+   "scope": "Bus. & Prof. Code §§ 22757–22757.16",
+   "total": 1,
+   "byFamily": {
+    "Wording slip": 1
+   },
+   "items": [
+    {
+     "id": "R7e33b2a7c1d5",
+     "family": "Wording slip",
+     "kind": "missingWord",
+     "proved": false,
+     "citation": "Cal. Bus. & Prof. Code § 22757.1 h",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1.",
+     "explanation": "The phrase \"source code or model weights a generative artificial intelligence system\" omits the preposition \"of\" after \"weights\".",
+     "leanDecl": "States.CA.Faults.MissingWord.F0.f_R7e33b2a7c1d5"
+    }
+   ]
+  },
+  {
+   "id": "ca-chatbots",
+   "name": "California companion chatbot law (SB 243)",
+   "scope": "Bus. & Prof. Code §§ 22601–22606",
+   "total": 0,
+   "byFamily": {},
+   "items": []
+  }
+ ]
+}

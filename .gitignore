@@ -1,0 +1,4 @@
+/.lake
+node_modules
+.DS_Store
+Check.lean
